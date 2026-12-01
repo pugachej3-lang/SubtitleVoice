@@ -197,7 +197,7 @@ class OverlayOcrService : Service() {
         val items = ArrayList<OcrItem>()
         try {
             api.setImage(bmp)
-            api.utf8Text
+            api.getUTF8Text()
             val it = api.resultIterator
             if (it != null) {
                 it.begin()
