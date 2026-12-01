@@ -175,7 +175,7 @@ class SubtitleService : Service() {
         } finally { img.close() }
         val api = tess ?: return
         api.setImage(bmp)
-        val text = (api.utf8Text ?: "").replace(Regex("\\s+"), " ").trim()
+        val text = (api.getUTF8Text() ?: "").replace(Regex("\\s+"), " ").trim()
         if (text.length < 3 || text.count { it.isLetter() } * 2 < text.length) { cand = ""; return }
         if (dice(text, last) > 0.8) return
         if (dice(text, cand) > 0.8) { last = text; cand = ""; say(text) } else cand = text
