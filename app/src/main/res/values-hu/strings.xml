@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Felirathang</string>
+    <string name="read_docs">📄 Dokumentumok felolvasása (PDF, Word, Excel, PowerPoint, könyvek)</string>
+    <string name="section_sub">Hangos feliratok a képernyőről</string>
+    <string name="lang_src">Felirat nyelve a képernyőn:</string>
+    <string name="lang_tts">Felolvasás nyelve:</string>
+    <string name="translate_cb">Fordítás, ha a nyelvek eltérnek (a modell letöltéséhez egyszer internet szükséges)</string>
+    <string name="region_info">Olvasási terület a képernyő magasságának %1$d%%-ától %2$d%%-áig</string>
+    <string name="region_title">Feliratterület (a képernyő magasságának százaléka):</string>
+    <string name="top_lbl">A terület felülről indul:</string>
+    <string name="h_lbl">A terület magassága:</string>
+    <string name="start">▶ Feliratok felolvasásának indítása</string>
+    <string name="stop">■ Leállítás</string>
+    <string name="note">Az első indításkor letöltődik a kiválasztott nyelv felismerési szótára (kb. 4-15 MB). Egyes játékok és alkalmazások tiltják a képernyőfelvételt; ilyenkor a feliratok nem olvashatók.</string>
+    <string name="ui_lang">Menü nyelve:</string>
+    <string name="tts_missing">Ezen a telefonon nincs hang a(z) \"%1$s\" nyelvhez. Telepítse a Beállítások, Szövegfelolvasás menüben.</string>
+    <string name="loading_data">Felismerési szótár letöltése…</string>
+    <string name="data_fail">Nem sikerült letölteni a felismerési szótárat. Ellenőrizze az internetkapcsolatot.</string>
+    <string name="ocr_fail">Nem sikerült elindítani a szövegfelismerést</string>
+    <string name="running">A feliratok felolvasása fut</string>
+    <string name="tr_loading">Fordítási modell letöltése (egyszer)…</string>
+    <string name="tr_ready">A fordítás kész</string>
+    <string name="tr_fail">A fordítási modell letöltése nem sikerült: felolvasás fordítás nélkül</string>
+    <string name="tr_unsupported">Ez a fordítási nyelv nem támogatott</string>
+    <string name="tts_fail">Nem sikerült elindítani a beszédszintézist</string>
+    <string name="perm_denied">A képernyőhöz való hozzáférés nem lett megadva</string>
+    <string name="started_hint">Elindítva. Nyissa meg a játékot vagy videót, és a feliratok felolvasásra kerülnek.</string>
+    <string name="notif_title">A feliratok felolvasása fut</string>
+    <string name="notif_text">A kikapcsoláshoz nyomja meg a Leállítás gombot</string>
+    <string name="notif_stop">Leállítás</string>
+    <string name="err">Hiba: %1$s</string>
+    <string name="btn_ocr">📷 Szöveg felismerése és fordítása a képernyőn</string>
+    <string name="overlay_perm">Engedélyezze az \"Megjelenítés más alkalmazások felett\" lehetőséget ennél az alkalmazásnál, majd nyomja meg újra a gombot</string>
+    <string name="ov_ready">Kész. Koppintson a képernyő szélén lévő 📷 gombra a szöveg felismeréséhez</string>
+    <string name="ov_nothing">Nem található szöveg a képernyőn</string>
+    <string name="ov_original">Eredeti</string>
+    <string name="ov_translation">Fordítás</string>
+    <string name="ov_copy_all">Összes másolása</string>
+    <string name="ov_close">Bezárás</string>
+    <string name="ov_copied">Másolva</string>
+    <string name="ov_notif_title">A képernyőszöveg-felismerés be van kapcsolva</string>
+    <string name="ov_hint">Koppintson bármely szövegre a másoláshoz</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">সাবটাইটেল ভয়েস</string>
+    <string name="read_docs">📄 নথি পড়ুন (PDF, Word, Excel, PowerPoint, বই)</string>
+    <string name="section_sub">পর্দা থেকে ভয়েস সাবটাইটেল</string>
+    <string name="lang_src">পর্দায় সাবটাইটেলের ভাষা:</string>
+    <string name="lang_tts">যে ভাষায় বলবে:</string>
+    <string name="translate_cb">ভাষা আলাদা হলে অনুবাদ করুন (মডেল ডাউনলোড করতে একবার ইন্টারনেট লাগবে)</string>
+    <string name="region_info">পড়ার এলাকা পর্দার উচ্চতার %1$d%% থেকে %2$d%% পর্যন্ত</string>
+    <string name="region_title">সাবটাইটেল এলাকা (পর্দার উচ্চতার শতাংশ):</string>
+    <string name="top_lbl">এলাকা উপর থেকে শুরু:</string>
+    <string name="h_lbl">এলাকার উচ্চতা:</string>
+    <string name="start">▶ সাবটাইটেল পড়া শুরু করুন</string>
+    <string name="stop">■ থামান</string>
+    <string name="note">প্রথমবার চালানোর সময় নির্বাচিত ভাষার জন্য একটি শনাক্তকরণ অভিধান ডাউনলোড হয় (প্রায় ৪-১৫ MB)। কিছু গেম ও অ্যাপ স্ক্রিন ক্যাপচার নিষিদ্ধ করে; তখন সাবটাইটেল পড়া যায় না।</string>
+    <string name="ui_lang">মেনুর ভাষা:</string>
+    <string name="tts_missing">এই ফোনে \"%1$s\" ভাষার কোনো ভয়েস নেই। সেটিংস, টেক্সট-টু-স্পিচ থেকে এটি ইনস্টল করুন।</string>
+    <string name="loading_data">শনাক্তকরণ অভিধান ডাউনলোড হচ্ছে…</string>
+    <string name="data_fail">শনাক্তকরণ অভিধান ডাউনলোড করা যায়নি। আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন।</string>
+    <string name="ocr_fail">টেক্সট শনাক্তকরণ শুরু করা যায়নি</string>
+    <string name="running">সাবটাইটেল পড়া চলছে</string>
+    <string name="tr_loading">অনুবাদ মডেল ডাউনলোড হচ্ছে (একবার)…</string>
+    <string name="tr_ready">অনুবাদ প্রস্তুত</string>
+    <string name="tr_fail">অনুবাদ মডেল ডাউনলোড হয়নি: অনুবাদ ছাড়াই বলা হবে</string>
+    <string name="tr_unsupported">এই অনুবাদের ভাষা সমর্থিত নয়</string>
+    <string name="tts_fail">বাক সংশ্লেষণ শুরু করা যায়নি</string>
+    <string name="perm_denied">পর্দায় প্রবেশাধিকার দেওয়া হয়নি</string>
+    <string name="started_hint">শুরু হয়েছে। গেম বা ভিডিও খুলুন, সাবটাইটেল পড়ে শোনানো হবে।</string>
+    <string name="notif_title">সাবটাইটেল পড়া চলছে</string>
+    <string name="notif_text">বন্ধ করতে থামান চাপুন</string>
+    <string name="notif_stop">থামান</string>
+    <string name="err">ত্রুটি: %1$s</string>
+    <string name="btn_ocr">📷 স্ক্রিনের লেখা শনাক্ত ও অনুবাদ করুন</string>
+    <string name="overlay_perm">এই অ্যাপের জন্য \"অন্যান্য অ্যাপের উপরে দেখান\" অনুমতি দিন, তারপর আবার বোতামটি চাপুন</string>
+    <string name="ov_ready">প্রস্তুত। লেখা শনাক্ত করতে স্ক্রিনের প্রান্তে 📷 বোতামে ট্যাপ করুন</string>
+    <string name="ov_nothing">স্ক্রিনে কোনো লেখা পাওয়া যায়নি</string>
+    <string name="ov_original">মূল</string>
+    <string name="ov_translation">অনুবাদ</string>
+    <string name="ov_copy_all">সব কপি করুন</string>
+    <string name="ov_close">বন্ধ করুন</string>
+    <string name="ov_copied">কপি হয়েছে</string>
+    <string name="ov_notif_title">স্ক্রিনের লেখা শনাক্তকরণ চালু আছে</string>
+    <string name="ov_hint">কপি করতে যেকোনো লেখায় ট্যাপ করুন</string>
+</resources>

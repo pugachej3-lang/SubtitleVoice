@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">字幕语音</string>
+    <string name="read_docs">📄 朗读文档（PDF、Word、Excel、PowerPoint、书籍）</string>
+    <string name="section_sub">朗读屏幕上的字幕</string>
+    <string name="lang_src">屏幕上的字幕语言：</string>
+    <string name="lang_tts">朗读语言：</string>
+    <string name="translate_cb">语言不同时进行翻译（首次需联网下载模型）</string>
+    <string name="region_info">朗读区域：屏幕高度的 %1$d%% 至 %2$d%%</string>
+    <string name="region_title">字幕区域（屏幕高度的百分比）：</string>
+    <string name="top_lbl">区域距顶部：</string>
+    <string name="h_lbl">区域高度：</string>
+    <string name="start">▶ 开始朗读字幕</string>
+    <string name="stop">■ 停止</string>
+    <string name="note">首次运行时会下载所选语言的识别词典（约 4-15 MB）。部分游戏和应用禁止截屏，此时无法读取字幕。</string>
+    <string name="ui_lang">菜单语言：</string>
+    <string name="tts_missing">此手机没有“%1$s”语言的语音。请在设置、文字转语音中安装。</string>
+    <string name="loading_data">正在下载识别词典…</string>
+    <string name="data_fail">无法下载识别词典。请检查网络连接。</string>
+    <string name="ocr_fail">无法启动文字识别</string>
+    <string name="running">字幕朗读正在运行</string>
+    <string name="tr_loading">正在下载翻译模型（仅一次）…</string>
+    <string name="tr_ready">翻译已就绪</string>
+    <string name="tr_fail">翻译模型未下载：将不翻译直接朗读</string>
+    <string name="tr_unsupported">不支持此翻译语言</string>
+    <string name="tts_fail">无法启动语音合成</string>
+    <string name="perm_denied">未授予屏幕访问权限</string>
+    <string name="started_hint">已启动。打开游戏或视频，字幕将被朗读。</string>
+    <string name="notif_title">字幕朗读正在运行</string>
+    <string name="notif_text">点按“停止”即可关闭</string>
+    <string name="notif_stop">停止</string>
+    <string name="err">错误：%1$s</string>
+    <string name="btn_ocr">📷 识别并翻译屏幕上的文字</string>
+    <string name="overlay_perm">请为此应用允许\"显示在其他应用的上层\"，然后再次点击按钮</string>
+    <string name="ov_ready">已就绪。点击屏幕边缘的 📷 按钮即可识别文字</string>
+    <string name="ov_nothing">屏幕上未找到文字</string>
+    <string name="ov_original">原文</string>
+    <string name="ov_translation">译文</string>
+    <string name="ov_copy_all">全部复制</string>
+    <string name="ov_close">关闭</string>
+    <string name="ov_copied">已复制</string>
+    <string name="ov_notif_title">屏幕文字识别已开启</string>
+    <string name="ov_hint">点击任意文字即可复制</string>
+</resources>

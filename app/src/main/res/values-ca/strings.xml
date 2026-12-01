@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Veu de subtítols</string>
+    <string name="read_docs">📄 Llegeix documents (PDF, Word, Excel, PowerPoint, llibres)</string>
+    <string name="section_sub">Subtítols en veu des de la pantalla</string>
+    <string name="lang_src">Idioma dels subtítols a la pantalla:</string>
+    <string name="lang_tts">Parla en l\'idioma:</string>
+    <string name="translate_cb">Tradueix si els idiomes difereixen (cal internet una vegada per baixar el model)</string>
+    <string name="region_info">Àrea de lectura del %1$d%% al %2$d%% de l\'alçada de la pantalla</string>
+    <string name="region_title">Àrea de subtítols (percentatge de l\'alçada de la pantalla):</string>
+    <string name="top_lbl">L\'àrea comença des de dalt:</string>
+    <string name="h_lbl">Alçada de l\'àrea:</string>
+    <string name="start">▶ Comença a locutar els subtítols</string>
+    <string name="stop">■ Atura</string>
+    <string name="note">A la primera execució es baixa un diccionari de reconeixement per a l\'idioma triat (uns 4-15 MB). Alguns jocs i aplicacions prohibeixen la captura de pantalla; llavors no es poden llegir els subtítols.</string>
+    <string name="ui_lang">Idioma del menú:</string>
+    <string name="tts_missing">Aquest telèfon no té veu per a l\'idioma \"%1$s\". Instal·la-la a Configuració, Text a veu.</string>
+    <string name="loading_data">S\'està baixant el diccionari de reconeixement…</string>
+    <string name="data_fail">No s\'ha pogut baixar el diccionari de reconeixement. Comprova la connexió a internet.</string>
+    <string name="ocr_fail">No s\'ha pogut iniciar el reconeixement de text</string>
+    <string name="running">La locució de subtítols està en marxa</string>
+    <string name="tr_loading">S\'està baixant el model de traducció (una vegada)…</string>
+    <string name="tr_ready">La traducció està a punt</string>
+    <string name="tr_fail">El model de traducció no s\'ha baixat: es parlarà sense traducció</string>
+    <string name="tr_unsupported">Aquest idioma de traducció no és compatible</string>
+    <string name="tts_fail">No s\'ha pogut iniciar la síntesi de veu</string>
+    <string name="perm_denied">No s\'ha concedit l\'accés a la pantalla</string>
+    <string name="started_hint">Iniciat. Obre el joc o el vídeo i es locutaran els subtítols.</string>
+    <string name="notif_title">La locució de subtítols està en marxa</string>
+    <string name="notif_text">Prem Atura per desactivar-la</string>
+    <string name="notif_stop">Atura</string>
+    <string name="err">Error: %1$s</string>
+    <string name="btn_ocr">📷 Reconeix i tradueix el text de la pantalla</string>
+    <string name="overlay_perm">Permet \"Mostra sobre altres aplicacions\" per a aquesta aplicació i després torna a prémer el botó</string>
+    <string name="ov_ready">Llest. Toca el botó 📷 a la vora de la pantalla per reconèixer text</string>
+    <string name="ov_nothing">No s\'ha trobat cap text a la pantalla</string>
+    <string name="ov_original">Original</string>
+    <string name="ov_translation">Traducció</string>
+    <string name="ov_copy_all">Copia-ho tot</string>
+    <string name="ov_close">Tanca</string>
+    <string name="ov_copied">Copiat</string>
+    <string name="ov_notif_title">El reconeixement de text de la pantalla està activat</string>
+    <string name="ov_hint">Toca qualsevol text per copiar-lo</string>
+</resources>

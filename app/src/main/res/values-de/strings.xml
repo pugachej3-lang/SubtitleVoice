@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Untertitel-Stimme</string>
+    <string name="read_docs">📄 Dokumente lesen (PDF, Word, Excel, PowerPoint, Bücher)</string>
+    <string name="section_sub">Gesprochene Untertitel vom Bildschirm</string>
+    <string name="lang_src">Untertitelsprache auf dem Bildschirm:</string>
+    <string name="lang_tts">Sprechen in der Sprache:</string>
+    <string name="translate_cb">Übersetzen, wenn die Sprachen verschieden sind (Internet wird einmal zum Laden des Modells benötigt)</string>
+    <string name="region_info">Lesebereich von %1$d%% bis %2$d%% der Bildschirmhöhe</string>
+    <string name="region_title">Untertitelbereich (Prozent der Bildschirmhöhe):</string>
+    <string name="top_lbl">Bereich beginnt von oben:</string>
+    <string name="h_lbl">Bereichshöhe:</string>
+    <string name="start">▶ Untertitel-Vorlesen starten</string>
+    <string name="stop">■ Stopp</string>
+    <string name="note">Beim ersten Start wird ein Erkennungswörterbuch für die gewählte Sprache heruntergeladen (etwa 4-15 MB). Einige Spiele und Apps verbieten Bildschirmaufnahmen; dann können Untertitel nicht gelesen werden.</string>
+    <string name="ui_lang">Menüsprache:</string>
+    <string name="tts_missing">Dieses Telefon hat keine Stimme für die Sprache \"%1$s\". Installieren Sie sie unter Einstellungen, Text-in-Sprache.</string>
+    <string name="loading_data">Erkennungswörterbuch wird heruntergeladen…</string>
+    <string name="data_fail">Das Erkennungswörterbuch konnte nicht heruntergeladen werden. Prüfen Sie Ihre Internetverbindung.</string>
+    <string name="ocr_fail">Texterkennung konnte nicht gestartet werden</string>
+    <string name="running">Untertitel-Vorlesen läuft</string>
+    <string name="tr_loading">Übersetzungsmodell wird heruntergeladen (einmalig)…</string>
+    <string name="tr_ready">Übersetzung ist bereit</string>
+    <string name="tr_fail">Übersetzungsmodell wurde nicht heruntergeladen: Sprechen ohne Übersetzung</string>
+    <string name="tr_unsupported">Diese Übersetzungssprache wird nicht unterstützt</string>
+    <string name="tts_fail">Sprachsynthese konnte nicht gestartet werden</string>
+    <string name="perm_denied">Bildschirmzugriff wurde nicht erteilt</string>
+    <string name="started_hint">Gestartet. Öffnen Sie das Spiel oder Video, die Untertitel werden vorgelesen.</string>
+    <string name="notif_title">Untertitel-Vorlesen läuft</string>
+    <string name="notif_text">Zum Ausschalten auf Stopp tippen</string>
+    <string name="notif_stop">Stopp</string>
+    <string name="err">Fehler: %1$s</string>
+    <string name="btn_ocr">📷 Text auf dem Bildschirm erkennen und übersetzen</string>
+    <string name="overlay_perm">Erlaube für diese App \"Über anderen Apps einblenden\" und tippe dann erneut auf die Schaltfläche</string>
+    <string name="ov_ready">Bereit. Tippe auf die 📷-Schaltfläche am Bildschirmrand, um Text zu erkennen</string>
+    <string name="ov_nothing">Kein Text auf dem Bildschirm gefunden</string>
+    <string name="ov_original">Original</string>
+    <string name="ov_translation">Übersetzung</string>
+    <string name="ov_copy_all">Alles kopieren</string>
+    <string name="ov_close">Schließen</string>
+    <string name="ov_copied">Kopiert</string>
+    <string name="ov_notif_title">Bildschirmtexterkennung ist aktiv</string>
+    <string name="ov_hint">Tippe auf einen Text, um ihn zu kopieren</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">సబ్‌టైటిల్ వాయిస్</string>
+    <string name="read_docs">📄 పత్రాలను చదువు (PDF, Word, Excel, PowerPoint, పుస్తకాలు)</string>
+    <string name="section_sub">స్క్రీన్ నుండి సబ్‌టైటిళ్లను వినిపించడం</string>
+    <string name="lang_src">స్క్రీన్‌పై సబ్‌టైటిల్ భాష:</string>
+    <string name="lang_tts">మాట్లాడే భాష:</string>
+    <string name="translate_cb">భాషలు వేరైతే అనువదించు (మోడల్ డౌన్‌లోడ్ కోసం ఒకసారి ఇంటర్నెట్ అవసరం)</string>
+    <string name="region_info">స్క్రీన్ ఎత్తులో %1$d%% నుండి %2$d%% వరకు చదివే ప్రాంతం</string>
+    <string name="region_title">సబ్‌టైటిల్ ప్రాంతం (స్క్రీన్ ఎత్తులో శాతం):</string>
+    <string name="top_lbl">ప్రాంతం పై నుండి మొదలవుతుంది:</string>
+    <string name="h_lbl">ప్రాంతం ఎత్తు:</string>
+    <string name="start">▶ సబ్‌టైటిళ్లను వినిపించడం ప్రారంభించు</string>
+    <string name="stop">■ ఆపు</string>
+    <string name="note">మొదటిసారి నడిపినప్పుడు ఎంచుకున్న భాషకు గుర్తింపు నిఘంటువు డౌన్‌లోడ్ అవుతుంది (సుమారు 4-15 MB). కొన్ని గేమ్‌లు, యాప్‌లు స్క్రీన్ క్యాప్చర్‌ను నిషేధిస్తాయి; అప్పుడు సబ్‌టైటిళ్లను చదవలేము.</string>
+    <string name="ui_lang">మెనూ భాష:</string>
+    <string name="tts_missing">ఈ ఫోన్‌లో \"%1$s\" భాషకు వాయిస్ లేదు. సెట్టింగ్‌లు, టెక్స్ట్-టు-స్పీచ్‌లో ఇన్‌స్టాల్ చేయండి.</string>
+    <string name="loading_data">గుర్తింపు నిఘంటువు డౌన్‌లోడ్ అవుతోంది…</string>
+    <string name="data_fail">గుర్తింపు నిఘంటువును డౌన్‌లోడ్ చేయలేకపోయాం. మీ ఇంటర్నెట్ కనెక్షన్‌ను తనిఖీ చేయండి.</string>
+    <string name="ocr_fail">టెక్స్ట్ గుర్తింపును ప్రారంభించలేకపోయాం</string>
+    <string name="running">సబ్‌టైటిళ్లను వినిపించడం నడుస్తోంది</string>
+    <string name="tr_loading">అనువాద మోడల్ డౌన్‌లోడ్ అవుతోంది (ఒకసారి)…</string>
+    <string name="tr_ready">అనువాదం సిద్ధంగా ఉంది</string>
+    <string name="tr_fail">అనువాద మోడల్ డౌన్‌లోడ్ కాలేదు: అనువాదం లేకుండా మాట్లాడుతోంది</string>
+    <string name="tr_unsupported">ఈ అనువాద భాషకు మద్దతు లేదు</string>
+    <string name="tts_fail">స్పీచ్ సింథసిస్‌ను ప్రారంభించలేకపోయాం</string>
+    <string name="perm_denied">స్క్రీన్ యాక్సెస్ ఇవ్వలేదు</string>
+    <string name="started_hint">ప్రారంభమైంది. గేమ్ లేదా వీడియోను తెరవండి, సబ్‌టైటిళ్లు వినిపిస్తాయి.</string>
+    <string name="notif_title">సబ్‌టైటిళ్లను వినిపించడం నడుస్తోంది</string>
+    <string name="notif_text">ఆఫ్ చేయడానికి ఆపు నొక్కండి</string>
+    <string name="notif_stop">ఆపు</string>
+    <string name="err">లోపం: %1$s</string>
+    <string name="btn_ocr">📷 స్క్రీన్‌పై ఉన్న వచనాన్ని గుర్తించి అనువదించండి</string>
+    <string name="overlay_perm">ఈ యాప్‌కు \"ఇతర యాప్‌ల పైన ప్రదర్శించు\" అనుమతిని ఇచ్చి, ఆపై బటన్‌ను మళ్లీ నొక్కండి</string>
+    <string name="ov_ready">సిద్ధం. వచనాన్ని గుర్తించడానికి స్క్రీన్ అంచున ఉన్న 📷 బటన్‌ను నొక్కండి</string>
+    <string name="ov_nothing">స్క్రీన్‌పై వచనం ఏదీ కనుగొనబడలేదు</string>
+    <string name="ov_original">అసలు</string>
+    <string name="ov_translation">అనువాదం</string>
+    <string name="ov_copy_all">అన్నీ కాపీ చేయి</string>
+    <string name="ov_close">మూసివేయి</string>
+    <string name="ov_copied">కాపీ చేయబడింది</string>
+    <string name="ov_notif_title">స్క్రీన్ వచన గుర్తింపు ఆన్‌లో ఉంది</string>
+    <string name="ov_hint">కాపీ చేయడానికి ఏదైనా వచనాన్ని నొక్కండి</string>
+</resources>

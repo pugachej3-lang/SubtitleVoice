@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">صوت الترجمة</string>
+    <string name="read_docs">📄 قراءة المستندات (PDF وWord وExcel وPowerPoint والكتب)</string>
+    <string name="section_sub">ترجمات صوتية من الشاشة</string>
+    <string name="lang_src">لغة الترجمة على الشاشة:</string>
+    <string name="lang_tts">التحدث بلغة:</string>
+    <string name="translate_cb">ترجم إذا اختلفت اللغات (يلزم الإنترنت مرة واحدة لتنزيل النموذج)</string>
+    <string name="region_info">منطقة القراءة من %1$d%% إلى %2$d%% من ارتفاع الشاشة</string>
+    <string name="region_title">منطقة الترجمة (نسبة مئوية من ارتفاع الشاشة):</string>
+    <string name="top_lbl">تبدأ المنطقة من الأعلى:</string>
+    <string name="h_lbl">ارتفاع المنطقة:</string>
+    <string name="start">▶ ابدأ نطق الترجمة</string>
+    <string name="stop">■ إيقاف</string>
+    <string name="note">عند التشغيل الأول يتم تنزيل قاموس تعرّف للغة المختارة (حوالي 4-15 ميغابايت). بعض الألعاب والتطبيقات تمنع التقاط الشاشة؛ وعندها لا يمكن قراءة الترجمة.</string>
+    <string name="ui_lang">لغة القائمة:</string>
+    <string name="tts_missing">لا يوجد في هذا الهاتف صوت للغة \"%1$s\". ثبّته من الإعدادات، تحويل النص إلى كلام.</string>
+    <string name="loading_data">جارٍ تنزيل قاموس التعرّف…</string>
+    <string name="data_fail">تعذّر تنزيل قاموس التعرّف. تحقق من اتصالك بالإنترنت.</string>
+    <string name="ocr_fail">تعذّر بدء التعرّف على النص</string>
+    <string name="running">نطق الترجمة قيد التشغيل</string>
+    <string name="tr_loading">جارٍ تنزيل نموذج الترجمة (مرة واحدة)…</string>
+    <string name="tr_ready">الترجمة جاهزة</string>
+    <string name="tr_fail">لم يتم تنزيل نموذج الترجمة: سيتم النطق بدون ترجمة</string>
+    <string name="tr_unsupported">لغة الترجمة هذه غير مدعومة</string>
+    <string name="tts_fail">تعذّر بدء تركيب الكلام</string>
+    <string name="perm_denied">لم يتم منح الوصول إلى الشاشة</string>
+    <string name="started_hint">بدأ التشغيل. افتح اللعبة أو الفيديو وسيتم نطق الترجمة.</string>
+    <string name="notif_title">نطق الترجمة قيد التشغيل</string>
+    <string name="notif_text">اضغط إيقاف لإيقافه</string>
+    <string name="notif_stop">إيقاف</string>
+    <string name="err">خطأ: %1$s</string>
+    <string name="btn_ocr">📷 التعرف على النص على الشاشة وترجمته</string>
+    <string name="overlay_perm">اسمح بـ \"العرض فوق التطبيقات الأخرى\" لهذا التطبيق، ثم اضغط الزر مرة أخرى</string>
+    <string name="ov_ready">جاهز. اضغط على زر 📷 على حافة الشاشة للتعرف على النص</string>
+    <string name="ov_nothing">لم يتم العثور على نص على الشاشة</string>
+    <string name="ov_original">الأصل</string>
+    <string name="ov_translation">الترجمة</string>
+    <string name="ov_copy_all">نسخ الكل</string>
+    <string name="ov_close">إغلاق</string>
+    <string name="ov_copied">تم النسخ</string>
+    <string name="ov_notif_title">التعرف على نص الشاشة قيد التشغيل</string>
+    <string name="ov_hint">اضغط على أي نص لنسخه</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Subtitrų balsas</string>
+    <string name="read_docs">📄 Skaityti dokumentus (PDF, Word, Excel, PowerPoint, knygos)</string>
+    <string name="section_sub">Ekrano subtitrų įgarsinimas</string>
+    <string name="lang_src">Subtitrų kalba ekrane:</string>
+    <string name="lang_tts">Kalbėti kalba:</string>
+    <string name="translate_cb">Versti, jei kalbos skiriasi (modeliui atsisiųsti vieną kartą reikia interneto)</string>
+    <string name="region_info">Skaitymo sritis nuo %1$d%% iki %2$d%% ekrano aukščio</string>
+    <string name="region_title">Subtitrų sritis (ekrano aukščio procentais):</string>
+    <string name="top_lbl">Sritis prasideda nuo viršaus:</string>
+    <string name="h_lbl">Srities aukštis:</string>
+    <string name="start">▶ Pradėti subtitrų įgarsinimą</string>
+    <string name="stop">■ Stop</string>
+    <string name="note">Pirmą kartą paleidus atsisiunčiamas pasirinktos kalbos atpažinimo žodynas (apie 4–15 MB). Kai kurie žaidimai ir programos draudžia ekrano fiksavimą; tada subtitrų nuskaityti nepavyks.</string>
+    <string name="ui_lang">Meniu kalba:</string>
+    <string name="tts_missing">Šiame telefone nėra „%1$s“ kalbos balso. Įdiekite jį nustatymuose, teksto konvertavimo į kalbą skiltyje.</string>
+    <string name="loading_data">Atsisiunčiamas atpažinimo žodynas…</string>
+    <string name="data_fail">Nepavyko atsisiųsti atpažinimo žodyno. Patikrinkite interneto ryšį.</string>
+    <string name="ocr_fail">Nepavyko paleisti teksto atpažinimo</string>
+    <string name="running">Subtitrai įgarsinami</string>
+    <string name="tr_loading">Atsisiunčiamas vertimo modelis (vieną kartą)…</string>
+    <string name="tr_ready">Vertimas paruoštas</string>
+    <string name="tr_fail">Vertimo modelis nebuvo atsisiųstas: kalbama be vertimo</string>
+    <string name="tr_unsupported">Ši vertimo kalba nepalaikoma</string>
+    <string name="tts_fail">Nepavyko paleisti kalbos sintezės</string>
+    <string name="perm_denied">Prieiga prie ekrano nesuteikta</string>
+    <string name="started_hint">Paleista. Atidarykite žaidimą ar vaizdo įrašą ir subtitrai bus įgarsinti.</string>
+    <string name="notif_title">Subtitrai įgarsinami</string>
+    <string name="notif_text">Paspauskite Stop, kad išjungtumėte</string>
+    <string name="notif_stop">Stop</string>
+    <string name="err">Klaida: %1$s</string>
+    <string name="btn_ocr">📷 Atpažinti ir išversti tekstą ekrane</string>
+    <string name="overlay_perm">Leiskite šiai programai \"Rodyti virš kitų programų\", tada dar kartą paspauskite mygtuką</string>
+    <string name="ov_ready">Paruošta. Bakstelėkite 📷 mygtuką ekrano krašte, kad atpažintumėte tekstą</string>
+    <string name="ov_nothing">Ekrane teksto nerasta</string>
+    <string name="ov_original">Originalas</string>
+    <string name="ov_translation">Vertimas</string>
+    <string name="ov_copy_all">Kopijuoti viską</string>
+    <string name="ov_close">Uždaryti</string>
+    <string name="ov_copied">Nukopijuota</string>
+    <string name="ov_notif_title">Ekrano teksto atpažinimas įjungtas</string>
+    <string name="ov_hint">Bakstelėkite bet kurį tekstą, kad jį nukopijuotumėte</string>
+</resources>

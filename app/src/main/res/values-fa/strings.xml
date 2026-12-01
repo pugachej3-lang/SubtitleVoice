@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">صدای زیرنویس</string>
+    <string name="read_docs">📄 خواندن اسناد (PDF, Word, Excel, PowerPoint، کتاب‌ها)</string>
+    <string name="section_sub">زیرنویس صوتی از روی صفحه</string>
+    <string name="lang_src">زبان زیرنویس روی صفحه:</string>
+    <string name="lang_tts">گفتار به زبان:</string>
+    <string name="translate_cb">اگر زبان‌ها متفاوت‌اند ترجمه کن (برای دانلود مدل یک بار اینترنت لازم است)</string>
+    <string name="region_info">ناحیه خواندن از %1$d%% تا %2$d%% ارتفاع صفحه</string>
+    <string name="region_title">ناحیه زیرنویس (درصد ارتفاع صفحه):</string>
+    <string name="top_lbl">شروع ناحیه از بالا:</string>
+    <string name="h_lbl">ارتفاع ناحیه:</string>
+    <string name="start">▶ شروع خواندن زیرنویس</string>
+    <string name="stop">■ توقف</string>
+    <string name="note">در اولین اجرا، یک واژه‌نامه تشخیص برای زبان انتخاب‌شده دانلود می‌شود (حدود ۴ تا ۱۵ مگابایت). برخی بازی‌ها و برنامه‌ها ضبط صفحه را ممنوع می‌کنند؛ در این صورت زیرنویس قابل خواندن نیست.</string>
+    <string name="ui_lang">زبان منو:</string>
+    <string name="tts_missing">این گوشی صدایی برای زبان «%1$s» ندارد. آن را در تنظیمات، تبدیل متن به گفتار نصب کنید.</string>
+    <string name="loading_data">در حال دانلود واژه‌نامه تشخیص…</string>
+    <string name="data_fail">دانلود واژه‌نامه تشخیص ممکن نشد. اتصال اینترنت را بررسی کنید.</string>
+    <string name="ocr_fail">شروع تشخیص متن ممکن نشد</string>
+    <string name="running">خواندن زیرنویس در حال اجراست</string>
+    <string name="tr_loading">در حال دانلود مدل ترجمه (یک بار)…</string>
+    <string name="tr_ready">ترجمه آماده است</string>
+    <string name="tr_fail">مدل ترجمه دانلود نشد: خواندن بدون ترجمه</string>
+    <string name="tr_unsupported">این زبان ترجمه پشتیبانی نمی‌شود</string>
+    <string name="tts_fail">شروع تولید گفتار ممکن نشد</string>
+    <string name="perm_denied">دسترسی به صفحه داده نشد</string>
+    <string name="started_hint">شروع شد. بازی یا ویدیو را باز کنید تا زیرنویس خوانده شود.</string>
+    <string name="notif_title">خواندن زیرنویس در حال اجراست</string>
+    <string name="notif_text">برای خاموش کردن، توقف را بزنید</string>
+    <string name="notif_stop">توقف</string>
+    <string name="err">خطا: %1$s</string>
+    <string name="btn_ocr">📷 تشخیص و ترجمهٔ متن روی صفحه</string>
+    <string name="overlay_perm">مجوز \"نمایش روی سایر برنامه‌ها\" را برای این برنامه بدهید و دوباره دکمه را فشار دهید</string>
+    <string name="ov_ready">آماده است. برای تشخیص متن، روی دکمهٔ 📷 در لبهٔ صفحه ضربه بزنید</string>
+    <string name="ov_nothing">متنی روی صفحه پیدا نشد</string>
+    <string name="ov_original">اصلی</string>
+    <string name="ov_translation">ترجمه</string>
+    <string name="ov_copy_all">کپی همه</string>
+    <string name="ov_close">بستن</string>
+    <string name="ov_copied">کپی شد</string>
+    <string name="ov_notif_title">تشخیص متن صفحه روشن است</string>
+    <string name="ov_hint">برای کپی، روی هر متنی ضربه بزنید</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Boses ng Subtitle</string>
+    <string name="read_docs">📄 Magbasa ng dokumento (PDF, Word, Excel, PowerPoint, mga libro)</string>
+    <string name="section_sub">Boses para sa subtitle mula sa screen</string>
+    <string name="lang_src">Wika ng subtitle sa screen:</string>
+    <string name="lang_tts">Magsalita sa wikang:</string>
+    <string name="translate_cb">Isalin kung magkaiba ang mga wika (kailangan ng internet nang isang beses para i-download ang model)</string>
+    <string name="region_info">Lugar ng pagbasa mula %1$d%% hanggang %2$d%% ng taas ng screen</string>
+    <string name="region_title">Lugar ng subtitle (porsiyento ng taas ng screen):</string>
+    <string name="top_lbl">Nagsisimula ang lugar mula sa itaas:</string>
+    <string name="h_lbl">Taas ng lugar:</string>
+    <string name="start">▶ Simulan ang pagbasa ng subtitle</string>
+    <string name="stop">■ Ihinto</string>
+    <string name="note">Sa unang pagpapatakbo, dina-download ang recognition dictionary para sa napiling wika (humigit-kumulang 4-15 MB). Ipinagbabawal ng ilang laro at app ang screen capture; hindi mababasa ang mga subtitle kapag ganoon.</string>
+    <string name="ui_lang">Wika ng menu:</string>
+    <string name="tts_missing">Walang boses ang teleponong ito para sa wikang \"%1$s\". I-install ito sa Settings, Text-to-speech.</string>
+    <string name="loading_data">Dina-download ang recognition dictionary…</string>
+    <string name="data_fail">Hindi ma-download ang recognition dictionary. Suriin ang iyong koneksyon sa internet.</string>
+    <string name="ocr_fail">Hindi masimulan ang pagkilala ng teksto</string>
+    <string name="running">Tumatakbo ang pagbasa ng subtitle</string>
+    <string name="tr_loading">Dina-download ang translation model (isang beses)…</string>
+    <string name="tr_ready">Handa na ang pagsasalin</string>
+    <string name="tr_fail">Hindi na-download ang translation model: nagsasalita nang walang pagsasalin</string>
+    <string name="tr_unsupported">Hindi sinusuportahan ang wikang ito para sa pagsasalin</string>
+    <string name="tts_fail">Hindi masimulan ang speech synthesis</string>
+    <string name="perm_denied">Hindi ibinigay ang access sa screen</string>
+    <string name="started_hint">Nagsimula na. Buksan ang laro o video at babasahin ang mga subtitle.</string>
+    <string name="notif_title">Tumatakbo ang pagbasa ng subtitle</string>
+    <string name="notif_text">Pindutin ang Ihinto para patayin</string>
+    <string name="notif_stop">Ihinto</string>
+    <string name="err">Error: %1$s</string>
+    <string name="btn_ocr">📷 Kilalanin at isalin ang text sa screen</string>
+    <string name="overlay_perm">Payagan ang \"Ipakita sa ibabaw ng iba pang app\" para sa app na ito, pagkatapos ay pindutin muli ang button</string>
+    <string name="ov_ready">Handa na. I-tap ang 📷 button sa gilid ng screen para kilalanin ang text</string>
+    <string name="ov_nothing">Walang nahanap na text sa screen</string>
+    <string name="ov_original">Orihinal</string>
+    <string name="ov_translation">Salin</string>
+    <string name="ov_copy_all">Kopyahin lahat</string>
+    <string name="ov_close">Isara</string>
+    <string name="ov_copied">Nakopya</string>
+    <string name="ov_notif_title">Naka-on ang pagkilala ng text sa screen</string>
+    <string name="ov_hint">I-tap ang anumang text para kopyahin ito</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Llais Isdeitlau</string>
+    <string name="read_docs">📄 Darllen dogfennau (PDF, Word, Excel, PowerPoint, llyfrau)</string>
+    <string name="section_sub">Isdeitlau llafar o\'r sgrin</string>
+    <string name="lang_src">Iaith yr isdeitlau ar y sgrin:</string>
+    <string name="lang_tts">Siarad yn yr iaith:</string>
+    <string name="translate_cb">Cyfieithu os yw\'r ieithoedd yn wahanol (angen rhyngrwyd unwaith i lawrlwytho\'r model)</string>
+    <string name="region_info">Ardal ddarllen o %1$d%% i %2$d%% o uchder y sgrin</string>
+    <string name="region_title">Ardal isdeitlau (canran o uchder y sgrin):</string>
+    <string name="top_lbl">Mae\'r ardal yn dechrau o\'r top:</string>
+    <string name="h_lbl">Uchder yr ardal:</string>
+    <string name="start">▶ Dechrau llefaru isdeitlau</string>
+    <string name="stop">■ Stopio</string>
+    <string name="note">Wrth redeg am y tro cyntaf, caiff geiriadur adnabod ar gyfer yr iaith a ddewiswyd ei lawrlwytho (tua 4-15 MB). Mae rhai gemau ac apiau\'n gwahardd dal y sgrin; yna ni ellir darllen yr isdeitlau.</string>
+    <string name="ui_lang">Iaith y ddewislen:</string>
+    <string name="tts_missing">Does gan y ffôn hwn ddim llais ar gyfer yr iaith \"%1$s\". Gosodwch ef yn Gosodiadau, Testun-i-leferydd.</string>
+    <string name="loading_data">Yn lawrlwytho geiriadur adnabod…</string>
+    <string name="data_fail">Methu lawrlwytho\'r geiriadur adnabod. Gwiriwch eich cysylltiad rhyngrwyd.</string>
+    <string name="ocr_fail">Methu dechrau adnabod testun</string>
+    <string name="running">Mae llefaru isdeitlau ar waith</string>
+    <string name="tr_loading">Yn lawrlwytho model cyfieithu (unwaith)…</string>
+    <string name="tr_ready">Mae\'r cyfieithiad yn barod</string>
+    <string name="tr_fail">Ni lawrlwythwyd y model cyfieithu: siarad heb gyfieithu</string>
+    <string name="tr_unsupported">Nid yw\'r iaith gyfieithu hon yn cael ei chefnogi</string>
+    <string name="tts_fail">Methu dechrau syntheseiddio lleferydd</string>
+    <string name="perm_denied">Ni roddwyd mynediad i\'r sgrin</string>
+    <string name="started_hint">Wedi dechrau. Agorwch y gêm neu\'r fideo a bydd yr isdeitlau\'n cael eu llefaru.</string>
+    <string name="notif_title">Mae llefaru isdeitlau ar waith</string>
+    <string name="notif_text">Pwyswch Stopio i\'w ddiffodd</string>
+    <string name="notif_stop">Stopio</string>
+    <string name="err">Gwall: %1$s</string>
+    <string name="btn_ocr">📷 Adnabod a chyfieithu testun ar y sgrin</string>
+    <string name="overlay_perm">Caniatewch \"Dangos dros apiau eraill\" ar gyfer yr ap hwn, yna pwyswch y botwm eto</string>
+    <string name="ov_ready">Barod. Tapiwch y botwm 📷 ar ymyl y sgrin i adnabod testun</string>
+    <string name="ov_nothing">Heb ddod o hyd i unrhyw destun ar y sgrin</string>
+    <string name="ov_original">Gwreiddiol</string>
+    <string name="ov_translation">Cyfieithiad</string>
+    <string name="ov_copy_all">Copïo popeth</string>
+    <string name="ov_close">Cau</string>
+    <string name="ov_copied">Wedi copïo</string>
+    <string name="ov_notif_title">Mae adnabod testun y sgrin ymlaen</string>
+    <string name="ov_hint">Tapiwch unrhyw destun i\'w gopïo</string>
+</resources>

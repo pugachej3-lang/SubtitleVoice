@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">सबटाइटल आवाज़</string>
+    <string name="read_docs">📄 दस्तावेज़ पढ़ें (PDF, Word, Excel, PowerPoint, किताबें)</string>
+    <string name="section_sub">स्क्रीन से आवाज़ में सबटाइटल</string>
+    <string name="lang_src">स्क्रीन पर सबटाइटल की भाषा:</string>
+    <string name="lang_tts">इस भाषा में बोलें:</string>
+    <string name="translate_cb">भाषाएँ अलग हों तो अनुवाद करें (मॉडल डाउनलोड करने के लिए एक बार इंटरनेट चाहिए)</string>
+    <string name="region_info">स्क्रीन की ऊँचाई के %1$d%% से %2$d%% तक पढ़ने का क्षेत्र</string>
+    <string name="region_title">सबटाइटल क्षेत्र (स्क्रीन की ऊँचाई का प्रतिशत):</string>
+    <string name="top_lbl">क्षेत्र ऊपर से शुरू होता है:</string>
+    <string name="h_lbl">क्षेत्र की ऊँचाई:</string>
+    <string name="start">▶ सबटाइटल बोलना शुरू करें</string>
+    <string name="stop">■ रोकें</string>
+    <string name="note">पहली बार चलाने पर चुनी गई भाषा के लिए पहचान शब्दकोश डाउनलोड होता है (लगभग 4-15 MB)। कुछ गेम और ऐप स्क्रीन कैप्चर पर रोक लगाते हैं; तब सबटाइटल नहीं पढ़े जा सकते।</string>
+    <string name="ui_lang">मेनू की भाषा:</string>
+    <string name="tts_missing">इस फ़ोन में \"%1$s\" भाषा के लिए आवाज़ नहीं है। इसे सेटिंग, टेक्स्ट-टू-स्पीच में इंस्टॉल करें।</string>
+    <string name="loading_data">पहचान शब्दकोश डाउनलोड हो रहा है…</string>
+    <string name="data_fail">पहचान शब्दकोश डाउनलोड नहीं हो सका। अपना इंटरनेट कनेक्शन जाँचें।</string>
+    <string name="ocr_fail">टेक्स्ट पहचान शुरू नहीं हो सकी</string>
+    <string name="running">सबटाइटल बोलना चल रहा है</string>
+    <string name="tr_loading">अनुवाद मॉडल डाउनलोड हो रहा है (एक बार)…</string>
+    <string name="tr_ready">अनुवाद तैयार है</string>
+    <string name="tr_fail">अनुवाद मॉडल डाउनलोड नहीं हुआ: बिना अनुवाद के बोल रहा है</string>
+    <string name="tr_unsupported">यह अनुवाद भाषा समर्थित नहीं है</string>
+    <string name="tts_fail">वाणी संश्लेषण शुरू नहीं हो सका</string>
+    <string name="perm_denied">स्क्रीन की अनुमति नहीं दी गई</string>
+    <string name="started_hint">शुरू हो गया। गेम या वीडियो खोलें और सबटाइटल बोले जाएँगे।</string>
+    <string name="notif_title">सबटाइटल बोलना चल रहा है</string>
+    <string name="notif_text">बंद करने के लिए रोकें दबाएँ</string>
+    <string name="notif_stop">रोकें</string>
+    <string name="err">त्रुटि: %1$s</string>
+    <string name="btn_ocr">📷 स्क्रीन पर मौजूद टेक्स्ट पहचानें और अनुवाद करें</string>
+    <string name="overlay_perm">इस ऐप के लिए \"अन्य ऐप्लिकेशन के ऊपर दिखाएं\" की अनुमति दें, फिर बटन दोबारा दबाएं</string>
+    <string name="ov_ready">तैयार। टेक्स्ट पहचानने के लिए स्क्रीन के किनारे पर 📷 बटन पर टैप करें</string>
+    <string name="ov_nothing">स्क्रीन पर कोई टेक्स्ट नहीं मिला</string>
+    <string name="ov_original">मूल</string>
+    <string name="ov_translation">अनुवाद</string>
+    <string name="ov_copy_all">सभी कॉपी करें</string>
+    <string name="ov_close">बंद करें</string>
+    <string name="ov_copied">कॉपी किया गया</string>
+    <string name="ov_notif_title">स्क्रीन टेक्स्ट पहचान चालू है</string>
+    <string name="ov_hint">कॉपी करने के लिए किसी भी टेक्स्ट पर टैप करें</string>
+</resources>

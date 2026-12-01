@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Glasovni podnapisi</string>
+    <string name="read_docs">📄 Beri dokumente (PDF, Word, Excel, PowerPoint, knjige)</string>
+    <string name="section_sub">Glasovni podnapisi z zaslona</string>
+    <string name="lang_src">Jezik podnapisov na zaslonu:</string>
+    <string name="lang_tts">Govori v jeziku:</string>
+    <string name="translate_cb">Prevedi, če se jezika razlikujeta (enkrat je potreben internet za prenos modela)</string>
+    <string name="region_info">Območje branja od %1$d%% do %2$d%% višine zaslona</string>
+    <string name="region_title">Območje podnapisov (odstotek višine zaslona):</string>
+    <string name="top_lbl">Območje se začne od vrha:</string>
+    <string name="h_lbl">Višina območja:</string>
+    <string name="start">▶ Začni glasovno brati podnapise</string>
+    <string name="stop">■ Ustavi</string>
+    <string name="note">Ob prvem zagonu se prenese slovar za prepoznavanje izbranega jezika (približno 4–15 MB). Nekatere igre in aplikacije prepovedujejo zajem zaslona; takrat podnapisov ni mogoče brati.</string>
+    <string name="ui_lang">Jezik menija:</string>
+    <string name="tts_missing">Ta telefon nima glasu za jezik \"%1$s\". Namestite ga v Nastavitve, Pretvorba besedila v govor.</string>
+    <string name="loading_data">Prenašanje slovarja za prepoznavanje…</string>
+    <string name="data_fail">Slovarja za prepoznavanje ni bilo mogoče prenesti. Preverite internetno povezavo.</string>
+    <string name="ocr_fail">Prepoznavanja besedila ni bilo mogoče zagnati</string>
+    <string name="running">Glasovno branje podnapisov teče</string>
+    <string name="tr_loading">Prenašanje prevajalskega modela (enkrat)…</string>
+    <string name="tr_ready">Prevajanje je pripravljeno</string>
+    <string name="tr_fail">Prevajalski model ni bil prenesen: govor brez prevoda</string>
+    <string name="tr_unsupported">Ta jezik prevajanja ni podprt</string>
+    <string name="tts_fail">Govorne sinteze ni bilo mogoče zagnati</string>
+    <string name="perm_denied">Dostop do zaslona ni bil odobren</string>
+    <string name="started_hint">Zagnano. Odprite igro ali video in podnapisi bodo prebrani na glas.</string>
+    <string name="notif_title">Glasovno branje podnapisov teče</string>
+    <string name="notif_text">Pritisnite Ustavi, da ga izklopite</string>
+    <string name="notif_stop">Ustavi</string>
+    <string name="err">Napaka: %1$s</string>
+    <string name="btn_ocr">📷 Prepoznaj in prevedi besedilo na zaslonu</string>
+    <string name="overlay_perm">Tej aplikaciji dovolite \"Prikaz prek drugih aplikacij\" in nato znova pritisnite gumb</string>
+    <string name="ov_ready">Pripravljeno. Tapnite gumb 📷 na robu zaslona za prepoznavo besedila</string>
+    <string name="ov_nothing">Na zaslonu ni najdenega besedila</string>
+    <string name="ov_original">Izvirnik</string>
+    <string name="ov_translation">Prevod</string>
+    <string name="ov_copy_all">Kopiraj vse</string>
+    <string name="ov_close">Zapri</string>
+    <string name="ov_copied">Kopirano</string>
+    <string name="ov_notif_title">Prepoznava besedila na zaslonu je vklopljena</string>
+    <string name="ov_hint">Tapnite katero koli besedilo, da ga kopirate</string>
+</resources>

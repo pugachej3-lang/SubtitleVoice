@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Subtiitrite hääl</string>
+    <string name="read_docs">📄 Loe dokumente (PDF, Word, Excel, PowerPoint, raamatud)</string>
+    <string name="section_sub">Häälega subtiitrid ekraanilt</string>
+    <string name="lang_src">Subtiitrite keel ekraanil:</string>
+    <string name="lang_tts">Räägi keeles:</string>
+    <string name="translate_cb">Tõlgi, kui keeled erinevad (mudeli allalaadimiseks on korra vaja internetti)</string>
+    <string name="region_info">Lugemisala %1$d%% kuni %2$d%% ekraani kõrgusest</string>
+    <string name="region_title">Subtiitrite ala (protsent ekraani kõrgusest):</string>
+    <string name="top_lbl">Ala algab ülevalt:</string>
+    <string name="h_lbl">Ala kõrgus:</string>
+    <string name="start">▶ Alusta subtiitrite ettelugemist</string>
+    <string name="stop">■ Peata</string>
+    <string name="note">Esmakordsel käivitamisel laaditakse alla valitud keele tuvastussõnastik (umbes 4-15 MB). Mõned mängud ja rakendused keelavad ekraanisalvestuse; siis ei saa subtiitreid lugeda.</string>
+    <string name="ui_lang">Menüü keel:</string>
+    <string name="tts_missing">Sellel telefonil pole keele \"%1$s\" häält. Installige see jaotises Seaded, Tekst kõneks.</string>
+    <string name="loading_data">Tuvastussõnastiku allalaadimine…</string>
+    <string name="data_fail">Tuvastussõnastikku ei õnnestunud alla laadida. Kontrollige internetiühendust.</string>
+    <string name="ocr_fail">Tekstituvastust ei õnnestunud käivitada</string>
+    <string name="running">Subtiitrite ettelugemine töötab</string>
+    <string name="tr_loading">Tõlkemudeli allalaadimine (üks kord)…</string>
+    <string name="tr_ready">Tõlge on valmis</string>
+    <string name="tr_fail">Tõlkemudelit ei laaditud alla: räägitakse ilma tõlketa</string>
+    <string name="tr_unsupported">Seda tõlkekeelt ei toetata</string>
+    <string name="tts_fail">Kõnesünteesi ei õnnestunud käivitada</string>
+    <string name="perm_denied">Juurdepääsu ekraanile ei antud</string>
+    <string name="started_hint">Käivitatud. Avage mäng või video ja subtiitrid loetakse ette.</string>
+    <string name="notif_title">Subtiitrite ettelugemine töötab</string>
+    <string name="notif_text">Väljalülitamiseks vajutage Peata</string>
+    <string name="notif_stop">Peata</string>
+    <string name="err">Viga: %1$s</string>
+    <string name="btn_ocr">📷 Tuvasta ja tõlgi ekraanil olev tekst</string>
+    <string name="overlay_perm">Luba sellele rakendusele \"Kuva teiste rakenduste peal\" ja vajuta seejärel nuppu uuesti</string>
+    <string name="ov_ready">Valmis. Teksti tuvastamiseks puuduta ekraani serval olevat 📷 nuppu</string>
+    <string name="ov_nothing">Ekraanilt ei leitud teksti</string>
+    <string name="ov_original">Originaal</string>
+    <string name="ov_translation">Tõlge</string>
+    <string name="ov_copy_all">Kopeeri kõik</string>
+    <string name="ov_close">Sulge</string>
+    <string name="ov_copied">Kopeeritud</string>
+    <string name="ov_notif_title">Ekraanil oleva teksti tuvastamine on sees</string>
+    <string name="ov_hint">Puuduta mis tahes teksti, et seda kopeerida</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Гласови субтитри</string>
+    <string name="read_docs">📄 Четене на документи (PDF, Word, Excel, PowerPoint, книги)</string>
+    <string name="section_sub">Гласови субтитри от екрана</string>
+    <string name="lang_src">Език на субтитрите на екрана:</string>
+    <string name="lang_tts">Говори на език:</string>
+    <string name="translate_cb">Превеждай, ако езиците се различават (нужен е интернет веднъж за изтегляне на модела)</string>
+    <string name="region_info">Област за четене от %1$d%% до %2$d%% от височината на екрана</string>
+    <string name="region_title">Област на субтитрите (процент от височината на екрана):</string>
+    <string name="top_lbl">Областта започва отгоре:</string>
+    <string name="h_lbl">Височина на областта:</string>
+    <string name="start">▶ Започни озвучаване на субтитрите</string>
+    <string name="stop">■ Стоп</string>
+    <string name="note">При първо стартиране се изтегля речник за разпознаване на избрания език (около 4-15 МБ). Някои игри и приложения забраняват запис на екрана; тогава субтитрите не могат да бъдат прочетени.</string>
+    <string name="ui_lang">Език на менюто:</string>
+    <string name="tts_missing">Този телефон няма глас за езика \"%1$s\". Инсталирайте го в Настройки, Преобразуване на текст в говор.</string>
+    <string name="loading_data">Изтегляне на речника за разпознаване…</string>
+    <string name="data_fail">Речникът за разпознаване не може да се изтегли. Проверете интернет връзката си.</string>
+    <string name="ocr_fail">Разпознаването на текст не можа да се стартира</string>
+    <string name="running">Озвучаването на субтитрите работи</string>
+    <string name="tr_loading">Изтегляне на модела за превод (веднъж)…</string>
+    <string name="tr_ready">Преводът е готов</string>
+    <string name="tr_fail">Моделът за превод не е изтеглен: говорене без превод</string>
+    <string name="tr_unsupported">Този език за превод не се поддържа</string>
+    <string name="tts_fail">Синтезът на реч не можа да се стартира</string>
+    <string name="perm_denied">Достъпът до екрана не е предоставен</string>
+    <string name="started_hint">Стартирано. Отворете играта или видеото и субтитрите ще бъдат озвучени.</string>
+    <string name="notif_title">Озвучаването на субтитрите работи</string>
+    <string name="notif_text">Натиснете Стоп, за да го изключите</string>
+    <string name="notif_stop">Стоп</string>
+    <string name="err">Грешка: %1$s</string>
+    <string name="btn_ocr">📷 Разпознаване и превод на текст на екрана</string>
+    <string name="overlay_perm">Разрешете \"Показване върху други приложения\" за това приложение, след което натиснете бутона отново</string>
+    <string name="ov_ready">Готово. Докоснете бутона 📷 на края на екрана, за да разпознаете текст</string>
+    <string name="ov_nothing">На екрана не е намерен текст</string>
+    <string name="ov_original">Оригинал</string>
+    <string name="ov_translation">Превод</string>
+    <string name="ov_copy_all">Копиране на всичко</string>
+    <string name="ov_close">Затваряне</string>
+    <string name="ov_copied">Копирано</string>
+    <string name="ov_notif_title">Разпознаването на текст на екрана е включено</string>
+    <string name="ov_hint">Докоснете който и да е текст, за да го копирате</string>
+</resources>

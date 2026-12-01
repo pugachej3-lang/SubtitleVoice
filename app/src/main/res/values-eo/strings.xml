@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Subtitola Voĉo</string>
+    <string name="read_docs">📄 Legi dokumentojn (PDF, Word, Excel, PowerPoint, libroj)</string>
+    <string name="section_sub">Voĉaj subtitoloj de la ekrano</string>
+    <string name="lang_src">Lingvo de subtitoloj sur la ekrano:</string>
+    <string name="lang_tts">Paroli en la lingvo:</string>
+    <string name="translate_cb">Traduki se la lingvoj diferencas (necesas interreto unufoje por elŝuti la modelon)</string>
+    <string name="region_info">Legareo de %1$d%% ĝis %2$d%% de la ekrana alto</string>
+    <string name="region_title">Subtitola areo (elcento de la ekrana alto):</string>
+    <string name="top_lbl">La areo komenciĝas de supre:</string>
+    <string name="h_lbl">Alto de la areo:</string>
+    <string name="start">▶ Komenci voĉigi subtitolojn</string>
+    <string name="stop">■ Halti</string>
+    <string name="note">Ĉe la unua ekfunkciigo elŝutiĝas rekonvortaro por la elektita lingvo (proksimume 4-15 MB). Iuj ludoj kaj aplikaĵoj malpermesas ekranpreni; tiam subtitolojn ne eblas legi.</string>
+    <string name="ui_lang">Menua lingvo:</string>
+    <string name="tts_missing">Ĉi tiu telefono ne havas voĉon por la lingvo \"%1$s\". Instalu ĝin en Agordoj, Teksto-al-parolo.</string>
+    <string name="loading_data">Elŝutado de rekonvortaro…</string>
+    <string name="data_fail">Ne eblis elŝuti la rekonvortaron. Kontrolu vian interretan konekton.</string>
+    <string name="ocr_fail">Ne eblis komenci tekstorekonon</string>
+    <string name="running">Voĉigo de subtitoloj funkcias</string>
+    <string name="tr_loading">Elŝutado de traduka modelo (unufoje)…</string>
+    <string name="tr_ready">La traduko estas preta</string>
+    <string name="tr_fail">La traduka modelo ne estis elŝutita: parolado sen traduko</string>
+    <string name="tr_unsupported">Ĉi tiu traduka lingvo ne estas subtenata</string>
+    <string name="tts_fail">Ne eblis komenci parolsintezon</string>
+    <string name="perm_denied">Aliro al la ekrano ne estis donita</string>
+    <string name="started_hint">Komencite. Malfermu la ludon aŭ videon kaj subtitoloj estos voĉigitaj.</string>
+    <string name="notif_title">Voĉigo de subtitoloj funkcias</string>
+    <string name="notif_text">Premu Halti por malŝalti</string>
+    <string name="notif_stop">Halti</string>
+    <string name="err">Eraro: %1$s</string>
+    <string name="btn_ocr">📷 Rekoni kaj traduki tekston sur la ekrano</string>
+    <string name="overlay_perm">Permesu \"Montri super aliaj aplikaĵoj\" por ĉi tiu aplikaĵo, poste premu la butonon denove</string>
+    <string name="ov_ready">Preta. Tuŝetu la butonon 📷 ĉe la rando de la ekrano por rekoni tekston</string>
+    <string name="ov_nothing">Neniu teksto troviĝis sur la ekrano</string>
+    <string name="ov_original">Originalo</string>
+    <string name="ov_translation">Traduko</string>
+    <string name="ov_copy_all">Kopii ĉion</string>
+    <string name="ov_close">Fermi</string>
+    <string name="ov_copied">Kopiite</string>
+    <string name="ov_notif_title">Rekono de ekrana teksto estas aktiva</string>
+    <string name="ov_hint">Tuŝetu ajnan tekston por kopii ĝin</string>
+</resources>

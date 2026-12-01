@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Suara Sari Kata</string>
+    <string name="read_docs">📄 Baca dokumen (PDF, Word, Excel, PowerPoint, buku)</string>
+    <string name="section_sub">Suara sari kata dari skrin</string>
+    <string name="lang_src">Bahasa sari kata pada skrin:</string>
+    <string name="lang_tts">Bertutur dalam bahasa:</string>
+    <string name="translate_cb">Terjemah jika bahasa berbeza (internet diperlukan sekali untuk memuat turun model)</string>
+    <string name="region_info">Kawasan bacaan dari %1$d%% hingga %2$d%% ketinggian skrin</string>
+    <string name="region_title">Kawasan sari kata (peratus ketinggian skrin):</string>
+    <string name="top_lbl">Kawasan bermula dari atas:</string>
+    <string name="h_lbl">Ketinggian kawasan:</string>
+    <string name="start">▶ Mula suara sari kata</string>
+    <string name="stop">■ Berhenti</string>
+    <string name="note">Pada larian pertama, kamus pengecaman untuk bahasa yang dipilih dimuat turun (kira-kira 4-15 MB). Sesetengah permainan dan apl melarang tangkapan skrin; apabila itu berlaku, sari kata tidak dapat dibaca.</string>
+    <string name="ui_lang">Bahasa menu:</string>
+    <string name="tts_missing">Telefon ini tiada suara untuk bahasa \"%1$s\". Pasangkannya dalam Tetapan, Teks-ke-pertuturan.</string>
+    <string name="loading_data">Memuat turun kamus pengecaman…</string>
+    <string name="data_fail">Tidak dapat memuat turun kamus pengecaman. Semak sambungan internet anda.</string>
+    <string name="ocr_fail">Tidak dapat memulakan pengecaman teks</string>
+    <string name="running">Suara sari kata sedang berjalan</string>
+    <string name="tr_loading">Memuat turun model terjemahan (sekali)…</string>
+    <string name="tr_ready">Terjemahan sedia</string>
+    <string name="tr_fail">Model terjemahan tidak dimuat turun: bertutur tanpa terjemahan</string>
+    <string name="tr_unsupported">Bahasa terjemahan ini tidak disokong</string>
+    <string name="tts_fail">Tidak dapat memulakan sintesis pertuturan</string>
+    <string name="perm_denied">Akses skrin tidak diberikan</string>
+    <string name="started_hint">Dimulakan. Buka permainan atau video dan sari kata akan disuarakan.</string>
+    <string name="notif_title">Suara sari kata sedang berjalan</string>
+    <string name="notif_text">Tekan Berhenti untuk mematikannya</string>
+    <string name="notif_stop">Berhenti</string>
+    <string name="err">Ralat: %1$s</string>
+    <string name="btn_ocr">📷 Kenal pasti dan terjemah teks pada skrin</string>
+    <string name="overlay_perm">Benarkan \"Paparkan di atas apl lain\" untuk apl ini, kemudian tekan butang sekali lagi</string>
+    <string name="ov_ready">Sedia. Ketik butang 📷 di tepi skrin untuk mengenal pasti teks</string>
+    <string name="ov_nothing">Tiada teks ditemui pada skrin</string>
+    <string name="ov_original">Asal</string>
+    <string name="ov_translation">Terjemahan</string>
+    <string name="ov_copy_all">Salin semua</string>
+    <string name="ov_close">Tutup</string>
+    <string name="ov_copied">Disalin</string>
+    <string name="ov_notif_title">Pengecaman teks skrin dihidupkan</string>
+    <string name="ov_hint">Ketik mana-mana teks untuk menyalinnya</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">자막 음성</string>
+    <string name="read_docs">📄 문서 읽기 (PDF, Word, Excel, PowerPoint, 책)</string>
+    <string name="section_sub">화면 자막 음성 읽기</string>
+    <string name="lang_src">화면의 자막 언어:</string>
+    <string name="lang_tts">음성 언어:</string>
+    <string name="translate_cb">언어가 다르면 번역 (모델 다운로드를 위해 처음 한 번 인터넷 필요)</string>
+    <string name="region_info">읽기 영역: 화면 높이의 %1$d%%에서 %2$d%%까지</string>
+    <string name="region_title">자막 영역 (화면 높이 대비 퍼센트):</string>
+    <string name="top_lbl">영역 시작 (위에서부터):</string>
+    <string name="h_lbl">영역 높이:</string>
+    <string name="start">▶ 자막 음성 읽기 시작</string>
+    <string name="stop">■ 중지</string>
+    <string name="note">처음 실행할 때 선택한 언어의 인식 사전이 다운로드됩니다 (약 4-15MB). 일부 게임과 앱은 화면 캡처를 금지하며, 이 경우 자막을 읽을 수 없습니다.</string>
+    <string name="ui_lang">메뉴 언어:</string>
+    <string name="tts_missing">이 휴대전화에는 \"%1$s\" 언어의 음성이 없습니다. 설정의 텍스트 음성 변환에서 설치하세요.</string>
+    <string name="loading_data">인식 사전 다운로드 중…</string>
+    <string name="data_fail">인식 사전을 다운로드할 수 없습니다. 인터넷 연결을 확인하세요.</string>
+    <string name="ocr_fail">텍스트 인식을 시작할 수 없습니다</string>
+    <string name="running">자막 음성 읽기 실행 중</string>
+    <string name="tr_loading">번역 모델 다운로드 중 (한 번만)…</string>
+    <string name="tr_ready">번역 준비 완료</string>
+    <string name="tr_fail">번역 모델을 다운로드하지 못했습니다: 번역 없이 읽습니다</string>
+    <string name="tr_unsupported">이 번역 언어는 지원되지 않습니다</string>
+    <string name="tts_fail">음성 합성을 시작할 수 없습니다</string>
+    <string name="perm_denied">화면 접근 권한이 허용되지 않았습니다</string>
+    <string name="started_hint">시작되었습니다. 게임이나 동영상을 열면 자막을 음성으로 읽어 줍니다.</string>
+    <string name="notif_title">자막 음성 읽기 실행 중</string>
+    <string name="notif_text">끄려면 중지를 누르세요</string>
+    <string name="notif_stop">중지</string>
+    <string name="err">오류: %1$s</string>
+    <string name="btn_ocr">📷 화면의 텍스트 인식 및 번역</string>
+    <string name="overlay_perm">이 앱에 \"다른 앱 위에 표시\" 권한을 허용한 다음 버튼을 다시 누르세요</string>
+    <string name="ov_ready">준비되었습니다. 화면 가장자리의 📷 버튼을 탭하여 텍스트를 인식하세요</string>
+    <string name="ov_nothing">화면에서 텍스트를 찾을 수 없습니다</string>
+    <string name="ov_original">원문</string>
+    <string name="ov_translation">번역</string>
+    <string name="ov_copy_all">모두 복사</string>
+    <string name="ov_close">닫기</string>
+    <string name="ov_copied">복사됨</string>
+    <string name="ov_notif_title">화면 텍스트 인식이 켜져 있습니다</string>
+    <string name="ov_hint">복사하려면 텍스트를 탭하세요</string>
+</resources>

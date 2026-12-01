@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Giọng đọc phụ đề</string>
+    <string name="read_docs">📄 Đọc tài liệu (PDF, Word, Excel, PowerPoint, sách)</string>
+    <string name="section_sub">Đọc phụ đề từ màn hình bằng giọng nói</string>
+    <string name="lang_src">Ngôn ngữ phụ đề trên màn hình:</string>
+    <string name="lang_tts">Đọc bằng ngôn ngữ:</string>
+    <string name="translate_cb">Dịch nếu ngôn ngữ khác nhau (cần internet một lần để tải mô hình)</string>
+    <string name="region_info">Vùng đọc từ %1$d%% đến %2$d%% chiều cao màn hình</string>
+    <string name="region_title">Vùng phụ đề (phần trăm chiều cao màn hình):</string>
+    <string name="top_lbl">Vùng bắt đầu từ phía trên:</string>
+    <string name="h_lbl">Chiều cao vùng:</string>
+    <string name="start">▶ Bắt đầu đọc phụ đề</string>
+    <string name="stop">■ Dừng</string>
+    <string name="note">Lần chạy đầu tiên sẽ tải từ điển nhận dạng cho ngôn ngữ đã chọn (khoảng 4-15 MB). Một số trò chơi và ứng dụng cấm chụp màn hình; khi đó không thể đọc phụ đề.</string>
+    <string name="ui_lang">Ngôn ngữ menu:</string>
+    <string name="tts_missing">Điện thoại này không có giọng đọc cho ngôn ngữ \"%1$s\". Hãy cài đặt trong Cài đặt, Chuyển văn bản thành giọng nói.</string>
+    <string name="loading_data">Đang tải từ điển nhận dạng…</string>
+    <string name="data_fail">Không thể tải từ điển nhận dạng. Hãy kiểm tra kết nối internet.</string>
+    <string name="ocr_fail">Không thể bắt đầu nhận dạng văn bản</string>
+    <string name="running">Đang đọc phụ đề</string>
+    <string name="tr_loading">Đang tải mô hình dịch (một lần)…</string>
+    <string name="tr_ready">Bản dịch đã sẵn sàng</string>
+    <string name="tr_fail">Chưa tải được mô hình dịch: đọc không dịch</string>
+    <string name="tr_unsupported">Ngôn ngữ dịch này không được hỗ trợ</string>
+    <string name="tts_fail">Không thể bắt đầu tổng hợp giọng nói</string>
+    <string name="perm_denied">Chưa được cấp quyền truy cập màn hình</string>
+    <string name="started_hint">Đã bắt đầu. Hãy mở trò chơi hoặc video, phụ đề sẽ được đọc lên.</string>
+    <string name="notif_title">Đang đọc phụ đề</string>
+    <string name="notif_text">Nhấn Dừng để tắt</string>
+    <string name="notif_stop">Dừng</string>
+    <string name="err">Lỗi: %1$s</string>
+    <string name="btn_ocr">📷 Nhận dạng và dịch văn bản trên màn hình</string>
+    <string name="overlay_perm">Hãy cho phép \"Hiển thị trên các ứng dụng khác\" cho ứng dụng này, rồi nhấn lại nút</string>
+    <string name="ov_ready">Sẵn sàng. Nhấn vào nút 📷 ở cạnh màn hình để nhận dạng văn bản</string>
+    <string name="ov_nothing">Không tìm thấy văn bản trên màn hình</string>
+    <string name="ov_original">Bản gốc</string>
+    <string name="ov_translation">Bản dịch</string>
+    <string name="ov_copy_all">Sao chép tất cả</string>
+    <string name="ov_close">Đóng</string>
+    <string name="ov_copied">Đã sao chép</string>
+    <string name="ov_notif_title">Nhận dạng văn bản màn hình đang bật</string>
+    <string name="ov_hint">Nhấn vào bất kỳ văn bản nào để sao chép</string>
+</resources>

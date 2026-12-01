@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Onderskrif Stem</string>
+    <string name="read_docs">📄 Lees dokumente (PDF, Word, Excel, PowerPoint, boeke)</string>
+    <string name="section_sub">Stemonderskrifte vanaf die skerm</string>
+    <string name="lang_src">Onderskriftaal op die skerm:</string>
+    <string name="lang_tts">Praat in taal:</string>
+    <string name="translate_cb">Vertaal as die tale verskil (internet word een keer benodig om die model af te laai)</string>
+    <string name="region_info">Leesarea van %1$d%% tot %2$d%% van skermhoogte</string>
+    <string name="region_title">Onderskrifarea (persentasie van skermhoogte):</string>
+    <string name="top_lbl">Area begin van bo:</string>
+    <string name="h_lbl">Areahoogte:</string>
+    <string name="start">▶ Begin onderskrifte voorlees</string>
+    <string name="stop">■ Stop</string>
+    <string name="note">Met die eerste gebruik word \'n herkenningswoordeboek vir die gekose taal afgelaai (ongeveer 4-15 MB). Sommige speletjies en programme verbied skermopname; dan kan onderskrifte nie gelees word nie.</string>
+    <string name="ui_lang">Kieslystaal:</string>
+    <string name="tts_missing">Hierdie foon het geen stem vir die taal \"%1$s\" nie. Installeer dit in Instellings, Teks-na-spraak.</string>
+    <string name="loading_data">Laai herkenningswoordeboek af…</string>
+    <string name="data_fail">Kon nie die herkenningswoordeboek aflaai nie. Kontroleer jou internetverbinding.</string>
+    <string name="ocr_fail">Kon nie teksherkenning begin nie</string>
+    <string name="running">Onderskrifvoorlesing loop</string>
+    <string name="tr_loading">Laai vertaalmodel af (een keer)…</string>
+    <string name="tr_ready">Vertaling is gereed</string>
+    <string name="tr_fail">Vertaalmodel is nie afgelaai nie: praat sonder vertaling</string>
+    <string name="tr_unsupported">Hierdie vertaaltaal word nie ondersteun nie</string>
+    <string name="tts_fail">Kon nie spraaksintese begin nie</string>
+    <string name="perm_denied">Skermtoegang is nie verleen nie</string>
+    <string name="started_hint">Begin. Maak die speletjie of video oop en onderskrifte sal voorgelees word.</string>
+    <string name="notif_title">Onderskrifvoorlesing loop</string>
+    <string name="notif_text">Druk Stop om dit af te skakel</string>
+    <string name="notif_stop">Stop</string>
+    <string name="err">Fout: %1$s</string>
+    <string name="btn_ocr">📷 Herken en vertaal teks op die skerm</string>
+    <string name="overlay_perm">Laat \"Wys oor ander programme\" vir hierdie program toe en druk dan weer die knoppie</string>
+    <string name="ov_ready">Gereed. Tik die 📷-knoppie aan die rand van die skerm om teks te herken</string>
+    <string name="ov_nothing">Geen teks op die skerm gevind nie</string>
+    <string name="ov_original">Oorspronklik</string>
+    <string name="ov_translation">Vertaling</string>
+    <string name="ov_copy_all">Kopieer alles</string>
+    <string name="ov_close">Maak toe</string>
+    <string name="ov_copied">Gekopieer</string>
+    <string name="ov_notif_title">Skermteksherkenning is aan</string>
+    <string name="ov_hint">Tik op enige teks om dit te kopieer</string>
+</resources>

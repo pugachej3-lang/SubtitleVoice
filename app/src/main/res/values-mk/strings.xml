@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Глас за титлови</string>
+    <string name="read_docs">📄 Читај документи (PDF, Word, Excel, PowerPoint, книги)</string>
+    <string name="section_sub">Гласовно читање на титлови од екранот</string>
+    <string name="lang_src">Јазик на титловите на екранот:</string>
+    <string name="lang_tts">Говори на јазик:</string>
+    <string name="translate_cb">Преведи ако јазиците се различни (потребен е интернет еднаш за преземање на моделот)</string>
+    <string name="region_info">Област за читање од %1$d%% до %2$d%% од висината на екранот</string>
+    <string name="region_title">Област на титлови (процент од висината на екранот):</string>
+    <string name="top_lbl">Областа почнува од врвот:</string>
+    <string name="h_lbl">Висина на областа:</string>
+    <string name="start">▶ Започни гласовно читање на титловите</string>
+    <string name="stop">■ Стоп</string>
+    <string name="note">При првото стартување се презема речник за препознавање на избраниот јазик (околу 4-15 MB). Некои игри и апликации забрануваат снимање на екранот; тогаш титловите не може да се прочитаат.</string>
+    <string name="ui_lang">Јазик на менито:</string>
+    <string name="tts_missing">Овој телефон нема глас за јазикот „%1$s“. Инсталирајте го во Поставки, Текст во говор.</string>
+    <string name="loading_data">Се презема речник за препознавање…</string>
+    <string name="data_fail">Не успеа преземањето на речникот за препознавање. Проверете ја интернет-врската.</string>
+    <string name="ocr_fail">Не успеа стартувањето на препознавањето текст</string>
+    <string name="running">Гласовното читање на титлови работи</string>
+    <string name="tr_loading">Се презема модел за превод (еднаш)…</string>
+    <string name="tr_ready">Преводот е подготвен</string>
+    <string name="tr_fail">Моделот за превод не беше преземен: се говори без превод</string>
+    <string name="tr_unsupported">Овој јазик за превод не е поддржан</string>
+    <string name="tts_fail">Не успеа стартувањето на синтезата на говор</string>
+    <string name="perm_denied">Не е даден пристап до екранот</string>
+    <string name="started_hint">Стартувано. Отворете ја играта или видеото и титловите ќе се читаат гласно.</string>
+    <string name="notif_title">Гласовното читање на титлови работи</string>
+    <string name="notif_text">Притиснете Стоп за да го исклучите</string>
+    <string name="notif_stop">Стоп</string>
+    <string name="err">Грешка: %1$s</string>
+    <string name="btn_ocr">📷 Препознај и преведи текст на екранот</string>
+    <string name="overlay_perm">Дозволете „Прикажување врз други апликации“ за оваа апликација, па повторно притиснете го копчето</string>
+    <string name="ov_ready">Подготвено. Допрете го копчето 📷 на работ на екранот за да препознаете текст</string>
+    <string name="ov_nothing">На екранот не е пронајден текст</string>
+    <string name="ov_original">Оригинал</string>
+    <string name="ov_translation">Превод</string>
+    <string name="ov_copy_all">Копирај сè</string>
+    <string name="ov_close">Затвори</string>
+    <string name="ov_copied">Копирано</string>
+    <string name="ov_notif_title">Препознавањето текст на екранот е вклучено</string>
+    <string name="ov_hint">Допрете кој било текст за да го копирате</string>
+</resources>

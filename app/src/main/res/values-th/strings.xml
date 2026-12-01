@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">เสียงคำบรรยาย</string>
+    <string name="read_docs">📄 อ่านเอกสาร (PDF, Word, Excel, PowerPoint, หนังสือ)</string>
+    <string name="section_sub">อ่านคำบรรยายจากหน้าจอด้วยเสียง</string>
+    <string name="lang_src">ภาษาของคำบรรยายบนหน้าจอ:</string>
+    <string name="lang_tts">พูดเป็นภาษา:</string>
+    <string name="translate_cb">แปลหากภาษาต่างกัน (ต้องใช้อินเทอร์เน็ตหนึ่งครั้งเพื่อดาวน์โหลดโมเดล)</string>
+    <string name="region_info">พื้นที่อ่านตั้งแต่ %1$d%% ถึง %2$d%% ของความสูงหน้าจอ</string>
+    <string name="region_title">พื้นที่คำบรรยาย (เปอร์เซ็นต์ของความสูงหน้าจอ):</string>
+    <string name="top_lbl">พื้นที่เริ่มจากด้านบน:</string>
+    <string name="h_lbl">ความสูงของพื้นที่:</string>
+    <string name="start">▶ เริ่มอ่านคำบรรยายด้วยเสียง</string>
+    <string name="stop">■ หยุด</string>
+    <string name="note">เมื่อเปิดใช้ครั้งแรก ระบบจะดาวน์โหลดพจนานุกรมการจดจำของภาษาที่เลือก (ประมาณ 4-15 MB) เกมและแอปบางตัวห้ามจับภาพหน้าจอ ในกรณีนั้นจะอ่านคำบรรยายไม่ได้</string>
+    <string name="ui_lang">ภาษาของเมนู:</string>
+    <string name="tts_missing">โทรศัพท์เครื่องนี้ไม่มีเสียงสำหรับภาษา \"%1$s\" ติดตั้งได้ที่การตั้งค่า, การอ่านออกเสียงข้อความ</string>
+    <string name="loading_data">กำลังดาวน์โหลดพจนานุกรมการจดจำ…</string>
+    <string name="data_fail">ดาวน์โหลดพจนานุกรมการจดจำไม่ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ต</string>
+    <string name="ocr_fail">เริ่มการจดจำข้อความไม่ได้</string>
+    <string name="running">กำลังอ่านคำบรรยายด้วยเสียง</string>
+    <string name="tr_loading">กำลังดาวน์โหลดโมเดลการแปล (ครั้งเดียว)…</string>
+    <string name="tr_ready">การแปลพร้อมแล้ว</string>
+    <string name="tr_fail">ไม่ได้ดาวน์โหลดโมเดลการแปล: พูดโดยไม่แปล</string>
+    <string name="tr_unsupported">ไม่รองรับภาษาแปลนี้</string>
+    <string name="tts_fail">เริ่มการสังเคราะห์เสียงพูดไม่ได้</string>
+    <string name="perm_denied">ไม่ได้รับสิทธิ์เข้าถึงหน้าจอ</string>
+    <string name="started_hint">เริ่มแล้ว เปิดเกมหรือวิดีโอ แล้วระบบจะอ่านคำบรรยายด้วยเสียง</string>
+    <string name="notif_title">กำลังอ่านคำบรรยายด้วยเสียง</string>
+    <string name="notif_text">กดหยุดเพื่อปิด</string>
+    <string name="notif_stop">หยุด</string>
+    <string name="err">ข้อผิดพลาด: %1$s</string>
+    <string name="btn_ocr">📷 จดจำและแปลข้อความบนหน้าจอ</string>
+    <string name="overlay_perm">อนุญาต \"แสดงทับแอปอื่น\" สำหรับแอปนี้ แล้วกดปุ่มอีกครั้ง</string>
+    <string name="ov_ready">พร้อมแล้ว แตะปุ่ม 📷 ที่ขอบหน้าจอเพื่อจดจำข้อความ</string>
+    <string name="ov_nothing">ไม่พบข้อความบนหน้าจอ</string>
+    <string name="ov_original">ต้นฉบับ</string>
+    <string name="ov_translation">คำแปล</string>
+    <string name="ov_copy_all">คัดลอกทั้งหมด</string>
+    <string name="ov_close">ปิด</string>
+    <string name="ov_copied">คัดลอกแล้ว</string>
+    <string name="ov_notif_title">การจดจำข้อความบนหน้าจอเปิดอยู่</string>
+    <string name="ov_hint">แตะข้อความใดก็ได้เพื่อคัดลอก</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Φωνή υποτίτλων</string>
+    <string name="read_docs">📄 Ανάγνωση εγγράφων (PDF, Word, Excel, PowerPoint, βιβλία)</string>
+    <string name="section_sub">Φωνητικοί υπότιτλοι από την οθόνη</string>
+    <string name="lang_src">Γλώσσα υποτίτλων στην οθόνη:</string>
+    <string name="lang_tts">Ομιλία στη γλώσσα:</string>
+    <string name="translate_cb">Μετάφραση αν οι γλώσσες διαφέρουν (απαιτείται internet μία φορά για λήψη του μοντέλου)</string>
+    <string name="region_info">Περιοχή ανάγνωσης από %1$d%% έως %2$d%% του ύψους της οθόνης</string>
+    <string name="region_title">Περιοχή υποτίτλων (ποσοστό του ύψους της οθόνης):</string>
+    <string name="top_lbl">Η περιοχή ξεκινά από πάνω:</string>
+    <string name="h_lbl">Ύψος περιοχής:</string>
+    <string name="start">▶ Έναρξη εκφώνησης υποτίτλων</string>
+    <string name="stop">■ Διακοπή</string>
+    <string name="note">Στην πρώτη εκτέλεση γίνεται λήψη λεξικού αναγνώρισης για την επιλεγμένη γλώσσα (περίπου 4-15 MB). Ορισμένα παιχνίδια και εφαρμογές απαγορεύουν τη λήψη της οθόνης· τότε οι υπότιτλοι δεν μπορούν να διαβαστούν.</string>
+    <string name="ui_lang">Γλώσσα μενού:</string>
+    <string name="tts_missing">Αυτό το τηλέφωνο δεν έχει φωνή για τη γλώσσα \"%1$s\". Εγκαταστήστε την στις Ρυθμίσεις, Μετατροπή κειμένου σε ομιλία.</string>
+    <string name="loading_data">Λήψη λεξικού αναγνώρισης…</string>
+    <string name="data_fail">Αδυναμία λήψης του λεξικού αναγνώρισης. Ελέγξτε τη σύνδεσή σας στο internet.</string>
+    <string name="ocr_fail">Αδυναμία έναρξης αναγνώρισης κειμένου</string>
+    <string name="running">Η εκφώνηση υποτίτλων εκτελείται</string>
+    <string name="tr_loading">Λήψη μοντέλου μετάφρασης (μία φορά)…</string>
+    <string name="tr_ready">Η μετάφραση είναι έτοιμη</string>
+    <string name="tr_fail">Το μοντέλο μετάφρασης δεν λήφθηκε: ομιλία χωρίς μετάφραση</string>
+    <string name="tr_unsupported">Αυτή η γλώσσα μετάφρασης δεν υποστηρίζεται</string>
+    <string name="tts_fail">Αδυναμία έναρξης σύνθεσης ομιλίας</string>
+    <string name="perm_denied">Δεν δόθηκε πρόσβαση στην οθόνη</string>
+    <string name="started_hint">Ξεκίνησε. Ανοίξτε το παιχνίδι ή το βίντεο και οι υπότιτλοι θα εκφωνηθούν.</string>
+    <string name="notif_title">Η εκφώνηση υποτίτλων εκτελείται</string>
+    <string name="notif_text">Πατήστε Διακοπή για απενεργοποίηση</string>
+    <string name="notif_stop">Διακοπή</string>
+    <string name="err">Σφάλμα: %1$s</string>
+    <string name="btn_ocr">📷 Αναγνώριση και μετάφραση κειμένου στην οθόνη</string>
+    <string name="overlay_perm">Επιτρέψτε το \"Εμφάνιση πάνω από άλλες εφαρμογές\" για αυτή την εφαρμογή και πατήστε ξανά το κουμπί</string>
+    <string name="ov_ready">Έτοιμο. Πατήστε το κουμπί 📷 στην άκρη της οθόνης για αναγνώριση κειμένου</string>
+    <string name="ov_nothing">Δεν βρέθηκε κείμενο στην οθόνη</string>
+    <string name="ov_original">Πρωτότυπο</string>
+    <string name="ov_translation">Μετάφραση</string>
+    <string name="ov_copy_all">Αντιγραφή όλων</string>
+    <string name="ov_close">Κλείσιμο</string>
+    <string name="ov_copied">Αντιγράφηκε</string>
+    <string name="ov_notif_title">Η αναγνώριση κειμένου οθόνης είναι ενεργή</string>
+    <string name="ov_hint">Πατήστε οποιοδήποτε κείμενο για να το αντιγράψετε</string>
+</resources>

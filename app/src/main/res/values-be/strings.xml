@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Галасавыя субтытры</string>
+    <string name="read_docs">📄 Чытаць дакументы (PDF, Word, Excel, PowerPoint, кнігі)</string>
+    <string name="section_sub">Агучванне субтытраў з экрана</string>
+    <string name="lang_src">Мова субтытраў на экране:</string>
+    <string name="lang_tts">Агучваць на мове:</string>
+    <string name="translate_cb">Перакладаць, калі мовы адрозніваюцца (інтэрнэт патрэбны адзін раз для загрузкі мадэлі)</string>
+    <string name="region_info">Вобласць чытання ад %1$d%% да %2$d%% вышыні экрана</string>
+    <string name="region_title">Вобласць субтытраў (працэнты вышыні экрана):</string>
+    <string name="top_lbl">Вобласць пачынаецца зверху:</string>
+    <string name="h_lbl">Вышыня вобласці:</string>
+    <string name="start">▶ Пачаць агучванне субтытраў</string>
+    <string name="stop">■ Стоп</string>
+    <string name="note">Пры першым запуску загружаецца слоўнік распазнавання для выбранай мовы (каля 4-15 МБ). Некаторыя гульні і праграмы забараняюць здымак экрана; тады субтытры прачытаць немагчыма.</string>
+    <string name="ui_lang">Мова меню:</string>
+    <string name="tts_missing">На гэтым тэлефоне няма голасу для мовы \"%1$s\". Усталюйце яго ў Наладах, Сінтэз маўлення.</string>
+    <string name="loading_data">Загрузка слоўніка распазнавання…</string>
+    <string name="data_fail">Не атрымалася загрузіць слоўнік распазнавання. Праверце злучэнне з інтэрнэтам.</string>
+    <string name="ocr_fail">Не атрымалася запусціць распазнаванне тэксту</string>
+    <string name="running">Агучванне субтытраў працуе</string>
+    <string name="tr_loading">Загрузка мадэлі перакладу (адзін раз)…</string>
+    <string name="tr_ready">Пераклад гатовы</string>
+    <string name="tr_fail">Мадэль перакладу не загружана: агучванне без перакладу</string>
+    <string name="tr_unsupported">Гэта мова перакладу не падтрымліваецца</string>
+    <string name="tts_fail">Не атрымалася запусціць сінтэз маўлення</string>
+    <string name="perm_denied">Доступ да экрана не прадастаўлены</string>
+    <string name="started_hint">Запушчана. Адкрыйце гульню або відэа, і субтытры будуць агучаны.</string>
+    <string name="notif_title">Агучванне субтытраў працуе</string>
+    <string name="notif_text">Націсніце «Стоп», каб выключыць</string>
+    <string name="notif_stop">Стоп</string>
+    <string name="err">Памылка: %1$s</string>
+    <string name="btn_ocr">📷 Распазнаць і перакласці тэкст на экране</string>
+    <string name="overlay_perm">Дазвольце для гэтай праграмы \"Паверх іншых праграм\", затым націсніце кнопку яшчэ раз</string>
+    <string name="ov_ready">Гатова. Націсніце кнопку 📷 на краі экрана, каб распазнаць тэкст</string>
+    <string name="ov_nothing">Тэкст на экране не знойдзены</string>
+    <string name="ov_original">Арыгінал</string>
+    <string name="ov_translation">Пераклад</string>
+    <string name="ov_copy_all">Скапіраваць усё</string>
+    <string name="ov_close">Закрыць</string>
+    <string name="ov_copied">Скапіравана</string>
+    <string name="ov_notif_title">Распазнаванне тэксту на экране ўключана</string>
+    <string name="ov_hint">Націсніце на любы тэкст, каб скапіраваць яго</string>
+</resources>

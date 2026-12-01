@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">קול כתוביות</string>
+    <string name="read_docs">📄 קריאת מסמכים (PDF, Word, Excel, PowerPoint, ספרים)</string>
+    <string name="section_sub">כתוביות קוליות מהמסך</string>
+    <string name="lang_src">שפת הכתוביות במסך:</string>
+    <string name="lang_tts">דיבור בשפה:</string>
+    <string name="translate_cb">תרגם אם השפות שונות (נדרש אינטרנט פעם אחת להורדת המודל)</string>
+    <string name="region_info">אזור קריאה מ-%1$d%% עד %2$d%% מגובה המסך</string>
+    <string name="region_title">אזור הכתוביות (אחוז מגובה המסך):</string>
+    <string name="top_lbl">האזור מתחיל מלמעלה:</string>
+    <string name="h_lbl">גובה האזור:</string>
+    <string name="start">▶ התחל הקראת כתוביות</string>
+    <string name="stop">■ עצור</string>
+    <string name="note">בהפעלה הראשונה יורד מילון זיהוי עבור השפה שנבחרה (כ-4-15 MB). חלק מהמשחקים והאפליקציות אוסרים צילום מסך; במקרה כזה אי אפשר לקרוא כתוביות.</string>
+    <string name="ui_lang">שפת התפריט:</string>
+    <string name="tts_missing">בטלפון זה אין קול לשפה \"%1$s\". התקן אותו בהגדרות, טקסט לדיבור.</string>
+    <string name="loading_data">מוריד מילון זיהוי…</string>
+    <string name="data_fail">לא ניתן היה להוריד את מילון הזיהוי. בדוק את חיבור האינטרנט.</string>
+    <string name="ocr_fail">לא ניתן היה להפעיל זיהוי טקסט</string>
+    <string name="running">הקראת הכתוביות פועלת</string>
+    <string name="tr_loading">מוריד מודל תרגום (פעם אחת)…</string>
+    <string name="tr_ready">התרגום מוכן</string>
+    <string name="tr_fail">מודל התרגום לא הורד: מקריא ללא תרגום</string>
+    <string name="tr_unsupported">שפת תרגום זו אינה נתמכת</string>
+    <string name="tts_fail">לא ניתן היה להפעיל סינתזת דיבור</string>
+    <string name="perm_denied">הגישה למסך לא ניתנה</string>
+    <string name="started_hint">הופעל. פתח את המשחק או הסרטון והכתוביות יוקראו.</string>
+    <string name="notif_title">הקראת הכתוביות פועלת</string>
+    <string name="notif_text">לחץ על עצור כדי לכבות</string>
+    <string name="notif_stop">עצור</string>
+    <string name="err">שגיאה: %1$s</string>
+    <string name="btn_ocr">📷 זיהוי ותרגום טקסט במסך</string>
+    <string name="overlay_perm">אפשרו \"הצגה מעל אפליקציות אחרות\" עבור האפליקציה הזו ולחצו שוב על הכפתור</string>
+    <string name="ov_ready">מוכן. הקישו על כפתור 📷 בקצה המסך כדי לזהות טקסט</string>
+    <string name="ov_nothing">לא נמצא טקסט במסך</string>
+    <string name="ov_original">מקור</string>
+    <string name="ov_translation">תרגום</string>
+    <string name="ov_copy_all">העתק הכול</string>
+    <string name="ov_close">סגירה</string>
+    <string name="ov_copied">הועתק</string>
+    <string name="ov_notif_title">זיהוי טקסט במסך פועל</string>
+    <string name="ov_hint">הקישו על טקסט כלשהו כדי להעתיק אותו</string>
+</resources>

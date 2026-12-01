@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Undertekststemme</string>
+    <string name="read_docs">📄 Les dokumenter (PDF, Word, Excel, PowerPoint, bøker)</string>
+    <string name="section_sub">Opplesing av undertekster fra skjermen</string>
+    <string name="lang_src">Språk for undertekster på skjermen:</string>
+    <string name="lang_tts">Les opp på språk:</string>
+    <string name="translate_cb">Oversett hvis språkene er ulike (internett trengs én gang for å laste ned modellen)</string>
+    <string name="region_info">Leseområde fra %1$d%% til %2$d%% av skjermhøyden</string>
+    <string name="region_title">Undertekstområde (prosent av skjermhøyden):</string>
+    <string name="top_lbl">Området starter fra toppen:</string>
+    <string name="h_lbl">Områdets høyde:</string>
+    <string name="start">▶ Start opplesing av undertekster</string>
+    <string name="stop">■ Stopp</string>
+    <string name="note">Ved første oppstart lastes det ned en gjenkjenningsordbok for det valgte språket (ca. 4–15 MB). Noen spill og apper forbyr skjermopptak; da kan ikke underteksten leses.</string>
+    <string name="ui_lang">Menyspråk:</string>
+    <string name="tts_missing">Denne telefonen har ingen stemme for språket «%1$s». Installer den i Innstillinger, Tekst-til-tale.</string>
+    <string name="loading_data">Laster ned gjenkjenningsordbok…</string>
+    <string name="data_fail">Kunne ikke laste ned gjenkjenningsordboken. Sjekk internettforbindelsen.</string>
+    <string name="ocr_fail">Kunne ikke starte tekstgjenkjenning</string>
+    <string name="running">Opplesing av undertekster pågår</string>
+    <string name="tr_loading">Laster ned oversettelsesmodell (én gang)…</string>
+    <string name="tr_ready">Oversettelsen er klar</string>
+    <string name="tr_fail">Oversettelsesmodellen ble ikke lastet ned: leser opp uten oversettelse</string>
+    <string name="tr_unsupported">Dette oversettelsesspråket støttes ikke</string>
+    <string name="tts_fail">Kunne ikke starte talesyntese</string>
+    <string name="perm_denied">Skjermtilgang ble ikke gitt</string>
+    <string name="started_hint">Startet. Åpne spillet eller videoen, så leses underteksten opp.</string>
+    <string name="notif_title">Opplesing av undertekster pågår</string>
+    <string name="notif_text">Trykk på Stopp for å slå av</string>
+    <string name="notif_stop">Stopp</string>
+    <string name="err">Feil: %1$s</string>
+    <string name="btn_ocr">📷 Gjenkjenn og oversett tekst på skjermen</string>
+    <string name="overlay_perm">Tillat \"Vis over andre apper\" for denne appen, og trykk deretter på knappen igjen</string>
+    <string name="ov_ready">Klar. Trykk på 📷-knappen i kanten av skjermen for å gjenkjenne tekst</string>
+    <string name="ov_nothing">Fant ingen tekst på skjermen</string>
+    <string name="ov_original">Original</string>
+    <string name="ov_translation">Oversettelse</string>
+    <string name="ov_copy_all">Kopier alt</string>
+    <string name="ov_close">Lukk</string>
+    <string name="ov_copied">Kopiert</string>
+    <string name="ov_notif_title">Gjenkjenning av skjermtekst er på</string>
+    <string name="ov_hint">Trykk på en tekst for å kopiere den</string>
+</resources>

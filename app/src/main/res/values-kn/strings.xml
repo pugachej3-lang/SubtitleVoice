@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">ಸಬ್‌ಟೈಟಲ್ ಧ್ವನಿ</string>
+    <string name="read_docs">📄 ಡಾಕ್ಯುಮೆಂಟ್‌ಗಳನ್ನು ಓದಿ (PDF, Word, Excel, PowerPoint, ಪುಸ್ತಕಗಳು)</string>
+    <string name="section_sub">ಪರದೆಯ ಸಬ್‌ಟೈಟಲ್‌ಗಳಿಗೆ ಧ್ವನಿ</string>
+    <string name="lang_src">ಪರದೆಯಲ್ಲಿನ ಸಬ್‌ಟೈಟಲ್ ಭಾಷೆ:</string>
+    <string name="lang_tts">ಮಾತನಾಡುವ ಭಾಷೆ:</string>
+    <string name="translate_cb">ಭಾಷೆಗಳು ಬೇರೆಯಾಗಿದ್ದರೆ ಅನುವಾದಿಸಿ (ಮಾದರಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಒಮ್ಮೆ ಇಂಟರ್ನೆಟ್ ಬೇಕು)</string>
+    <string name="region_info">ಓದುವ ಪ್ರದೇಶ: ಪರದೆಯ ಎತ್ತರದ %1$d%% ರಿಂದ %2$d%% ವರೆಗೆ</string>
+    <string name="region_title">ಸಬ್‌ಟೈಟಲ್ ಪ್ರದೇಶ (ಪರದೆಯ ಎತ್ತರದ ಶೇಕಡಾ):</string>
+    <string name="top_lbl">ಪ್ರದೇಶ ಮೇಲಿನಿಂದ ಪ್ರಾರಂಭ:</string>
+    <string name="h_lbl">ಪ್ರದೇಶದ ಎತ್ತರ:</string>
+    <string name="start">▶ ಸಬ್‌ಟೈಟಲ್ ಧ್ವನಿ ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="stop">■ ನಿಲ್ಲಿಸಿ</string>
+    <string name="note">ಮೊದಲ ಬಾರಿ ಚಾಲನೆ ಮಾಡಿದಾಗ ಆಯ್ಕೆಮಾಡಿದ ಭಾಷೆಯ ಗುರುತಿಸುವ ನಿಘಂಟು ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತದೆ (ಸುಮಾರು 4-15 MB). ಕೆಲವು ಗೇಮ್‌ಗಳು ಮತ್ತು ಆ್ಯಪ್‌ಗಳು ಪರದೆ ಸೆರೆಹಿಡಿಯುವುದನ್ನು ನಿಷೇಧಿಸುತ್ತವೆ; ಆಗ ಸಬ್‌ಟೈಟಲ್‌ಗಳನ್ನು ಓದಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
+    <string name="ui_lang">ಮೆನು ಭಾಷೆ:</string>
+    <string name="tts_missing">ಈ ಫೋನ್‌ನಲ್ಲಿ \"%1$s\" ಭಾಷೆಗೆ ಧ್ವನಿ ಇಲ್ಲ. ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ಟೆಕ್ಸ್ಟ್-ಟು-ಸ್ಪೀಚ್‌ನಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ.</string>
+    <string name="loading_data">ಗುರುತಿಸುವ ನಿಘಂಟು ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="data_fail">ಗುರುತಿಸುವ ನಿಘಂಟನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="ocr_fail">ಪಠ್ಯ ಗುರುತಿಸುವಿಕೆಯನ್ನು ಪ್ರಾರಂಭಿಸಲಾಗಲಿಲ್ಲ</string>
+    <string name="running">ಸಬ್‌ಟೈಟಲ್ ಧ್ವನಿ ಚಾಲನೆಯಲ್ಲಿದೆ</string>
+    <string name="tr_loading">ಅನುವಾದ ಮಾದರಿ ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ (ಒಮ್ಮೆ)…</string>
+    <string name="tr_ready">ಅನುವಾದ ಸಿದ್ಧವಾಗಿದೆ</string>
+    <string name="tr_fail">ಅನುವಾದ ಮಾದರಿ ಡೌನ್‌ಲೋಡ್ ಆಗಲಿಲ್ಲ: ಅನುವಾದವಿಲ್ಲದೆ ಮಾತನಾಡಲಾಗುತ್ತಿದೆ</string>
+    <string name="tr_unsupported">ಈ ಅನುವಾದ ಭಾಷೆಗೆ ಬೆಂಬಲವಿಲ್ಲ</string>
+    <string name="tts_fail">ಧ್ವನಿ ಸಂಶ್ಲೇಷಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಲಾಗಲಿಲ್ಲ</string>
+    <string name="perm_denied">ಪರದೆಯ ಪ್ರವೇಶವನ್ನು ನೀಡಲಿಲ್ಲ</string>
+    <string name="started_hint">ಪ್ರಾರಂಭವಾಗಿದೆ. ಗೇಮ್ ಅಥವಾ ವೀಡಿಯೊ ತೆರೆಯಿರಿ, ಸಬ್‌ಟೈಟಲ್‌ಗಳನ್ನು ಧ್ವನಿಯಲ್ಲಿ ಓದಲಾಗುತ್ತದೆ.</string>
+    <string name="notif_title">ಸಬ್‌ಟೈಟಲ್ ಧ್ವನಿ ಚಾಲನೆಯಲ್ಲಿದೆ</string>
+    <string name="notif_text">ಆಫ್ ಮಾಡಲು ನಿಲ್ಲಿಸಿ ಒತ್ತಿ</string>
+    <string name="notif_stop">ನಿಲ್ಲಿಸಿ</string>
+    <string name="err">ದೋಷ: %1$s</string>
+    <string name="btn_ocr">📷 ಪರದೆಯ ಮೇಲಿನ ಪಠ್ಯವನ್ನು ಗುರುತಿಸಿ ಮತ್ತು ಅನುವಾದಿಸಿ</string>
+    <string name="overlay_perm">ಈ ಆ್ಯಪ್‌ಗೆ \"ಇತರ ಆ್ಯಪ್‌ಗಳ ಮೇಲೆ ಪ್ರದರ್ಶಿಸು\" ಅನುಮತಿಸಿ, ನಂತರ ಬಟನ್ ಅನ್ನು ಮತ್ತೆ ಒತ್ತಿ</string>
+    <string name="ov_ready">ಸಿದ್ಧ. ಪಠ್ಯ ಗುರುತಿಸಲು ಪರದೆಯ ಅಂಚಿನಲ್ಲಿರುವ 📷 ಬಟನ್ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="ov_nothing">ಪರದೆಯ ಮೇಲೆ ಯಾವುದೇ ಪಠ್ಯ ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="ov_original">ಮೂಲ</string>
+    <string name="ov_translation">ಅನುವಾದ</string>
+    <string name="ov_copy_all">ಎಲ್ಲವನ್ನೂ ನಕಲಿಸಿ</string>
+    <string name="ov_close">ಮುಚ್ಚಿ</string>
+    <string name="ov_copied">ನಕಲಿಸಲಾಗಿದೆ</string>
+    <string name="ov_notif_title">ಪರದೆ ಪಠ್ಯ ಗುರುತಿಸುವಿಕೆ ಆನ್ ಆಗಿದೆ</string>
+    <string name="ov_hint">ನಕಲಿಸಲು ಯಾವುದೇ ಪಠ್ಯವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Głos napisów</string>
+    <string name="read_docs">📄 Czytaj dokumenty (PDF, Word, Excel, PowerPoint, książki)</string>
+    <string name="section_sub">Głosowe czytanie napisów z ekranu</string>
+    <string name="lang_src">Język napisów na ekranie:</string>
+    <string name="lang_tts">Czytaj w języku:</string>
+    <string name="translate_cb">Tłumacz, jeśli języki się różnią (do pobrania modelu raz potrzebny jest internet)</string>
+    <string name="region_info">Obszar czytania od %1$d%% do %2$d%% wysokości ekranu</string>
+    <string name="region_title">Obszar napisów (procent wysokości ekranu):</string>
+    <string name="top_lbl">Obszar zaczyna się od góry:</string>
+    <string name="h_lbl">Wysokość obszaru:</string>
+    <string name="start">▶ Rozpocznij czytanie napisów</string>
+    <string name="stop">■ Zatrzymaj</string>
+    <string name="note">Przy pierwszym uruchomieniu pobierany jest słownik rozpoznawania dla wybranego języka (około 4–15 MB). Niektóre gry i aplikacje blokują przechwytywanie ekranu; wtedy napisów nie da się odczytać.</string>
+    <string name="ui_lang">Język menu:</string>
+    <string name="tts_missing">Ten telefon nie ma głosu dla języka „%1$s”. Zainstaluj go w Ustawieniach, Zamiana tekstu na mowę.</string>
+    <string name="loading_data">Pobieranie słownika rozpoznawania…</string>
+    <string name="data_fail">Nie udało się pobrać słownika rozpoznawania. Sprawdź połączenie z internetem.</string>
+    <string name="ocr_fail">Nie udało się uruchomić rozpoznawania tekstu</string>
+    <string name="running">Czytanie napisów jest uruchomione</string>
+    <string name="tr_loading">Pobieranie modelu tłumaczenia (jednorazowo)…</string>
+    <string name="tr_ready">Tłumaczenie jest gotowe</string>
+    <string name="tr_fail">Model tłumaczenia nie został pobrany: czytanie bez tłumaczenia</string>
+    <string name="tr_unsupported">Ten język tłumaczenia nie jest obsługiwany</string>
+    <string name="tts_fail">Nie udało się uruchomić syntezy mowy</string>
+    <string name="perm_denied">Nie przyznano dostępu do ekranu</string>
+    <string name="started_hint">Uruchomiono. Otwórz grę lub film, a napisy będą czytane.</string>
+    <string name="notif_title">Czytanie napisów jest uruchomione</string>
+    <string name="notif_text">Naciśnij Zatrzymaj, aby wyłączyć</string>
+    <string name="notif_stop">Zatrzymaj</string>
+    <string name="err">Błąd: %1$s</string>
+    <string name="btn_ocr">📷 Rozpoznaj i przetłumacz tekst na ekranie</string>
+    <string name="overlay_perm">Zezwól tej aplikacji na \"Wyświetlanie nad innymi aplikacjami\", a następnie naciśnij przycisk ponownie</string>
+    <string name="ov_ready">Gotowe. Dotknij przycisku 📷 na krawędzi ekranu, aby rozpoznać tekst</string>
+    <string name="ov_nothing">Nie znaleziono tekstu na ekranie</string>
+    <string name="ov_original">Oryginał</string>
+    <string name="ov_translation">Tłumaczenie</string>
+    <string name="ov_copy_all">Kopiuj wszystko</string>
+    <string name="ov_close">Zamknij</string>
+    <string name="ov_copied">Skopiowano</string>
+    <string name="ov_notif_title">Rozpoznawanie tekstu na ekranie jest włączone</string>
+    <string name="ov_hint">Dotknij dowolnego tekstu, aby go skopiować</string>
+</resources>

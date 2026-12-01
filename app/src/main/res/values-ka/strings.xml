@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">სუბტიტრების ხმა</string>
+    <string name="read_docs">📄 დოკუმენტების კითხვა (PDF, Word, Excel, PowerPoint, წიგნები)</string>
+    <string name="section_sub">ეკრანის სუბტიტრების გახმოვანება</string>
+    <string name="lang_src">სუბტიტრების ენა ეკრანზე:</string>
+    <string name="lang_tts">გახმოვანების ენა:</string>
+    <string name="translate_cb">თარგმნა, თუ ენები განსხვავდება (მოდელის გადმოსაწერად ერთხელ საჭიროა ინტერნეტი)</string>
+    <string name="region_info">წაკითხვის არე ეკრანის სიმაღლის %1$d%%-დან %2$d%%-მდე</string>
+    <string name="region_title">სუბტიტრების არე (ეკრანის სიმაღლის პროცენტი):</string>
+    <string name="top_lbl">არე იწყება ზემოდან:</string>
+    <string name="h_lbl">არის სიმაღლე:</string>
+    <string name="start">▶ სუბტიტრების გახმოვანების დაწყება</string>
+    <string name="stop">■ შეწყვეტა</string>
+    <string name="note">პირველი გაშვებისას გადმოიწერება არჩეული ენის ამოცნობის ლექსიკონი (დაახლოებით 4-15 მბ). ზოგი თამაში და აპლიკაცია კრძალავს ეკრანის ჩაწერას; ასეთ შემთხვევაში სუბტიტრების წაკითხვა შეუძლებელია.</string>
+    <string name="ui_lang">მენიუს ენა:</string>
+    <string name="tts_missing">ამ ტელეფონს არ აქვს ხმა ენისთვის „%1$s“. დააინსტალირეთ პარამეტრებში, ტექსტის გახმოვანება.</string>
+    <string name="loading_data">იტვირთება ამოცნობის ლექსიკონი…</string>
+    <string name="data_fail">ამოცნობის ლექსიკონის გადმოწერა ვერ მოხერხდა. შეამოწმეთ ინტერნეტ კავშირი.</string>
+    <string name="ocr_fail">ტექსტის ამოცნობის გაშვება ვერ მოხერხდა</string>
+    <string name="running">სუბტიტრების გახმოვანება მუშაობს</string>
+    <string name="tr_loading">იტვირთება სათარგმნი მოდელი (ერთხელ)…</string>
+    <string name="tr_ready">თარგმანი მზადაა</string>
+    <string name="tr_fail">სათარგმნი მოდელი არ გადმოიწერა: გახმოვანება თარგმნის გარეშე</string>
+    <string name="tr_unsupported">თარგმნის ეს ენა მხარდაჭერილი არ არის</string>
+    <string name="tts_fail">მეტყველების სინთეზის გაშვება ვერ მოხერხდა</string>
+    <string name="perm_denied">ეკრანზე წვდომა არ მოგენიჭათ</string>
+    <string name="started_hint">დაიწყო. გახსენით თამაში ან ვიდეო და სუბტიტრები გახმოვანდება.</string>
+    <string name="notif_title">სუბტიტრების გახმოვანება მუშაობს</string>
+    <string name="notif_text">გამოსართავად დააჭირეთ შეწყვეტას</string>
+    <string name="notif_stop">შეწყვეტა</string>
+    <string name="err">შეცდომა: %1$s</string>
+    <string name="btn_ocr">📷 ეკრანზე ტექსტის ამოცნობა და თარგმნა</string>
+    <string name="overlay_perm">ამ აპისთვის დართეთ ნება „სხვა აპების თავზე ჩვენებას“ და ხელახლა დააჭირეთ ღილაკს</string>
+    <string name="ov_ready">მზადაა. ტექსტის ამოსაცნობად შეეხეთ 📷 ღილაკს ეკრანის კიდეზე</string>
+    <string name="ov_nothing">ეკრანზე ტექსტი ვერ მოიძებნა</string>
+    <string name="ov_original">ორიგინალი</string>
+    <string name="ov_translation">თარგმანი</string>
+    <string name="ov_copy_all">ყველას კოპირება</string>
+    <string name="ov_close">დახურვა</string>
+    <string name="ov_copied">დაკოპირდა</string>
+    <string name="ov_notif_title">ეკრანის ტექსტის ამოცნობა ჩართულია</string>
+    <string name="ov_hint">კოპირებისთვის შეეხეთ ნებისმიერ ტექსტს</string>
+</resources>

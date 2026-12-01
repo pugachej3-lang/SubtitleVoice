@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Undertekst-stemme</string>
+    <string name="read_docs">📄 Læs dokumenter (PDF, Word, Excel, PowerPoint, bøger)</string>
+    <string name="section_sub">Indtalte undertekster fra skærmen</string>
+    <string name="lang_src">Undertekstsprog på skærmen:</string>
+    <string name="lang_tts">Tal på sproget:</string>
+    <string name="translate_cb">Oversæt, hvis sprogene er forskellige (internet kræves én gang for at hente modellen)</string>
+    <string name="region_info">Læseområde fra %1$d%% til %2$d%% af skærmens højde</string>
+    <string name="region_title">Undertekstområde (procent af skærmens højde):</string>
+    <string name="top_lbl">Området starter fra toppen:</string>
+    <string name="h_lbl">Områdets højde:</string>
+    <string name="start">▶ Start oplæsning af undertekster</string>
+    <string name="stop">■ Stop</string>
+    <string name="note">Ved første kørsel hentes en genkendelsesordbog til det valgte sprog (ca. 4-15 MB). Nogle spil og apps forbyder skærmoptagelse; så kan underteksterne ikke læses.</string>
+    <string name="ui_lang">Menusprog:</string>
+    <string name="tts_missing">Denne telefon har ingen stemme til sproget \"%1$s\". Installer den i Indstillinger, Tekst til tale.</string>
+    <string name="loading_data">Henter genkendelsesordbog…</string>
+    <string name="data_fail">Kunne ikke hente genkendelsesordbogen. Tjek din internetforbindelse.</string>
+    <string name="ocr_fail">Kunne ikke starte tekstgenkendelse</string>
+    <string name="running">Oplæsning af undertekster kører</string>
+    <string name="tr_loading">Henter oversættelsesmodel (én gang)…</string>
+    <string name="tr_ready">Oversættelsen er klar</string>
+    <string name="tr_fail">Oversættelsesmodellen blev ikke hentet: taler uden oversættelse</string>
+    <string name="tr_unsupported">Dette oversættelsessprog understøttes ikke</string>
+    <string name="tts_fail">Kunne ikke starte talesyntese</string>
+    <string name="perm_denied">Skærmadgang blev ikke givet</string>
+    <string name="started_hint">Startet. Åbn spillet eller videoen, så bliver underteksterne læst op.</string>
+    <string name="notif_title">Oplæsning af undertekster kører</string>
+    <string name="notif_text">Tryk på Stop for at slukke</string>
+    <string name="notif_stop">Stop</string>
+    <string name="err">Fejl: %1$s</string>
+    <string name="btn_ocr">📷 Genkend og oversæt tekst på skærmen</string>
+    <string name="overlay_perm">Tillad \"Vis over andre apps\" for denne app, og tryk derefter på knappen igen</string>
+    <string name="ov_ready">Klar. Tryk på 📷-knappen i skærmkanten for at genkende tekst</string>
+    <string name="ov_nothing">Ingen tekst fundet på skærmen</string>
+    <string name="ov_original">Original</string>
+    <string name="ov_translation">Oversættelse</string>
+    <string name="ov_copy_all">Kopiér alt</string>
+    <string name="ov_close">Luk</string>
+    <string name="ov_copied">Kopieret</string>
+    <string name="ov_notif_title">Genkendelse af skærmtekst er slået til</string>
+    <string name="ov_hint">Tryk på en tekst for at kopiere den</string>
+</resources>

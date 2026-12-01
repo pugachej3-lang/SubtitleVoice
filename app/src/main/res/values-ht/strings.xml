@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Vwa Soutit</string>
+    <string name="read_docs">📄 Li dokiman (PDF, Word, Excel, PowerPoint, liv)</string>
+    <string name="section_sub">Soutit vokal ki soti sou ekran an</string>
+    <string name="lang_src">Lang soutit sou ekran an:</string>
+    <string name="lang_tts">Pale nan lang:</string>
+    <string name="translate_cb">Tradui si lang yo diferan (bezwen entènèt yon sèl fwa pou telechaje modèl la)</string>
+    <string name="region_info">Zòn lekti soti nan %1$d%% rive nan %2$d%% wotè ekran an</string>
+    <string name="region_title">Zòn soutit (pousantaj wotè ekran an):</string>
+    <string name="top_lbl">Zòn nan kòmanse anwo:</string>
+    <string name="h_lbl">Wotè zòn nan:</string>
+    <string name="start">▶ Kòmanse li soutit yo</string>
+    <string name="stop">■ Sispann</string>
+    <string name="note">Premye fwa w lanse l, yo telechaje yon diksyonè rekonesans pou lang ou chwazi a (apeprè 4-15 MB). Gen kèk jwèt ak aplikasyon ki entèdi kaptire ekran; lè sa a, yo pa ka li soutit yo.</string>
+    <string name="ui_lang">Lang meni an:</string>
+    <string name="tts_missing">Telefòn sa a pa gen vwa pou lang \"%1$s\". Enstale l nan Paramèt, Tèks an vwa.</string>
+    <string name="loading_data">Ap telechaje diksyonè rekonesans lan…</string>
+    <string name="data_fail">Pa t kapab telechaje diksyonè rekonesans lan. Verifye koneksyon entènèt ou.</string>
+    <string name="ocr_fail">Pa t kapab kòmanse rekonesans tèks</string>
+    <string name="running">Lekti soutit yo an kous</string>
+    <string name="tr_loading">Ap telechaje modèl tradiksyon an (yon sèl fwa)…</string>
+    <string name="tr_ready">Tradiksyon an pare</string>
+    <string name="tr_fail">Modèl tradiksyon an pa t telechaje: ap li san tradiksyon</string>
+    <string name="tr_unsupported">Yo pa sipòte lang tradiksyon sa a</string>
+    <string name="tts_fail">Pa t kapab kòmanse sentèz vokal la</string>
+    <string name="perm_denied">Pa t bay aksè a ekran an</string>
+    <string name="started_hint">Li kòmanse. Louvri jwèt la oswa videyo a e yo pral li soutit yo byen fò.</string>
+    <string name="notif_title">Lekti soutit yo an kous</string>
+    <string name="notif_text">Peze Sispann pou etenn li</string>
+    <string name="notif_stop">Sispann</string>
+    <string name="err">Erè: %1$s</string>
+    <string name="btn_ocr">📷 Rekonèt epi tradui tèks sou ekran an</string>
+    <string name="overlay_perm">Otorize \"Parèt sou lòt aplikasyon\" pou aplikasyon sa a, answit peze bouton an ankò</string>
+    <string name="ov_ready">Pare. Tape bouton 📷 sou bò ekran an pou rekonèt tèks</string>
+    <string name="ov_nothing">Pa jwenn okenn tèks sou ekran an</string>
+    <string name="ov_original">Orijinal</string>
+    <string name="ov_translation">Tradiksyon</string>
+    <string name="ov_copy_all">Kopye tout</string>
+    <string name="ov_close">Fèmen</string>
+    <string name="ov_copied">Kopye</string>
+    <string name="ov_notif_title">Rekonesans tèks ekran an aktive</string>
+    <string name="ov_hint">Tape sou nenpòt tèks pou kopye li</string>
+</resources>

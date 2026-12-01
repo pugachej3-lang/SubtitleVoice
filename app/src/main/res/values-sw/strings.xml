@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Sauti ya Manukuu</string>
+    <string name="read_docs">📄 Soma nyaraka (PDF, Word, Excel, PowerPoint, vitabu)</string>
+    <string name="section_sub">Manukuu ya sauti kutoka skrini</string>
+    <string name="lang_src">Lugha ya manukuu kwenye skrini:</string>
+    <string name="lang_tts">Sema kwa lugha:</string>
+    <string name="translate_cb">Tafsiri ikiwa lugha zinatofautiana (intaneti inahitajika mara moja kupakua modeli)</string>
+    <string name="region_info">Eneo la kusoma kutoka %1$d%% hadi %2$d%% ya urefu wa skrini</string>
+    <string name="region_title">Eneo la manukuu (asilimia ya urefu wa skrini):</string>
+    <string name="top_lbl">Eneo huanzia juu:</string>
+    <string name="h_lbl">Urefu wa eneo:</string>
+    <string name="start">▶ Anza kusoma manukuu kwa sauti</string>
+    <string name="stop">■ Simamisha</string>
+    <string name="note">Mara ya kwanza kuendesha, kamusi ya utambuzi wa lugha uliyochagua hupakuliwa (takriban MB 4-15). Baadhi ya michezo na programu hukataza kunasa skrini; wakati huo manukuu hayawezi kusomwa.</string>
+    <string name="ui_lang">Lugha ya menyu:</string>
+    <string name="tts_missing">Simu hii haina sauti ya lugha \"%1$s\". Isakinishe katika Mipangilio, Maandishi hadi usemi.</string>
+    <string name="loading_data">Inapakua kamusi ya utambuzi…</string>
+    <string name="data_fail">Imeshindwa kupakua kamusi ya utambuzi. Angalia muunganisho wako wa intaneti.</string>
+    <string name="ocr_fail">Imeshindwa kuanzisha utambuzi wa maandishi</string>
+    <string name="running">Usomaji wa manukuu kwa sauti unaendelea</string>
+    <string name="tr_loading">Inapakua modeli ya tafsiri (mara moja)…</string>
+    <string name="tr_ready">Tafsiri iko tayari</string>
+    <string name="tr_fail">Modeli ya tafsiri haikupakuliwa: inasema bila tafsiri</string>
+    <string name="tr_unsupported">Lugha hii ya tafsiri haitumiki</string>
+    <string name="tts_fail">Imeshindwa kuanzisha usanisi wa usemi</string>
+    <string name="perm_denied">Ruhusa ya kufikia skrini haikutolewa</string>
+    <string name="started_hint">Imeanza. Fungua mchezo au video na manukuu yatasomwa kwa sauti.</string>
+    <string name="notif_title">Usomaji wa manukuu kwa sauti unaendelea</string>
+    <string name="notif_text">Bonyeza Simamisha ili kuzima</string>
+    <string name="notif_stop">Simamisha</string>
+    <string name="err">Hitilafu: %1$s</string>
+    <string name="btn_ocr">📷 Tambua na tafsiri maandishi kwenye skrini</string>
+    <string name="overlay_perm">Ruhusu \"Onyesha juu ya programu zingine\" kwa programu hii, kisha bonyeza kitufe tena</string>
+    <string name="ov_ready">Tayari. Gusa kitufe cha 📷 kwenye ukingo wa skrini ili kutambua maandishi</string>
+    <string name="ov_nothing">Hakuna maandishi yaliyopatikana kwenye skrini</string>
+    <string name="ov_original">Asili</string>
+    <string name="ov_translation">Tafsiri</string>
+    <string name="ov_copy_all">Nakili yote</string>
+    <string name="ov_close">Funga</string>
+    <string name="ov_copied">Imenakiliwa</string>
+    <string name="ov_notif_title">Utambuzi wa maandishi ya skrini umewashwa</string>
+    <string name="ov_hint">Gusa maandishi yoyote ili kuyanakili</string>
+</resources>

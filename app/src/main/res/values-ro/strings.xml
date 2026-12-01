@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Voce pentru subtitrări</string>
+    <string name="read_docs">📄 Citește documente (PDF, Word, Excel, PowerPoint, cărți)</string>
+    <string name="section_sub">Subtitrări vocale de pe ecran</string>
+    <string name="lang_src">Limba subtitrărilor de pe ecran:</string>
+    <string name="lang_tts">Vorbește în limba:</string>
+    <string name="translate_cb">Tradu dacă limbile diferă (este necesar internet o dată pentru descărcarea modelului)</string>
+    <string name="region_info">Zona de citire de la %1$d%% la %2$d%% din înălțimea ecranului</string>
+    <string name="region_title">Zona subtitrărilor (procent din înălțimea ecranului):</string>
+    <string name="top_lbl">Zona începe de sus:</string>
+    <string name="h_lbl">Înălțimea zonei:</string>
+    <string name="start">▶ Începe citirea subtitrărilor</string>
+    <string name="stop">■ Oprește</string>
+    <string name="note">La prima rulare se descarcă un dicționar de recunoaștere pentru limba aleasă (aproximativ 4-15 MB). Unele jocuri și aplicații interzic captura ecranului; atunci subtitrările nu pot fi citite.</string>
+    <string name="ui_lang">Limba meniului:</string>
+    <string name="tts_missing">Acest telefon nu are voce pentru limba \"%1$s\". Instalează-o din Setări, Text-to-speech.</string>
+    <string name="loading_data">Se descarcă dicționarul de recunoaștere…</string>
+    <string name="data_fail">Nu s-a putut descărca dicționarul de recunoaștere. Verifică conexiunea la internet.</string>
+    <string name="ocr_fail">Nu s-a putut porni recunoașterea textului</string>
+    <string name="running">Citirea subtitrărilor rulează</string>
+    <string name="tr_loading">Se descarcă modelul de traducere (o singură dată)…</string>
+    <string name="tr_ready">Traducerea este gata</string>
+    <string name="tr_fail">Modelul de traducere nu a fost descărcat: se vorbește fără traducere</string>
+    <string name="tr_unsupported">Această limbă de traducere nu este acceptată</string>
+    <string name="tts_fail">Nu s-a putut porni sinteza vocală</string>
+    <string name="perm_denied">Accesul la ecran nu a fost acordat</string>
+    <string name="started_hint">Pornit. Deschide jocul sau videoclipul și subtitrările vor fi citite.</string>
+    <string name="notif_title">Citirea subtitrărilor rulează</string>
+    <string name="notif_text">Apasă Oprește pentru a dezactiva</string>
+    <string name="notif_stop">Oprește</string>
+    <string name="err">Eroare: %1$s</string>
+    <string name="btn_ocr">📷 Recunoaște și traduce textul de pe ecran</string>
+    <string name="overlay_perm">Permiteți \"Afișare peste alte aplicații\" pentru această aplicație, apoi apăsați din nou butonul</string>
+    <string name="ov_ready">Gata. Atingeți butonul 📷 de la marginea ecranului pentru a recunoaște textul</string>
+    <string name="ov_nothing">Nu s-a găsit text pe ecran</string>
+    <string name="ov_original">Original</string>
+    <string name="ov_translation">Traducere</string>
+    <string name="ov_copy_all">Copiază tot</string>
+    <string name="ov_close">Închide</string>
+    <string name="ov_copied">Copiat</string>
+    <string name="ov_notif_title">Recunoașterea textului de pe ecran este activată</string>
+    <string name="ov_hint">Atingeți orice text pentru a-l copia</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Tekstitysääni</string>
+    <string name="read_docs">📄 Lue asiakirjoja (PDF, Word, Excel, PowerPoint, kirjat)</string>
+    <string name="section_sub">Ääneen luetut tekstitykset näytöltä</string>
+    <string name="lang_src">Tekstityksen kieli näytöllä:</string>
+    <string name="lang_tts">Puhu kielellä:</string>
+    <string name="translate_cb">Käännä, jos kielet eroavat (internet tarvitaan kerran mallin lataamiseen)</string>
+    <string name="region_info">Lukualue %1$d%%–%2$d%% näytön korkeudesta</string>
+    <string name="region_title">Tekstitysalue (prosenttia näytön korkeudesta):</string>
+    <string name="top_lbl">Alue alkaa ylhäältä:</string>
+    <string name="h_lbl">Alueen korkeus:</string>
+    <string name="start">▶ Aloita tekstitysten lukeminen</string>
+    <string name="stop">■ Pysäytä</string>
+    <string name="note">Ensimmäisellä käynnistyksellä ladataan valitun kielen tunnistussanakirja (noin 4–15 Mt). Jotkin pelit ja sovellukset estävät näytön tallennuksen; silloin tekstityksiä ei voi lukea.</string>
+    <string name="ui_lang">Valikon kieli:</string>
+    <string name="tts_missing">Tässä puhelimessa ei ole ääntä kielelle \"%1$s\". Asenna se kohdassa Asetukset, Tekstistä puheeksi.</string>
+    <string name="loading_data">Ladataan tunnistussanakirjaa…</string>
+    <string name="data_fail">Tunnistussanakirjan lataus epäonnistui. Tarkista internetyhteys.</string>
+    <string name="ocr_fail">Tekstintunnistuksen käynnistys epäonnistui</string>
+    <string name="running">Tekstitysten lukeminen on käynnissä</string>
+    <string name="tr_loading">Ladataan käännösmallia (kerran)…</string>
+    <string name="tr_ready">Käännös on valmis</string>
+    <string name="tr_fail">Käännösmallia ei ladattu: luetaan ilman käännöstä</string>
+    <string name="tr_unsupported">Tätä käännöskieltä ei tueta</string>
+    <string name="tts_fail">Puhesynteesin käynnistys epäonnistui</string>
+    <string name="perm_denied">Näytön käyttöoikeutta ei myönnetty</string>
+    <string name="started_hint">Käynnistetty. Avaa peli tai video, niin tekstitykset luetaan ääneen.</string>
+    <string name="notif_title">Tekstitysten lukeminen on käynnissä</string>
+    <string name="notif_text">Sammuta painamalla Pysäytä</string>
+    <string name="notif_stop">Pysäytä</string>
+    <string name="err">Virhe: %1$s</string>
+    <string name="btn_ocr">📷 Tunnista ja käännä näytön teksti</string>
+    <string name="overlay_perm">Salli tälle sovellukselle \"Näytä muiden sovellusten päällä\" ja paina sitten painiketta uudelleen</string>
+    <string name="ov_ready">Valmis. Tunnista teksti napauttamalla näytön reunan 📷-painiketta</string>
+    <string name="ov_nothing">Näytöltä ei löytynyt tekstiä</string>
+    <string name="ov_original">Alkuperäinen</string>
+    <string name="ov_translation">Käännös</string>
+    <string name="ov_copy_all">Kopioi kaikki</string>
+    <string name="ov_close">Sulje</string>
+    <string name="ov_copied">Kopioitu</string>
+    <string name="ov_notif_title">Näytön tekstintunnistus on päällä</string>
+    <string name="ov_hint">Kopioi teksti napauttamalla sitä</string>
+</resources>

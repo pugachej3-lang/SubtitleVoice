@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Glas titlova</string>
+    <string name="read_docs">📄 Čitaj dokumente (PDF, Word, Excel, PowerPoint, knjige)</string>
+    <string name="section_sub">Glasovni titlovi sa zaslona</string>
+    <string name="lang_src">Jezik titlova na zaslonu:</string>
+    <string name="lang_tts">Govori na jeziku:</string>
+    <string name="translate_cb">Prevedi ako se jezici razlikuju (potreban je internet jednom za preuzimanje modela)</string>
+    <string name="region_info">Područje čitanja od %1$d%% do %2$d%% visine zaslona</string>
+    <string name="region_title">Područje titlova (postotak visine zaslona):</string>
+    <string name="top_lbl">Područje počinje od vrha:</string>
+    <string name="h_lbl">Visina područja:</string>
+    <string name="start">▶ Pokreni glasovno čitanje titlova</string>
+    <string name="stop">■ Zaustavi</string>
+    <string name="note">Pri prvom pokretanju preuzima se rječnik prepoznavanja za odabrani jezik (oko 4-15 MB). Neke igre i aplikacije zabranjuju snimanje zaslona; tada se titlovi ne mogu čitati.</string>
+    <string name="ui_lang">Jezik izbornika:</string>
+    <string name="tts_missing">Ovaj telefon nema glas za jezik \"%1$s\". Instalirajte ga u Postavkama, Pretvaranje teksta u govor.</string>
+    <string name="loading_data">Preuzimanje rječnika prepoznavanja…</string>
+    <string name="data_fail">Nije moguće preuzeti rječnik prepoznavanja. Provjerite internetsku vezu.</string>
+    <string name="ocr_fail">Nije moguće pokrenuti prepoznavanje teksta</string>
+    <string name="running">Glasovno čitanje titlova je u tijeku</string>
+    <string name="tr_loading">Preuzimanje modela prevođenja (jednom)…</string>
+    <string name="tr_ready">Prijevod je spreman</string>
+    <string name="tr_fail">Model prevođenja nije preuzet: čitanje bez prijevoda</string>
+    <string name="tr_unsupported">Ovaj jezik prevođenja nije podržan</string>
+    <string name="tts_fail">Nije moguće pokrenuti sintezu govora</string>
+    <string name="perm_denied">Pristup zaslonu nije odobren</string>
+    <string name="started_hint">Pokrenuto. Otvorite igru ili video i titlovi će se čitati naglas.</string>
+    <string name="notif_title">Glasovno čitanje titlova je u tijeku</string>
+    <string name="notif_text">Pritisnite Zaustavi za isključivanje</string>
+    <string name="notif_stop">Zaustavi</string>
+    <string name="err">Pogreška: %1$s</string>
+    <string name="btn_ocr">📷 Prepoznaj i prevedi tekst na zaslonu</string>
+    <string name="overlay_perm">Dopustite \"Prikaz preko drugih aplikacija\" za ovu aplikaciju, a zatim ponovno pritisnite gumb</string>
+    <string name="ov_ready">Spremno. Dodirnite gumb 📷 na rubu zaslona za prepoznavanje teksta</string>
+    <string name="ov_nothing">Na zaslonu nije pronađen tekst</string>
+    <string name="ov_original">Izvornik</string>
+    <string name="ov_translation">Prijevod</string>
+    <string name="ov_copy_all">Kopiraj sve</string>
+    <string name="ov_close">Zatvori</string>
+    <string name="ov_copied">Kopirano</string>
+    <string name="ov_notif_title">Prepoznavanje teksta na zaslonu je uključeno</string>
+    <string name="ov_hint">Dodirnite bilo koji tekst za kopiranje</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Ondertitelstem</string>
+    <string name="read_docs">📄 Documenten lezen (PDF, Word, Excel, PowerPoint, boeken)</string>
+    <string name="section_sub">Ondertitels van het scherm voorlezen</string>
+    <string name="lang_src">Taal van de ondertitels op het scherm:</string>
+    <string name="lang_tts">Spreken in taal:</string>
+    <string name="translate_cb">Vertalen als de talen verschillen (eenmalig internet nodig om het model te downloaden)</string>
+    <string name="region_info">Leesgebied van %1$d%% tot %2$d%% van de schermhoogte</string>
+    <string name="region_title">Ondertitelgebied (procent van de schermhoogte):</string>
+    <string name="top_lbl">Gebied begint vanaf boven:</string>
+    <string name="h_lbl">Hoogte van het gebied:</string>
+    <string name="start">▶ Ondertitels laten voorlezen</string>
+    <string name="stop">■ Stoppen</string>
+    <string name="note">Bij de eerste keer wordt een herkenningswoordenboek voor de gekozen taal gedownload (ongeveer 4-15 MB). Sommige games en apps verbieden schermopname; dan kunnen ondertitels niet worden gelezen.</string>
+    <string name="ui_lang">Menutaal:</string>
+    <string name="tts_missing">Deze telefoon heeft geen stem voor de taal \"%1$s\". Installeer die via Instellingen, Tekst-naar-spraak.</string>
+    <string name="loading_data">Herkenningswoordenboek downloaden…</string>
+    <string name="data_fail">Het herkenningswoordenboek kon niet worden gedownload. Controleer je internetverbinding.</string>
+    <string name="ocr_fail">Tekstherkenning kon niet worden gestart</string>
+    <string name="running">Ondertitels voorlezen is actief</string>
+    <string name="tr_loading">Vertaalmodel downloaden (eenmalig)…</string>
+    <string name="tr_ready">Vertaling is gereed</string>
+    <string name="tr_fail">Vertaalmodel is niet gedownload: spreken zonder vertaling</string>
+    <string name="tr_unsupported">Deze vertaaltaal wordt niet ondersteund</string>
+    <string name="tts_fail">Spraaksynthese kon niet worden gestart</string>
+    <string name="perm_denied">Schermtoegang is niet verleend</string>
+    <string name="started_hint">Gestart. Open de game of video en de ondertitels worden voorgelezen.</string>
+    <string name="notif_title">Ondertitels voorlezen is actief</string>
+    <string name="notif_text">Druk op Stoppen om uit te schakelen</string>
+    <string name="notif_stop">Stoppen</string>
+    <string name="err">Fout: %1$s</string>
+    <string name="btn_ocr">📷 Tekst op het scherm herkennen en vertalen</string>
+    <string name="overlay_perm">Sta \"Weergeven over andere apps\" toe voor deze app en druk daarna opnieuw op de knop</string>
+    <string name="ov_ready">Klaar. Tik op de 📷-knop aan de rand van het scherm om tekst te herkennen</string>
+    <string name="ov_nothing">Geen tekst gevonden op het scherm</string>
+    <string name="ov_original">Origineel</string>
+    <string name="ov_translation">Vertaling</string>
+    <string name="ov_copy_all">Alles kopiëren</string>
+    <string name="ov_close">Sluiten</string>
+    <string name="ov_copied">Gekopieerd</string>
+    <string name="ov_notif_title">Schermtekstherkenning staat aan</string>
+    <string name="ov_hint">Tik op een tekst om die te kopiëren</string>
+</resources>

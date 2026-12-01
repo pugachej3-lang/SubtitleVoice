@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Voz de Subtítulos</string>
+    <string name="read_docs">📄 Leer documentos (PDF, Word, Excel, PowerPoint, libros)</string>
+    <string name="section_sub">Subtítulos con voz desde la pantalla</string>
+    <string name="lang_src">Idioma de los subtítulos en pantalla:</string>
+    <string name="lang_tts">Hablar en el idioma:</string>
+    <string name="translate_cb">Traducir si los idiomas difieren (se necesita internet una vez para descargar el modelo)</string>
+    <string name="region_info">Área de lectura del %1$d%% al %2$d%% de la altura de la pantalla</string>
+    <string name="region_title">Área de subtítulos (porcentaje de la altura de la pantalla):</string>
+    <string name="top_lbl">El área empieza desde arriba:</string>
+    <string name="h_lbl">Altura del área:</string>
+    <string name="start">▶ Empezar a locutar subtítulos</string>
+    <string name="stop">■ Detener</string>
+    <string name="note">En el primer uso se descarga un diccionario de reconocimiento del idioma elegido (unos 4-15 MB). Algunos juegos y aplicaciones prohíben la captura de pantalla; entonces no se pueden leer los subtítulos.</string>
+    <string name="ui_lang">Idioma del menú:</string>
+    <string name="tts_missing">Este teléfono no tiene voz para el idioma \"%1$s\". Instálala en Ajustes, Texto a voz.</string>
+    <string name="loading_data">Descargando diccionario de reconocimiento…</string>
+    <string name="data_fail">No se pudo descargar el diccionario de reconocimiento. Comprueba tu conexión a internet.</string>
+    <string name="ocr_fail">No se pudo iniciar el reconocimiento de texto</string>
+    <string name="running">La locución de subtítulos está en marcha</string>
+    <string name="tr_loading">Descargando modelo de traducción (una vez)…</string>
+    <string name="tr_ready">La traducción está lista</string>
+    <string name="tr_fail">No se descargó el modelo de traducción: se hablará sin traducir</string>
+    <string name="tr_unsupported">Este idioma de traducción no es compatible</string>
+    <string name="tts_fail">No se pudo iniciar la síntesis de voz</string>
+    <string name="perm_denied">No se concedió acceso a la pantalla</string>
+    <string name="started_hint">Iniciado. Abre el juego o el vídeo y se locutarán los subtítulos.</string>
+    <string name="notif_title">La locución de subtítulos está en marcha</string>
+    <string name="notif_text">Pulsa Detener para apagarla</string>
+    <string name="notif_stop">Detener</string>
+    <string name="err">Error: %1$s</string>
+    <string name="btn_ocr">📷 Reconocer y traducir el texto de la pantalla</string>
+    <string name="overlay_perm">Permite \"Mostrar sobre otras aplicaciones\" para esta aplicación y vuelve a pulsar el botón</string>
+    <string name="ov_ready">Listo. Toca el botón 📷 en el borde de la pantalla para reconocer texto</string>
+    <string name="ov_nothing">No se encontró texto en la pantalla</string>
+    <string name="ov_original">Original</string>
+    <string name="ov_translation">Traducción</string>
+    <string name="ov_copy_all">Copiar todo</string>
+    <string name="ov_close">Cerrar</string>
+    <string name="ov_copied">Copiado</string>
+    <string name="ov_notif_title">El reconocimiento de texto en pantalla está activado</string>
+    <string name="ov_hint">Toca cualquier texto para copiarlo</string>
+</resources>

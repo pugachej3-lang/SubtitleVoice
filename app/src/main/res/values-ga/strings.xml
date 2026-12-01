@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Guth Fotheideal</string>
+    <string name="read_docs">📄 Léigh cáipéisí (PDF, Word, Excel, PowerPoint, leabhair)</string>
+    <string name="section_sub">Fotheidil ghutha ón scáileán</string>
+    <string name="lang_src">Teanga na bhfotheideal ar an scáileán:</string>
+    <string name="lang_tts">Labhair sa teanga:</string>
+    <string name="translate_cb">Aistrigh má tá na teangacha difriúil (tá an t-idirlíon de dhíth uair amháin chun an tsamhail a íoslódáil)</string>
+    <string name="region_info">Limistéar léitheoireachta ó %1$d%% go %2$d%% d\'airde an scáileáin</string>
+    <string name="region_title">Limistéar fotheideal (céatadán d\'airde an scáileáin):</string>
+    <string name="top_lbl">Tosaíonn an limistéar ón mbarr:</string>
+    <string name="h_lbl">Airde an limistéir:</string>
+    <string name="start">▶ Tosaigh ag léamh na bhfotheideal</string>
+    <string name="stop">■ Stop</string>
+    <string name="note">Ar an gcéad rith, íoslódáiltear foclóir aitheantais don teanga roghnaithe (thart ar 4-15 MB). Cuireann cluichí agus aipeanna áirithe cosc ar ghabháil scáileáin; ansin ní féidir na fotheidil a léamh.</string>
+    <string name="ui_lang">Teanga an roghchláir:</string>
+    <string name="tts_missing">Níl guth ag an bhfón seo don teanga \"%1$s\". Suiteáil é in Socruithe, Téacs go Hurlabhra.</string>
+    <string name="loading_data">Foclóir aitheantais á íoslódáil…</string>
+    <string name="data_fail">Níorbh fhéidir an foclóir aitheantais a íoslódáil. Seiceáil do cheangal idirlín.</string>
+    <string name="ocr_fail">Níorbh fhéidir aitheantas téacs a thosú</string>
+    <string name="running">Tá léamh na bhfotheideal ar siúl</string>
+    <string name="tr_loading">Samhail aistriúcháin á híoslódáil (uair amháin)…</string>
+    <string name="tr_ready">Tá an t-aistriúchán réidh</string>
+    <string name="tr_fail">Níor íoslódáladh an tsamhail aistriúcháin: ag léamh gan aistriúchán</string>
+    <string name="tr_unsupported">Ní thacaítear leis an teanga aistriúcháin seo</string>
+    <string name="tts_fail">Níorbh fhéidir sintéis urlabhra a thosú</string>
+    <string name="perm_denied">Níor tugadh rochtain ar an scáileán</string>
+    <string name="started_hint">Tosaithe. Oscail an cluiche nó an físeán agus léifear na fotheidil os ard.</string>
+    <string name="notif_title">Tá léamh na bhfotheideal ar siúl</string>
+    <string name="notif_text">Brúigh Stop chun é a dhíchumasú</string>
+    <string name="notif_stop">Stop</string>
+    <string name="err">Earráid: %1$s</string>
+    <string name="btn_ocr">📷 Aithin agus aistrigh téacs ar an scáileán</string>
+    <string name="overlay_perm">Ceadaigh \"Taispeáin os cionn aipeanna eile\" don aip seo, ansin brúigh an cnaipe arís</string>
+    <string name="ov_ready">Réidh. Tapáil an cnaipe 📷 ar imeall an scáileáin chun téacs a aithint</string>
+    <string name="ov_nothing">Níor aimsíodh téacs ar bith ar an scáileán</string>
+    <string name="ov_original">Bunleagan</string>
+    <string name="ov_translation">Aistriúchán</string>
+    <string name="ov_copy_all">Cóipeáil gach rud</string>
+    <string name="ov_close">Dún</string>
+    <string name="ov_copied">Cóipeáilte</string>
+    <string name="ov_notif_title">Tá aithint téacs scáileáin ar siúl</string>
+    <string name="ov_hint">Tapáil téacs ar bith chun é a chóipeáil</string>
+</resources>

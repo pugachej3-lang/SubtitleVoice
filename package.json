@@ -1,0 +1,2 @@
+{ "name": "sv-libs", "version": "1.0.0", "private": true,
+  "dependencies": { "jszip": "3.10.1", "mammoth": "1.8.0", "pdfjs-dist": "3.11.174" } }

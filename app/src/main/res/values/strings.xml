@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Subtitle Voice</string>
+    <string name="read_docs">📄 Read documents (PDF, Word, Excel, PowerPoint, books)</string>
+    <string name="section_sub">Voice subtitles from the screen</string>
+    <string name="lang_src">Subtitle language on screen:</string>
+    <string name="lang_tts">Speak in language:</string>
+    <string name="translate_cb">Translate if languages differ (internet needed once to download the model)</string>
+    <string name="region_info">Reading area from %1$d%% to %2$d%% of screen height</string>
+    <string name="region_title">Subtitle area (percent of screen height):</string>
+    <string name="top_lbl">Area starts from top:</string>
+    <string name="h_lbl">Area height:</string>
+    <string name="start">▶ Start voicing subtitles</string>
+    <string name="stop">■ Stop</string>
+    <string name="note">On first run a recognition dictionary for the chosen language is downloaded (about 4-15 MB). Some games and apps forbid screen capture; then subtitles cannot be read.</string>
+    <string name="ui_lang">Menu language:</string>
+    <string name="tts_missing">This phone has no voice for language \"%1$s\". Install it in Settings, Text-to-speech.</string>
+    <string name="loading_data">Downloading recognition dictionary…</string>
+    <string name="data_fail">Could not download the recognition dictionary. Check your internet connection.</string>
+    <string name="ocr_fail">Could not start text recognition</string>
+    <string name="running">Subtitle voicing is running</string>
+    <string name="tr_loading">Downloading translation model (once)…</string>
+    <string name="tr_ready">Translation is ready</string>
+    <string name="tr_fail">Translation model was not downloaded: speaking without translation</string>
+    <string name="tr_unsupported">This translation language is not supported</string>
+    <string name="tts_fail">Could not start speech synthesis</string>
+    <string name="perm_denied">Screen access was not granted</string>
+    <string name="started_hint">Started. Open the game or video and subtitles will be voiced.</string>
+    <string name="notif_title">Subtitle voicing is running</string>
+    <string name="notif_text">Press Stop to turn it off</string>
+    <string name="notif_stop">Stop</string>
+    <string name="err">Error: %1$s</string>
+    <string name="btn_ocr">📷 Recognize and translate text on the screen</string>
+    <string name="overlay_perm">Allow \"Display over other apps\" for this app, then press the button again</string>
+    <string name="ov_ready">Ready. Tap the 📷 button on the screen edge to recognize text</string>
+    <string name="ov_nothing">No text found on the screen</string>
+    <string name="ov_original">Original</string>
+    <string name="ov_translation">Translation</string>
+    <string name="ov_copy_all">Copy all</string>
+    <string name="ov_close">Close</string>
+    <string name="ov_copied">Copied</string>
+    <string name="ov_notif_title">Screen text recognition is on</string>
+    <string name="ov_hint">Tap any text to copy it</string>
+</resources>

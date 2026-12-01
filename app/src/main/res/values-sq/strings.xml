@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Titra me zë</string>
+    <string name="read_docs">📄 Lexo dokumente (PDF, Word, Excel, PowerPoint, libra)</string>
+    <string name="section_sub">Titra me zë nga ekrani</string>
+    <string name="lang_src">Gjuha e titrave në ekran:</string>
+    <string name="lang_tts">Fol në gjuhën:</string>
+    <string name="translate_cb">Përkthe nëse gjuhët ndryshojnë (nevojitet internet një herë për shkarkimin e modelit)</string>
+    <string name="region_info">Zona e leximit nga %1$d%% deri në %2$d%% të lartësisë së ekranit</string>
+    <string name="region_title">Zona e titrave (përqindje e lartësisë së ekranit):</string>
+    <string name="top_lbl">Zona fillon nga lart:</string>
+    <string name="h_lbl">Lartësia e zonës:</string>
+    <string name="start">▶ Nis leximin me zë të titrave</string>
+    <string name="stop">■ Ndalo</string>
+    <string name="note">Në ekzekutimin e parë shkarkohet një fjalor njohjeje për gjuhën e zgjedhur (rreth 4-15 MB). Disa lojëra e aplikacione ndalojnë kapjen e ekranit; atëherë titrat nuk mund të lexohen.</string>
+    <string name="ui_lang">Gjuha e menysë:</string>
+    <string name="tts_missing">Ky telefon nuk ka zë për gjuhën \"%1$s\". Instalojeni te Cilësimet, Tekst në të folur.</string>
+    <string name="loading_data">Po shkarkohet fjalori i njohjes…</string>
+    <string name="data_fail">Fjalori i njohjes nuk u shkarkua. Kontrolloni lidhjen e internetit.</string>
+    <string name="ocr_fail">Njohja e tekstit nuk mund të nisej</string>
+    <string name="running">Leximi me zë i titrave është aktiv</string>
+    <string name="tr_loading">Po shkarkohet modeli i përkthimit (vetëm një herë)…</string>
+    <string name="tr_ready">Përkthimi është gati</string>
+    <string name="tr_fail">Modeli i përkthimit nuk u shkarkua: po flitet pa përkthim</string>
+    <string name="tr_unsupported">Kjo gjuhë përkthimi nuk mbështetet</string>
+    <string name="tts_fail">Sinteza e të folurit nuk mund të nisej</string>
+    <string name="perm_denied">Qasja në ekran nuk u dha</string>
+    <string name="started_hint">Filloi. Hapni lojën ose videon dhe titrat do të lexohen me zë.</string>
+    <string name="notif_title">Leximi me zë i titrave është aktiv</string>
+    <string name="notif_text">Shtypni Ndalo për ta çaktivizuar</string>
+    <string name="notif_stop">Ndalo</string>
+    <string name="err">Gabim: %1$s</string>
+    <string name="btn_ocr">📷 Njih dhe përkthe tekstin në ekran</string>
+    <string name="overlay_perm">Lejo \"Shfaq mbi aplikacione të tjera\" për këtë aplikacion, pastaj shtyp përsëri butonin</string>
+    <string name="ov_ready">Gati. Prek butonin 📷 në cep të ekranit për të njohur tekstin</string>
+    <string name="ov_nothing">Nuk u gjet tekst në ekran</string>
+    <string name="ov_original">Origjinali</string>
+    <string name="ov_translation">Përkthimi</string>
+    <string name="ov_copy_all">Kopjo të gjitha</string>
+    <string name="ov_close">Mbyll</string>
+    <string name="ov_copied">U kopjua</string>
+    <string name="ov_notif_title">Njohja e tekstit të ekranit është e aktivizuar</string>
+    <string name="ov_hint">Prek çdo tekst për ta kopjuar</string>
+</resources>

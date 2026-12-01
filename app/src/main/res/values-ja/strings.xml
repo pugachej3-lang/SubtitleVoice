@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">字幕ボイス</string>
+    <string name="read_docs">📄 ドキュメントを読む (PDF、Word、Excel、PowerPoint、書籍)</string>
+    <string name="section_sub">画面の字幕を音声で読み上げ</string>
+    <string name="lang_src">画面上の字幕の言語:</string>
+    <string name="lang_tts">読み上げ言語:</string>
+    <string name="translate_cb">言語が異なる場合は翻訳する (モデルのダウンロードに初回のみインターネットが必要)</string>
+    <string name="region_info">読み取り範囲: 画面の高さの %1$d%% から %2$d%%</string>
+    <string name="region_title">字幕の領域 (画面の高さに対する割合):</string>
+    <string name="top_lbl">領域の開始位置 (上から):</string>
+    <string name="h_lbl">領域の高さ:</string>
+    <string name="start">▶ 字幕の読み上げを開始</string>
+    <string name="stop">■ 停止</string>
+    <string name="note">初回起動時に、選択した言語の認識辞書がダウンロードされます (約 4～15 MB)。一部のゲームやアプリは画面キャプチャを禁止しており、その場合は字幕を読み取れません。</string>
+    <string name="ui_lang">メニューの言語:</string>
+    <string name="tts_missing">このスマートフォンには言語「%1$s」の音声がありません。設定の「テキスト読み上げ」でインストールしてください。</string>
+    <string name="loading_data">認識辞書をダウンロードしています…</string>
+    <string name="data_fail">認識辞書をダウンロードできませんでした。インターネット接続を確認してください。</string>
+    <string name="ocr_fail">テキスト認識を開始できませんでした</string>
+    <string name="running">字幕の読み上げを実行中です</string>
+    <string name="tr_loading">翻訳モデルをダウンロードしています (初回のみ)…</string>
+    <string name="tr_ready">翻訳の準備ができました</string>
+    <string name="tr_fail">翻訳モデルをダウンロードできませんでした: 翻訳なしで読み上げます</string>
+    <string name="tr_unsupported">この翻訳言語には対応していません</string>
+    <string name="tts_fail">音声合成を開始できませんでした</string>
+    <string name="perm_denied">画面へのアクセスが許可されませんでした</string>
+    <string name="started_hint">開始しました。ゲームまたは動画を開くと、字幕が読み上げられます。</string>
+    <string name="notif_title">字幕の読み上げを実行中です</string>
+    <string name="notif_text">オフにするには「停止」を押してください</string>
+    <string name="notif_stop">停止</string>
+    <string name="err">エラー: %1$s</string>
+    <string name="btn_ocr">📷 画面上のテキストを認識して翻訳</string>
+    <string name="overlay_perm">このアプリに「他のアプリの上に重ねて表示」を許可してから、もう一度ボタンを押してください</string>
+    <string name="ov_ready">準備完了。画面の端にある 📷 ボタンをタップするとテキストを認識します</string>
+    <string name="ov_nothing">画面上にテキストが見つかりません</string>
+    <string name="ov_original">原文</string>
+    <string name="ov_translation">翻訳</string>
+    <string name="ov_copy_all">すべてコピー</string>
+    <string name="ov_close">閉じる</string>
+    <string name="ov_copied">コピーしました</string>
+    <string name="ov_notif_title">画面テキストの認識がオンです</string>
+    <string name="ov_hint">テキストをタップするとコピーできます</string>
+</resources>

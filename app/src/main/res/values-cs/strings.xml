@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Hlasové titulky</string>
+    <string name="read_docs">📄 Číst dokumenty (PDF, Word, Excel, PowerPoint, knihy)</string>
+    <string name="section_sub">Hlasové titulky z obrazovky</string>
+    <string name="lang_src">Jazyk titulků na obrazovce:</string>
+    <string name="lang_tts">Mluvit jazykem:</string>
+    <string name="translate_cb">Přeložit, pokud se jazyky liší (pro stažení modelu je jednou potřeba internet)</string>
+    <string name="region_info">Oblast čtení od %1$d%% do %2$d%% výšky obrazovky</string>
+    <string name="region_title">Oblast titulků (procenta výšky obrazovky):</string>
+    <string name="top_lbl">Oblast začíná shora:</string>
+    <string name="h_lbl">Výška oblasti:</string>
+    <string name="start">▶ Spustit hlasové čtení titulků</string>
+    <string name="stop">■ Stop</string>
+    <string name="note">Při prvním spuštění se stáhne rozpoznávací slovník pro zvolený jazyk (asi 4-15 MB). Některé hry a aplikace zakazují zachytávání obrazovky; titulky pak nelze přečíst.</string>
+    <string name="ui_lang">Jazyk nabídky:</string>
+    <string name="tts_missing">Tento telefon nemá hlas pro jazyk \"%1$s\". Nainstalujte jej v Nastavení, Převod textu na řeč.</string>
+    <string name="loading_data">Stahuje se rozpoznávací slovník…</string>
+    <string name="data_fail">Rozpoznávací slovník se nepodařilo stáhnout. Zkontrolujte připojení k internetu.</string>
+    <string name="ocr_fail">Rozpoznávání textu se nepodařilo spustit</string>
+    <string name="running">Hlasové čtení titulků běží</string>
+    <string name="tr_loading">Stahuje se překladový model (jednou)…</string>
+    <string name="tr_ready">Překlad je připraven</string>
+    <string name="tr_fail">Překladový model nebyl stažen: čtení bez překladu</string>
+    <string name="tr_unsupported">Tento jazyk překladu není podporován</string>
+    <string name="tts_fail">Syntézu řeči se nepodařilo spustit</string>
+    <string name="perm_denied">Přístup k obrazovce nebyl udělen</string>
+    <string name="started_hint">Spuštěno. Otevřete hru nebo video a titulky budou předčítány.</string>
+    <string name="notif_title">Hlasové čtení titulků běží</string>
+    <string name="notif_text">Vypnete tlačítkem Stop</string>
+    <string name="notif_stop">Stop</string>
+    <string name="err">Chyba: %1$s</string>
+    <string name="btn_ocr">📷 Rozpoznat a přeložit text na obrazovce</string>
+    <string name="overlay_perm">Povolte této aplikaci \"Zobrazení přes ostatní aplikace\" a poté znovu stiskněte tlačítko</string>
+    <string name="ov_ready">Připraveno. Klepnutím na tlačítko 📷 na okraji obrazovky rozpoznáte text</string>
+    <string name="ov_nothing">Na obrazovce nebyl nalezen žádný text</string>
+    <string name="ov_original">Originál</string>
+    <string name="ov_translation">Překlad</string>
+    <string name="ov_copy_all">Kopírovat vše</string>
+    <string name="ov_close">Zavřít</string>
+    <string name="ov_copied">Zkopírováno</string>
+    <string name="ov_notif_title">Rozpoznávání textu na obrazovce je zapnuto</string>
+    <string name="ov_hint">Klepnutím na libovolný text jej zkopírujete</string>
+</resources>

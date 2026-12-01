@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Vuċi tas-Sottotitli</string>
+    <string name="read_docs">📄 Aqra dokumenti (PDF, Word, Excel, PowerPoint, kotba)</string>
+    <string name="section_sub">Vuċi tas-sottotitli mill-iskrin</string>
+    <string name="lang_src">Lingwa tas-sottotitli fuq l-iskrin:</string>
+    <string name="lang_tts">Tkellem bil-lingwa:</string>
+    <string name="translate_cb">Ittraduċi jekk il-lingwi jkunu differenti (meħtieġ l-internet darba biex titniżżel il-mudell)</string>
+    <string name="region_info">Żona tal-qari minn %1$d%% sa %2$d%% tal-għoli tal-iskrin</string>
+    <string name="region_title">Żona tas-sottotitli (perċentwal tal-għoli tal-iskrin):</string>
+    <string name="top_lbl">Iż-żona tibda mill-quċċata:</string>
+    <string name="h_lbl">Għoli taż-żona:</string>
+    <string name="start">▶ Ibda l-vuċi tas-sottotitli</string>
+    <string name="stop">■ Waqqaf</string>
+    <string name="note">Mal-ewwel tħaddim jitniżżel dizzjunarju tar-rikonoxximent għall-lingwa magħżula (madwar 4-15 MB). Xi logħob u appijiet jipprojbixxu l-qbid tal-iskrin; f\'dak il-każ is-sottotitli ma jistgħux jinqraw.</string>
+    <string name="ui_lang">Lingwa tal-menu:</string>
+    <string name="tts_missing">Dan it-telefon m\'għandux vuċi għal-lingwa \"%1$s\". Installaha fis-Settings, Text-to-speech.</string>
+    <string name="loading_data">Qed jitniżżel id-dizzjunarju tar-rikonoxximent…</string>
+    <string name="data_fail">Ma stajtx inniżżel id-dizzjunarju tar-rikonoxximent. Iċċekkja l-konnessjoni tal-internet tiegħek.</string>
+    <string name="ocr_fail">Ma stajtx nibda r-rikonoxximent tat-test</string>
+    <string name="running">Il-vuċi tas-sottotitli qed taħdem</string>
+    <string name="tr_loading">Qed jitniżżel il-mudell tat-traduzzjoni (darba)…</string>
+    <string name="tr_ready">It-traduzzjoni lesta</string>
+    <string name="tr_fail">Il-mudell tat-traduzzjoni ma ntniżżilx: qed nitkellem mingħajr traduzzjoni</string>
+    <string name="tr_unsupported">Din il-lingwa tat-traduzzjoni mhijiex appoġġata</string>
+    <string name="tts_fail">Ma stajtx nibda s-sintesi tad-diskors</string>
+    <string name="perm_denied">L-aċċess għall-iskrin ma ngħatax</string>
+    <string name="started_hint">Beda. Iftaħ il-logħba jew il-vidjo u s-sottotitli jinqraw b\'leħen għoli.</string>
+    <string name="notif_title">Il-vuċi tas-sottotitli qed taħdem</string>
+    <string name="notif_text">Agħfas Waqqaf biex tikkanċellaha</string>
+    <string name="notif_stop">Waqqaf</string>
+    <string name="err">Żball: %1$s</string>
+    <string name="btn_ocr">📷 Agħraf u ittraduċi t-test fuq l-iskrin</string>
+    <string name="overlay_perm">Ippermetti \"Uri fuq applikazzjonijiet oħra\" għal din l-applikazzjoni, imbagħad agħfas il-buttuna mill-ġdid</string>
+    <string name="ov_ready">Lest. Ikklikkja l-buttuna 📷 fil-ġenb tal-iskrin biex tagħraf it-test</string>
+    <string name="ov_nothing">Ma nstab l-ebda test fuq l-iskrin</string>
+    <string name="ov_original">Oriġinali</string>
+    <string name="ov_translation">Traduzzjoni</string>
+    <string name="ov_copy_all">Ikkopja kollox</string>
+    <string name="ov_close">Agħlaq</string>
+    <string name="ov_copied">Ikkopjat</string>
+    <string name="ov_notif_title">L-għarfien tat-test tal-iskrin huwa mixgħul</string>
+    <string name="ov_hint">Ikklikkja fuq kwalunkwe test biex tikkopjah</string>
+</resources>

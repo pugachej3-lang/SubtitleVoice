@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Subtitru balss</string>
+    <string name="read_docs">📄 Lasīt dokumentus (PDF, Word, Excel, PowerPoint, grāmatas)</string>
+    <string name="section_sub">Ekrāna subtitru ieskaņošana</string>
+    <string name="lang_src">Subtitru valoda ekrānā:</string>
+    <string name="lang_tts">Runāt valodā:</string>
+    <string name="translate_cb">Tulkot, ja valodas atšķiras (modeļa lejupielādei vienreiz nepieciešams internets)</string>
+    <string name="region_info">Lasīšanas apgabals no %1$d%% līdz %2$d%% no ekrāna augstuma</string>
+    <string name="region_title">Subtitru apgabals (procenti no ekrāna augstuma):</string>
+    <string name="top_lbl">Apgabals sākas no augšas:</string>
+    <string name="h_lbl">Apgabala augstums:</string>
+    <string name="start">▶ Sākt subtitru ieskaņošanu</string>
+    <string name="stop">■ Apturēt</string>
+    <string name="note">Pirmajā palaišanas reizē tiek lejupielādēta izvēlētās valodas atpazīšanas vārdnīca (aptuveni 4–15 MB). Dažas spēles un lietotnes aizliedz ekrāna tveršanu; tad subtitrus nevar nolasīt.</string>
+    <string name="ui_lang">Izvēlnes valoda:</string>
+    <string name="tts_missing">Šajā tālrunī nav balss valodai “%1$s”. Instalējiet to iestatījumos, teksta pārvēršanā runā.</string>
+    <string name="loading_data">Lejupielādē atpazīšanas vārdnīcu…</string>
+    <string name="data_fail">Neizdevās lejupielādēt atpazīšanas vārdnīcu. Pārbaudiet interneta savienojumu.</string>
+    <string name="ocr_fail">Neizdevās sākt teksta atpazīšanu</string>
+    <string name="running">Subtitru ieskaņošana darbojas</string>
+    <string name="tr_loading">Lejupielādē tulkošanas modeli (vienreiz)…</string>
+    <string name="tr_ready">Tulkojums ir gatavs</string>
+    <string name="tr_fail">Tulkošanas modelis netika lejupielādēts: runāšana bez tulkojuma</string>
+    <string name="tr_unsupported">Šī tulkošanas valoda netiek atbalstīta</string>
+    <string name="tts_fail">Neizdevās sākt runas sintēzi</string>
+    <string name="perm_denied">Piekļuve ekrānam netika piešķirta</string>
+    <string name="started_hint">Sākts. Atveriet spēli vai video, un subtitri tiks ieskaņoti.</string>
+    <string name="notif_title">Subtitru ieskaņošana darbojas</string>
+    <string name="notif_text">Nospiediet Apturēt, lai izslēgtu</string>
+    <string name="notif_stop">Apturēt</string>
+    <string name="err">Kļūda: %1$s</string>
+    <string name="btn_ocr">📷 Atpazīt un tulkot tekstu ekrānā</string>
+    <string name="overlay_perm">Atļaujiet šai lietotnei \"Attēlot pāri citām lietotnēm\" un pēc tam vēlreiz nospiediet pogu</string>
+    <string name="ov_ready">Gatavs. Pieskarieties pogai 📷 ekrāna malā, lai atpazītu tekstu</string>
+    <string name="ov_nothing">Ekrānā teksts nav atrasts</string>
+    <string name="ov_original">Oriģināls</string>
+    <string name="ov_translation">Tulkojums</string>
+    <string name="ov_copy_all">Kopēt visu</string>
+    <string name="ov_close">Aizvērt</string>
+    <string name="ov_copied">Nokopēts</string>
+    <string name="ov_notif_title">Ekrāna teksta atpazīšana ir ieslēgta</string>
+    <string name="ov_hint">Pieskarieties jebkuram tekstam, lai to kopētu</string>
+</resources>
