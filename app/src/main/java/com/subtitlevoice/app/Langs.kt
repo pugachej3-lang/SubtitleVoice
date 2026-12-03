@@ -110,3 +110,9 @@ fun downloadTess(ctx: Context, tessCode: String): Boolean {
         tmp.renameTo(f) && f.length() > 100_000
     } catch (e: Exception) { false }
 }
+
+/** Журнал распознанных и переведённых фраз (хранится, пока работает приложение). */
+object LogStore {
+    val items = java.util.concurrent.CopyOnWriteArrayList<String>()
+    fun add(s: String) { items.add(s); while (items.size > 100) items.removeAt(0) }
+}

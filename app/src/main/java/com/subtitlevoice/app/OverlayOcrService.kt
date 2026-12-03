@@ -64,6 +64,7 @@ class OverlayOcrService : Service() {
     private var translator: Translator? = null
     private var translatorReady = false
     private var fab: TextView? = null
+    private var dot: StatusDot? = null
     private var resultView: ResultView? = null
     private var bar: LinearLayout? = null
     @Volatile private var busy = false
@@ -160,6 +161,7 @@ class OverlayOcrService : Service() {
     private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
 
     private fun addFab() {
+        try { dot = StatusDot(this, wm, main).also { it.show() } } catch (_: Exception) {}
         val f = TextView(this).apply {
             text = "📷"; textSize = 26f; gravity = Gravity.CENTER
             setBackgroundColor(Color.argb(200, 30, 90, 220)); setTextColor(Color.WHITE)
@@ -185,6 +187,7 @@ class OverlayOcrService : Service() {
     private fun scan() {
         if (busy || tess == null) return
         busy = true
+        dot?.flash(DOT_ORANGE, 1500)
         removeResults()
         fab?.visibility = View.INVISIBLE
         main.postDelayed({ worker?.post { doScan() } }, 450)   // даём исчезнуть нашим окнам и обновиться кадру
@@ -291,6 +294,7 @@ class OverlayOcrService : Service() {
     override fun onDestroy() {
         alive = false
         removeResults()
+        dot?.remove()
         try { fab?.let { wm.removeView(it) } } catch (_: Exception) {}
         try { display?.release() } catch (_: Exception) {}
         try { reader?.close() } catch (_: Exception) {}
