@@ -88,4 +88,12 @@
     <string name="h_stop">Oprește totul.</string>
     <string name="h_journal">Ultimele fraze recunoscute și traduse.</string>
     <string name="h_update">Deschide cea mai recentă versiune a aplicației pentru descărcare.</string>
+    <string name="upd_btn">⬇ Actualizează aplicația</string>
+    <string name="h_upd">Caută o versiune nouă, o descarcă și pornește instalarea. Setările tale sunt păstrate.</string>
+    <string name="upd_checking">Se caută actualizări…</string>
+    <string name="upd_uptodate">Ai cea mai recentă versiune.</string>
+    <string name="upd_downloading">Se descarcă actualizarea: %1$d%%</string>
+    <string name="upd_failed">Actualizarea a eșuat. Verifică conexiunea la internet și încearcă din nou.</string>
+    <string name="upd_allow">Permite instalarea aplicațiilor din această sursă, apoi apasă din nou butonul de actualizare.</string>
+    <string name="upd_installing">Actualizarea a fost descărcată. Confirmă instalarea pe ecranul următor.</string>
 </resources>

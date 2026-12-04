@@ -88,4 +88,12 @@
     <string name="h_stop">Ho desactiva tot.</string>
     <string name="h_journal">Les últimes frases reconegudes i traduïdes.</string>
     <string name="h_update">Obre la versió més recent de l\'aplicació per baixar-la.</string>
+    <string name="upd_btn">⬇ Actualitza l\'aplicació</string>
+    <string name="h_upd">Comprova si hi ha una versió nova, la baixa i inicia la instal·lació. Es conserven els teus ajustos.</string>
+    <string name="upd_checking">S\'estan cercant actualitzacions…</string>
+    <string name="upd_uptodate">Tens l\'última versió.</string>
+    <string name="upd_downloading">S\'està baixant l\'actualització: %1$d%%</string>
+    <string name="upd_failed">L\'actualització ha fallat. Comprova la connexió a Internet i torna-ho a provar.</string>
+    <string name="upd_allow">Permet instal·lar aplicacions des d\'aquesta font i torna a prémer el botó d\'actualització.</string>
+    <string name="upd_installing">Actualització baixada. Confirma la instal·lació a la pantalla següent.</string>
 </resources>

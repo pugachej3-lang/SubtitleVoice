@@ -88,4 +88,12 @@
     <string name="h_stop">બધું બંધ કરે છે.</string>
     <string name="h_journal">તાજેતરમાં ઓળખાયેલા અને અનુવાદિત વાક્યો.</string>
     <string name="h_update">ડાઉનલોડ માટે ઍપનું નવીનતમ સંસ્કરણ ખોલે છે.</string>
+    <string name="upd_btn">⬇ એપ અપડેટ કરો</string>
+    <string name="h_upd">નવા સંસ્કરણની તપાસ કરે છે, તેને ડાઉનલોડ કરે છે અને ઇન્સ્ટોલેશન શરૂ કરે છે. તમારી સેટિંગ્સ જળવાઈ રહેશે.</string>
+    <string name="upd_checking">અપડેટ્સ તપાસી રહ્યાં છીએ…</string>
+    <string name="upd_uptodate">તમારી પાસે નવીનતમ સંસ્કરણ છે.</string>
+    <string name="upd_downloading">અપડેટ ડાઉનલોડ થઈ રહ્યું છે: %1$d%%</string>
+    <string name="upd_failed">અપડેટ નિષ્ફળ ગયું. તમારું ઇન્ટરનેટ કનેક્શન તપાસો અને ફરી પ્રયાસ કરો.</string>
+    <string name="upd_allow">આ સ્રોતમાંથી એપ્સ ઇન્સ્ટોલ કરવાની મંજૂરી આપો, પછી અપડેટ બટન ફરી દબાવો.</string>
+    <string name="upd_installing">અપડેટ ડાઉનલોડ થયું. આગલી સ્ક્રીન પર ઇન્સ્ટોલેશનની પુષ્ટિ કરો.</string>
 </resources>

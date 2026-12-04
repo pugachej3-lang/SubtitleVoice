@@ -88,4 +88,12 @@
     <string name="h_stop">Izklopi vse.</string>
     <string name="h_journal">Zadnje prepoznane in prevedene fraze.</string>
     <string name="h_update">Odpre najnovejšo različico aplikacije za prenos.</string>
+    <string name="upd_btn">⬇ Posodobi aplikacijo</string>
+    <string name="h_upd">Preveri, ali je na voljo nova različica, jo prenese in zažene namestitev. Vaše nastavitve ostanejo ohranjene.</string>
+    <string name="upd_checking">Preverjanje posodobitev…</string>
+    <string name="upd_uptodate">Imate najnovejšo različico.</string>
+    <string name="upd_downloading">Prenašanje posodobitve: %1$d%%</string>
+    <string name="upd_failed">Posodobitev ni uspela. Preverite internetno povezavo in poskusite znova.</string>
+    <string name="upd_allow">Dovolite nameščanje aplikacij iz tega vira, nato znova pritisnite gumb za posodobitev.</string>
+    <string name="upd_installing">Posodobitev je prenesena. Potrdite namestitev na naslednjem zaslonu.</string>
 </resources>

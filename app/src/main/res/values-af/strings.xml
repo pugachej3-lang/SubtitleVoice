@@ -88,4 +88,12 @@
     <string name="h_stop">Skakel alles af.</string>
     <string name="h_journal">Die nuutste herkende en vertaalde frases.</string>
     <string name="h_update">Maak die nuutste weergawe van die app oop vir aflaai.</string>
+    <string name="upd_btn">⬇ Dateer die app op</string>
+    <string name="h_upd">Kyk vir \'n nuwe weergawe, laai dit af en begin die installasie. Jou instellings bly behoue.</string>
+    <string name="upd_checking">Kyk tans vir opdaterings…</string>
+    <string name="upd_uptodate">Jy het die nuutste weergawe.</string>
+    <string name="upd_downloading">Laai tans die opdatering af: %1$d%%</string>
+    <string name="upd_failed">Opdatering het misluk. Kontroleer jou internetverbinding en probeer weer.</string>
+    <string name="upd_allow">Laat toe dat programme van hierdie bron geïnstalleer word, en druk dan weer die opdateringknoppie.</string>
+    <string name="upd_installing">Opdatering afgelaai. Bevestig die installasie op die volgende skerm.</string>
 </resources>

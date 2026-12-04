@@ -88,4 +88,12 @@
     <string name="h_stop">सर्वकाही बंद करते.</string>
     <string name="h_journal">अलीकडे ओळखलेली आणि भाषांतरित केलेली वाक्ये.</string>
     <string name="h_update">डाउनलोडसाठी अॅपची नवीनतम आवृत्ती उघडते.</string>
+    <string name="upd_btn">⬇ अ‍ॅप अपडेट करा</string>
+    <string name="h_upd">नवीन आवृत्ती तपासते, ती डाउनलोड करते आणि इन्स्टॉलेशन सुरू करते. तुमची सेटिंग्ज जतन राहतात.</string>
+    <string name="upd_checking">अपडेट तपासत आहे…</string>
+    <string name="upd_uptodate">तुमच्याकडे नवीनतम आवृत्ती आहे.</string>
+    <string name="upd_downloading">अपडेट डाउनलोड होत आहे: %1$d%%</string>
+    <string name="upd_failed">अपडेट अयशस्वी झाले. तुमचे इंटरनेट कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.</string>
+    <string name="upd_allow">या स्रोताकडून अ‍ॅप्स इन्स्टॉल करण्याची परवानगी द्या, नंतर अपडेट बटण पुन्हा दाबा.</string>
+    <string name="upd_installing">अपडेट डाउनलोड झाले. पुढील स्क्रीनवर इन्स्टॉलेशनची पुष्टी करा.</string>
 </resources>

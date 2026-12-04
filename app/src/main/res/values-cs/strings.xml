@@ -88,4 +88,12 @@
     <string name="h_stop">Vypne všechno.</string>
     <string name="h_journal">Poslední rozpoznané a přeložené věty.</string>
     <string name="h_update">Otevře nejnovější verzi aplikace ke stažení.</string>
+    <string name="upd_btn">⬇ Aktualizovat aplikaci</string>
+    <string name="h_upd">Zkontroluje novou verzi, stáhne ji a spustí instalaci. Vaše nastavení zůstane zachováno.</string>
+    <string name="upd_checking">Kontrola aktualizací…</string>
+    <string name="upd_uptodate">Máte nejnovější verzi.</string>
+    <string name="upd_downloading">Stahování aktualizace: %1$d%%</string>
+    <string name="upd_failed">Aktualizace se nezdařila. Zkontrolujte připojení k internetu a zkuste to znovu.</string>
+    <string name="upd_allow">Povolte instalaci aplikací z tohoto zdroje a poté znovu stiskněte tlačítko aktualizace.</string>
+    <string name="upd_installing">Aktualizace byla stažena. Potvrďte instalaci na další obrazovce.</string>
 </resources>

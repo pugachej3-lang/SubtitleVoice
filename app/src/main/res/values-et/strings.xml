@@ -88,4 +88,12 @@
     <string name="h_stop">Lülitab kõik välja.</string>
     <string name="h_journal">Viimased tuvastatud ja tõlgitud fraasid.</string>
     <string name="h_update">Avab rakenduse uusima versiooni allalaadimiseks.</string>
+    <string name="upd_btn">⬇ Värskenda rakendust</string>
+    <string name="h_upd">Kontrollib uue versiooni olemasolu, laadib selle alla ja käivitab installimise. Teie seaded säilivad.</string>
+    <string name="upd_checking">Värskenduste otsimine…</string>
+    <string name="upd_uptodate">Teil on uusim versioon.</string>
+    <string name="upd_downloading">Värskenduse allalaadimine: %1$d%%</string>
+    <string name="upd_failed">Värskendamine ebaõnnestus. Kontrollige internetiühendust ja proovige uuesti.</string>
+    <string name="upd_allow">Lubage rakenduste installimine sellest allikast ning vajutage seejärel uuesti värskendusnuppu.</string>
+    <string name="upd_installing">Värskendus on alla laaditud. Kinnitage installimine järgmisel ekraanil.</string>
 </resources>

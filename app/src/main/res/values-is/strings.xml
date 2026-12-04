@@ -88,4 +88,12 @@
     <string name="h_stop">Slekkur á öllu.</string>
     <string name="h_journal">Nýjustu greindu og þýddu setningarnar.</string>
     <string name="h_update">Opnar nýjustu útgáfu forritsins til niðurhals.</string>
+    <string name="upd_btn">⬇ Uppfæra forritið</string>
+    <string name="h_upd">Athugar hvort ný útgáfa sé til, sækir hana og hefur uppsetningu. Stillingar þínar haldast.</string>
+    <string name="upd_checking">Leita að uppfærslum…</string>
+    <string name="upd_uptodate">Þú ert með nýjustu útgáfuna.</string>
+    <string name="upd_downloading">Sæki uppfærsluna: %1$d%%</string>
+    <string name="upd_failed">Uppfærsla mistókst. Athugaðu nettenginguna og reyndu aftur.</string>
+    <string name="upd_allow">Leyfðu uppsetningu forrita frá þessum uppruna og ýttu svo aftur á uppfærsluhnappinn.</string>
+    <string name="upd_installing">Uppfærslan hefur verið sótt. Staðfestu uppsetninguna á næsta skjá.</string>
 </resources>

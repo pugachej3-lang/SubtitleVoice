@@ -88,4 +88,12 @@
     <string name="h_stop">అన్నింటినీ ఆఫ్ చేస్తుంది.</string>
     <string name="h_journal">ఇటీవల గుర్తించిన మరియు అనువదించిన పదబంధాలు.</string>
     <string name="h_update">డౌన్‌లోడ్ కోసం యాప్ తాజా వెర్షన్‌ను తెరుస్తుంది.</string>
+    <string name="upd_btn">⬇ యాప్‌ను అప్‌డేట్ చేయండి</string>
+    <string name="h_upd">కొత్త వెర్షన్ కోసం తనిఖీ చేసి, డౌన్‌లోడ్ చేసి, ఇన్‌స్టాలేషన్‌ను ప్రారంభిస్తుంది. మీ సెట్టింగ్‌లు అలాగే ఉంటాయి.</string>
+    <string name="upd_checking">అప్‌డేట్‌ల కోసం తనిఖీ చేస్తోంది…</string>
+    <string name="upd_uptodate">మీ వద్ద తాజా వెర్షన్ ఉంది.</string>
+    <string name="upd_downloading">అప్‌డేట్ డౌన్‌లోడ్ అవుతోంది: %1$d%%</string>
+    <string name="upd_failed">అప్‌డేట్ విఫలమైంది. మీ ఇంటర్నెట్ కనెక్షన్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="upd_allow">ఈ మూలం నుండి యాప్‌లను ఇన్‌స్టాల్ చేయడానికి అనుమతించి, ఆపై అప్‌డేట్ బటన్‌ను మళ్లీ నొక్కండి.</string>
+    <string name="upd_installing">అప్‌డేట్ డౌన్‌లోడ్ అయింది. తదుపరి స్క్రీన్‌లో ఇన్‌స్టాలేషన్‌ను నిర్ధారించండి.</string>
 </resources>

@@ -17,7 +17,9 @@ import android.os.Bundle
 import android.provider.Settings
 import android.speech.tts.TextToSpeech
 import android.speech.tts.Voice
+import android.view.Gravity
 import android.view.View
+import android.widget.ImageView
 import android.widget.AdapterView
 import android.widget.ArrayAdapter
 import android.widget.Button
@@ -192,6 +194,14 @@ class MainActivity : ComponentActivity() {
             }
             setPadding(dp(20), dp(40), dp(20), dp(22))
         }
+        // торговая марка в левом верхнем углу
+        banner.addView(ImageView(this).apply {
+            setImageResource(R.drawable.logo)
+            adjustViewBounds = true
+            scaleType = ImageView.ScaleType.FIT_CENTER
+            background = rounded(Color.WHITE, 12)
+            setPadding(dp(10), dp(6), dp(10), dp(6))
+        }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, dp(52)).apply { bottomMargin = dp(12); gravity = Gravity.START })
         banner.addView(TextView(this).apply { text = "🎧 " + getString(R.string.app_title); textSize = 26f; setTypeface(null, Typeface.BOLD); setTextColor(Color.WHITE) })
         banner.addView(TextView(this).apply { text = getString(R.string.howto); textSize = 14f; setTextColor(Color.argb(235, 255, 255, 255)); setPadding(0, dp(8), 0, 0) })
         root.addView(banner, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { setMargins(-dp(14), 0, -dp(14), 0) })
@@ -288,9 +298,11 @@ class MainActivity : ComponentActivity() {
             AlertDialog.Builder(this).setTitle(getString(R.string.journal_btn)).setMessage(txt)
                 .setPositiveButton(getString(R.string.close_btn), null).show()
         }
-        bigButton(more, getString(R.string.update_btn), cGrey, getString(R.string.h_update)) {
-            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/pugachej3-lang/SubtitleVoice/releases/latest/download/SubtitleVoice.apk")))
+        val updStatus = TextView(this).apply { textSize = 14f; setTextColor(cPrimary); setTypeface(null, Typeface.BOLD); setPadding(0, dp(4), 0, dp(4)) }
+        bigButton(more, getString(R.string.upd_btn), cPrimary, getString(R.string.h_upd)) {
+            Thread { Updater.run(applicationContext) { t -> runOnUiThread { updStatus.text = t } } }.start()
         }
+        more.addView(updStatus)
         hint(more, getString(R.string.note))
 
         setContentView(ScrollView(this).apply { setBackgroundColor(Color.rgb(238, 241, 246)); addView(root) })

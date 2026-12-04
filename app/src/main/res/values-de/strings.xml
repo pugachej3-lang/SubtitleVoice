@@ -88,4 +88,12 @@
     <string name="h_stop">Schaltet alles aus.</string>
     <string name="h_journal">Die zuletzt erkannten und übersetzten Sätze.</string>
     <string name="h_update">Öffnet die neueste Version der App zum Herunterladen.</string>
+    <string name="upd_btn">⬇ App aktualisieren</string>
+    <string name="h_upd">Sucht nach einer neuen Version, lädt sie herunter und startet die Installation. Deine Einstellungen bleiben erhalten.</string>
+    <string name="upd_checking">Suche nach Updates…</string>
+    <string name="upd_uptodate">Du hast die neueste Version.</string>
+    <string name="upd_downloading">Update wird heruntergeladen: %1$d%%</string>
+    <string name="upd_failed">Update fehlgeschlagen. Prüfe deine Internetverbindung und versuche es erneut.</string>
+    <string name="upd_allow">Erlaube die Installation von Apps aus dieser Quelle und tippe dann erneut auf die Update-Schaltfläche.</string>
+    <string name="upd_installing">Update heruntergeladen. Bestätige die Installation auf dem nächsten Bildschirm.</string>
 </resources>

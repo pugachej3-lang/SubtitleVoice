@@ -88,4 +88,12 @@
     <string name="h_stop">Fik gjithçka.</string>
     <string name="h_journal">Frazat e fundit të njohura dhe të përkthyera.</string>
     <string name="h_update">Hap versionin më të ri të aplikacionit për shkarkim.</string>
+    <string name="upd_btn">⬇ Përditëso aplikacionin</string>
+    <string name="h_upd">Kontrollon për një version të ri, e shkarkon dhe nis instalimin. Cilësimet tuaja ruhen.</string>
+    <string name="upd_checking">Po kontrollohet për përditësime…</string>
+    <string name="upd_uptodate">Keni versionin më të fundit.</string>
+    <string name="upd_downloading">Po shkarkohet përditësimi: %1$d%%</string>
+    <string name="upd_failed">Përditësimi dështoi. Kontrolloni lidhjen me internetin dhe provoni përsëri.</string>
+    <string name="upd_allow">Lejoni instalimin e aplikacioneve nga ky burim, pastaj shtypni përsëri butonin e përditësimit.</string>
+    <string name="upd_installing">Përditësimi u shkarkua. Konfirmoni instalimin në ekranin tjetër.</string>
 </resources>

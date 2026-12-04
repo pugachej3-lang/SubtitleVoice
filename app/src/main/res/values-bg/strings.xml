@@ -88,4 +88,12 @@
     <string name="h_stop">Изключва всичко.</string>
     <string name="h_journal">Последните разпознати и преведени фрази.</string>
     <string name="h_update">Отваря най-новата версия на приложението за изтегляне.</string>
+    <string name="upd_btn">⬇ Актуализиране на приложението</string>
+    <string name="h_upd">Проверява за нова версия, изтегля я и стартира инсталирането. Настройките ви се запазват.</string>
+    <string name="upd_checking">Проверка за актуализации…</string>
+    <string name="upd_uptodate">Имате най-новата версия.</string>
+    <string name="upd_downloading">Изтегляне на актуализацията: %1$d%%</string>
+    <string name="upd_failed">Актуализацията е неуспешна. Проверете интернет връзката си и опитайте отново.</string>
+    <string name="upd_allow">Разрешете инсталирането на приложения от този източник, след което натиснете отново бутона за актуализиране.</string>
+    <string name="upd_installing">Актуализацията е изтеглена. Потвърдете инсталирането на следващия екран.</string>
 </resources>

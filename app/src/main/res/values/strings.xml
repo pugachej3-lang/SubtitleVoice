@@ -88,4 +88,12 @@
     <string name="h_stop">Turns everything off.</string>
     <string name="h_journal">The latest recognized and translated phrases.</string>
     <string name="h_update">Opens the newest version of the app for download.</string>
+    <string name="upd_btn">⬇ Update the app</string>
+    <string name="h_upd">Checks for a new version, downloads it and starts the installation. Your settings are kept.</string>
+    <string name="upd_checking">Checking for updates…</string>
+    <string name="upd_uptodate">You have the latest version.</string>
+    <string name="upd_downloading">Downloading the update: %1$d%%</string>
+    <string name="upd_failed">Update failed. Check your internet connection and try again.</string>
+    <string name="upd_allow">Allow installing apps from this source, then press the update button again.</string>
+    <string name="upd_installing">Update downloaded. Confirm the installation on the next screen.</string>
 </resources>

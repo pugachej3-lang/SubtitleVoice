@@ -88,4 +88,12 @@
     <string name="h_stop">모든 것을 끕니다.</string>
     <string name="h_journal">최근 인식되고 번역된 문장입니다.</string>
     <string name="h_update">다운로드할 수 있도록 앱의 최신 버전을 엽니다.</string>
+    <string name="upd_btn">⬇ 앱 업데이트</string>
+    <string name="h_upd">새 버전을 확인하고 다운로드한 다음 설치를 시작합니다. 설정은 유지됩니다.</string>
+    <string name="upd_checking">업데이트 확인 중…</string>
+    <string name="upd_uptodate">최신 버전을 사용 중입니다.</string>
+    <string name="upd_downloading">업데이트 다운로드 중: %1$d%%</string>
+    <string name="upd_failed">업데이트에 실패했습니다. 인터넷 연결을 확인하고 다시 시도하세요.</string>
+    <string name="upd_allow">이 출처에서 앱 설치를 허용한 다음 업데이트 버튼을 다시 누르세요.</string>
+    <string name="upd_installing">업데이트를 다운로드했습니다. 다음 화면에서 설치를 확인하세요.</string>
 </resources>

@@ -88,4 +88,12 @@
     <string name="h_stop">Huzima kila kitu.</string>
     <string name="h_journal">Vishazi vya hivi karibuni vilivyotambuliwa na kutafsiriwa.</string>
     <string name="h_update">Hufungua toleo jipya zaidi la programu ili kupakuliwa.</string>
+    <string name="upd_btn">⬇ Sasisha programu</string>
+    <string name="h_upd">Hukagua toleo jipya, hulipakua na kuanza usakinishaji. Mipangilio yako huhifadhiwa.</string>
+    <string name="upd_checking">Inakagua masasisho…</string>
+    <string name="upd_uptodate">Una toleo jipya zaidi.</string>
+    <string name="upd_downloading">Inapakua sasisho: %1$d%%</string>
+    <string name="upd_failed">Kusasisha kumeshindwa. Angalia muunganisho wako wa intaneti kisha ujaribu tena.</string>
+    <string name="upd_allow">Ruhusu usakinishaji wa programu kutoka chanzo hiki, kisha bonyeza kitufe cha kusasisha tena.</string>
+    <string name="upd_installing">Sasisho limepakuliwa. Thibitisha usakinishaji kwenye skrini inayofuata.</string>
 </resources>

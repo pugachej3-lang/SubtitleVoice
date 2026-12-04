@@ -88,4 +88,12 @@
     <string name="h_stop">Выключае ўсё.</string>
     <string name="h_journal">Апошнія распазнаныя і перакладзеныя фразы.</string>
     <string name="h_update">Адкрывае найноўшую версію праграмы для спампоўвання.</string>
+    <string name="upd_btn">⬇ Абнавіць праграму</string>
+    <string name="h_upd">Правярае наяўнасць новай версіі, спампоўвае яе і запускае ўстаноўку. Вашы налады захоўваюцца.</string>
+    <string name="upd_checking">Праверка абнаўленняў…</string>
+    <string name="upd_uptodate">У вас апошняя версія.</string>
+    <string name="upd_downloading">Спампоўка абнаўлення: %1$d%%</string>
+    <string name="upd_failed">Не ўдалося абнавіць. Праверце злучэнне з інтэрнэтам і паспрабуйце яшчэ раз.</string>
+    <string name="upd_allow">Дазвольце ўстаноўку праграм з гэтай крыніцы, затым націсніце кнопку абнаўлення яшчэ раз.</string>
+    <string name="upd_installing">Абнаўленне спампавана. Пацвердзіце ўстаноўку на наступным экране.</string>
 </resources>

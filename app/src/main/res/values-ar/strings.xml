@@ -88,4 +88,12 @@
     <string name="h_stop">يوقف كل شيء.</string>
     <string name="h_journal">أحدث العبارات المعروفة والمترجمة.</string>
     <string name="h_update">يفتح أحدث إصدار من التطبيق للتنزيل.</string>
+    <string name="upd_btn">⬇ تحديث التطبيق</string>
+    <string name="h_upd">يتحقق من وجود إصدار جديد، وينزّله ويبدأ التثبيت. تبقى إعداداتك محفوظة.</string>
+    <string name="upd_checking">جارٍ التحقق من التحديثات…</string>
+    <string name="upd_uptodate">لديك أحدث إصدار.</string>
+    <string name="upd_downloading">جارٍ تنزيل التحديث: %1$d%%</string>
+    <string name="upd_failed">فشل التحديث. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.</string>
+    <string name="upd_allow">اسمح بتثبيت التطبيقات من هذا المصدر، ثم اضغط زر التحديث مرة أخرى.</string>
+    <string name="upd_installing">تم تنزيل التحديث. أكّد التثبيت في الشاشة التالية.</string>
 </resources>

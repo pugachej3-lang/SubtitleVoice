@@ -88,4 +88,12 @@
     <string name="h_stop">Stänger av allt.</string>
     <string name="h_journal">De senaste igenkända och översatta fraserna.</string>
     <string name="h_update">Öppnar den senaste versionen av appen för nedladdning.</string>
+    <string name="upd_btn">⬇ Uppdatera appen</string>
+    <string name="h_upd">Söker efter en ny version, hämtar den och startar installationen. Dina inställningar behålls.</string>
+    <string name="upd_checking">Söker efter uppdateringar…</string>
+    <string name="upd_uptodate">Du har den senaste versionen.</string>
+    <string name="upd_downloading">Hämtar uppdateringen: %1$d%%</string>
+    <string name="upd_failed">Uppdateringen misslyckades. Kontrollera din internetanslutning och försök igen.</string>
+    <string name="upd_allow">Tillåt installation av appar från den här källan och tryck sedan på uppdateringsknappen igen.</string>
+    <string name="upd_installing">Uppdateringen har hämtats. Bekräfta installationen på nästa skärm.</string>
 </resources>

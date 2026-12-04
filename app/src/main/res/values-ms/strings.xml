@@ -88,4 +88,12 @@
     <string name="h_stop">Mematikan semuanya.</string>
     <string name="h_journal">Frasa terkini yang dikenali dan diterjemahkan.</string>
     <string name="h_update">Membuka versi terkini aplikasi untuk dimuat turun.</string>
+    <string name="upd_btn">⬇ Kemas kini apl</string>
+    <string name="h_upd">Menyemak versi baharu, memuat turunnya dan memulakan pemasangan. Tetapan anda dikekalkan.</string>
+    <string name="upd_checking">Menyemak kemas kini…</string>
+    <string name="upd_uptodate">Anda mempunyai versi terkini.</string>
+    <string name="upd_downloading">Memuat turun kemas kini: %1$d%%</string>
+    <string name="upd_failed">Kemas kini gagal. Semak sambungan internet anda dan cuba lagi.</string>
+    <string name="upd_allow">Benarkan pemasangan apl daripada sumber ini, kemudian tekan butang kemas kini sekali lagi.</string>
+    <string name="upd_installing">Kemas kini dimuat turun. Sahkan pemasangan pada skrin seterusnya.</string>
 </resources>

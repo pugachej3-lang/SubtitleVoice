@@ -88,4 +88,12 @@
     <string name="h_stop">ყველაფერს ითიშავს.</string>
     <string name="h_journal">ბოლო ამოცნობილი და ნათარგმნი ფრაზები.</string>
     <string name="h_update">ხსნის აპლიკაციის უახლეს ვერსიას გადმოსაწერად.</string>
+    <string name="upd_btn">⬇ აპლიკაციის განახლება</string>
+    <string name="h_upd">ამოწმებს ახალ ვერსიას, ჩამოტვირთავს და იწყებს ინსტალაციას. თქვენი პარამეტრები შენარჩუნდება.</string>
+    <string name="upd_checking">მიმდინარეობს განახლებების შემოწმება…</string>
+    <string name="upd_uptodate">გაქვთ უახლესი ვერსია.</string>
+    <string name="upd_downloading">განახლების ჩამოტვირთვა: %1$d%%</string>
+    <string name="upd_failed">განახლება ვერ მოხერხდა. შეამოწმეთ ინტერნეტ-კავშირი და სცადეთ ხელახლა.</string>
+    <string name="upd_allow">დაუშვით აპლიკაციების ინსტალაცია ამ წყაროდან, შემდეგ ხელახლა დააჭირეთ განახლების ღილაკს.</string>
+    <string name="upd_installing">განახლება ჩამოტვირთულია. დაადასტურეთ ინსტალაცია შემდეგ ეკრანზე.</string>
 </resources>

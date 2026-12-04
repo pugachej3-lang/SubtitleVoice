@@ -88,4 +88,12 @@
     <string name="h_stop">Pinapatay ang lahat.</string>
     <string name="h_journal">Ang mga pinakabagong nakilala at isinaling parirala.</string>
     <string name="h_update">Binubuksan ang pinakabagong bersyon ng app para i-download.</string>
+    <string name="upd_btn">⬇ I-update ang app</string>
+    <string name="h_upd">Titingnan kung may bagong bersyon, ida-download ito at sisimulan ang pag-install. Mananatili ang iyong mga setting.</string>
+    <string name="upd_checking">Naghahanap ng mga update…</string>
+    <string name="upd_uptodate">Nasa iyo na ang pinakabagong bersyon.</string>
+    <string name="upd_downloading">Dina-download ang update: %1$d%%</string>
+    <string name="upd_failed">Nabigo ang pag-update. Suriin ang iyong koneksyon sa internet at subukan muli.</string>
+    <string name="upd_allow">Payagan ang pag-install ng mga app mula sa source na ito, pagkatapos ay pindutin muli ang button ng update.</string>
+    <string name="upd_installing">Na-download na ang update. Kumpirmahin ang pag-install sa susunod na screen.</string>
 </resources>

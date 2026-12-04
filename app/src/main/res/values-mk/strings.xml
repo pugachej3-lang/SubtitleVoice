@@ -88,4 +88,12 @@
     <string name="h_stop">Исклучува сè.</string>
     <string name="h_journal">Последните препознаени и преведени фрази.</string>
     <string name="h_update">Ја отвора најновата верзија на апликацијата за преземање.</string>
+    <string name="upd_btn">⬇ Ажурирај ја апликацијата</string>
+    <string name="h_upd">Проверува за нова верзија, ја презема и ја започнува инсталацијата. Вашите поставки се зачувуваат.</string>
+    <string name="upd_checking">Проверка за ажурирања…</string>
+    <string name="upd_uptodate">Ја имате најновата верзија.</string>
+    <string name="upd_downloading">Преземање на ажурирањето: %1$d%%</string>
+    <string name="upd_failed">Ажурирањето не успеа. Проверете ја интернет-врската и обидете се повторно.</string>
+    <string name="upd_allow">Дозволете инсталирање апликации од овој извор, потоа повторно притиснете го копчето за ажурирање.</string>
+    <string name="upd_installing">Ажурирањето е преземено. Потврдете ја инсталацијата на следниот екран.</string>
 </resources>

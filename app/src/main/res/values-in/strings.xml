@@ -88,4 +88,12 @@
     <string name="h_stop">Mematikan semuanya.</string>
     <string name="h_journal">Frasa terbaru yang dikenali dan diterjemahkan.</string>
     <string name="h_update">Membuka versi terbaru aplikasi untuk diunduh.</string>
+    <string name="upd_btn">⬇ Perbarui aplikasi</string>
+    <string name="h_upd">Memeriksa versi baru, mengunduhnya, dan memulai instalasi. Pengaturan Anda tetap tersimpan.</string>
+    <string name="upd_checking">Memeriksa pembaruan…</string>
+    <string name="upd_uptodate">Anda sudah memakai versi terbaru.</string>
+    <string name="upd_downloading">Mengunduh pembaruan: %1$d%%</string>
+    <string name="upd_failed">Pembaruan gagal. Periksa koneksi internet Anda dan coba lagi.</string>
+    <string name="upd_allow">Izinkan pemasangan aplikasi dari sumber ini, lalu tekan tombol perbarui lagi.</string>
+    <string name="upd_installing">Pembaruan telah diunduh. Konfirmasi instalasi di layar berikutnya.</string>
 </resources>

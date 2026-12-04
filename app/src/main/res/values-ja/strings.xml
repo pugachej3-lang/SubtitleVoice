@@ -88,4 +88,12 @@
     <string name="h_stop">すべてオフにします。</string>
     <string name="h_journal">最近認識・翻訳されたフレーズです。</string>
     <string name="h_update">ダウンロード用にアプリの最新バージョンを開きます。</string>
+    <string name="upd_btn">⬇ アプリを更新</string>
+    <string name="h_upd">新しいバージョンを確認し、ダウンロードしてインストールを開始します。設定は保持されます。</string>
+    <string name="upd_checking">アップデートを確認しています…</string>
+    <string name="upd_uptodate">最新バージョンです。</string>
+    <string name="upd_downloading">アップデートをダウンロード中: %1$d%%</string>
+    <string name="upd_failed">アップデートに失敗しました。インターネット接続を確認して、もう一度お試しください。</string>
+    <string name="upd_allow">この提供元からのアプリのインストールを許可してから、もう一度更新ボタンを押してください。</string>
+    <string name="upd_installing">アップデートをダウンロードしました。次の画面でインストールを確認してください。</string>
 </resources>

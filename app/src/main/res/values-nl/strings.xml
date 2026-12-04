@@ -88,4 +88,12 @@
     <string name="h_stop">Zet alles uit.</string>
     <string name="h_journal">De meest recent herkende en vertaalde zinnen.</string>
     <string name="h_update">Opent de nieuwste versie van de app om te downloaden.</string>
+    <string name="upd_btn">⬇ App bijwerken</string>
+    <string name="h_upd">Zoekt naar een nieuwe versie, downloadt deze en start de installatie. Je instellingen blijven behouden.</string>
+    <string name="upd_checking">Zoeken naar updates…</string>
+    <string name="upd_uptodate">Je hebt de nieuwste versie.</string>
+    <string name="upd_downloading">Update downloaden: %1$d%%</string>
+    <string name="upd_failed">Bijwerken mislukt. Controleer je internetverbinding en probeer het opnieuw.</string>
+    <string name="upd_allow">Sta het installeren van apps uit deze bron toe en tik daarna nogmaals op de updateknop.</string>
+    <string name="upd_installing">Update gedownload. Bevestig de installatie op het volgende scherm.</string>
 </resources>

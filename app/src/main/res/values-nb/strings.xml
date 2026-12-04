@@ -88,4 +88,12 @@
     <string name="h_stop">Slår av alt.</string>
     <string name="h_journal">De siste gjenkjente og oversatte setningene.</string>
     <string name="h_update">Åpner den nyeste versjonen av appen for nedlasting.</string>
+    <string name="upd_btn">⬇ Oppdater appen</string>
+    <string name="h_upd">Ser etter en ny versjon, laster den ned og starter installasjonen. Innstillingene dine beholdes.</string>
+    <string name="upd_checking">Ser etter oppdateringer…</string>
+    <string name="upd_uptodate">Du har den nyeste versjonen.</string>
+    <string name="upd_downloading">Laster ned oppdateringen: %1$d%%</string>
+    <string name="upd_failed">Oppdateringen mislyktes. Sjekk internettforbindelsen og prøv igjen.</string>
+    <string name="upd_allow">Tillat installasjon av apper fra denne kilden, og trykk deretter på oppdateringsknappen igjen.</string>
+    <string name="upd_installing">Oppdateringen er lastet ned. Bekreft installasjonen på neste skjermbilde.</string>
 </resources>

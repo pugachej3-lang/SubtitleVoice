@@ -88,4 +88,12 @@
     <string name="h_stop">Casann sé gach rud as.</string>
     <string name="h_journal">Na habairtí aitheanta agus aistrithe is déanaí.</string>
     <string name="h_update">Osclaíonn sé an leagan is déanaí den aip le híoslódáil.</string>
+    <string name="upd_btn">⬇ Nuashonraigh an aip</string>
+    <string name="h_upd">Seiceálann sé le haghaidh leagan nua, íoslódálann sé é agus tosaíonn sé suiteáil. Coimeádtar do shocruithe.</string>
+    <string name="upd_checking">Ag seiceáil le haghaidh nuashonruithe…</string>
+    <string name="upd_uptodate">Tá an leagan is déanaí agat.</string>
+    <string name="upd_downloading">Ag íoslódáil na nuashonrúcháin: %1$d%%</string>
+    <string name="upd_failed">Theip ar an nuashonrú. Seiceáil do cheangal idirlín agus bain triail eile as.</string>
+    <string name="upd_allow">Ceadaigh aipeanna a shuiteáil ón bhfoinse seo, ansin brúigh an cnaipe nuashonraithe arís.</string>
+    <string name="upd_installing">Íoslódáilte an nuashonrú. Deimhnigh an tsuiteáil ar an gcéad scáileán eile.</string>
 </resources>

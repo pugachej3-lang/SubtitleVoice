@@ -88,4 +88,12 @@
     <string name="h_stop">Sammuttaa kaiken.</string>
     <string name="h_journal">Viimeisimmät tunnistetut ja käännetyt lauseet.</string>
     <string name="h_update">Avaa sovelluksen uusimman version ladattavaksi.</string>
+    <string name="upd_btn">⬇ Päivitä sovellus</string>
+    <string name="h_upd">Tarkistaa uuden version, lataa sen ja aloittaa asennuksen. Asetuksesi säilyvät.</string>
+    <string name="upd_checking">Tarkistetaan päivityksiä…</string>
+    <string name="upd_uptodate">Sinulla on uusin versio.</string>
+    <string name="upd_downloading">Ladataan päivitystä: %1$d%%</string>
+    <string name="upd_failed">Päivitys epäonnistui. Tarkista internetyhteys ja yritä uudelleen.</string>
+    <string name="upd_allow">Salli sovellusten asentaminen tästä lähteestä ja paina sitten päivityspainiketta uudelleen.</string>
+    <string name="upd_installing">Päivitys ladattu. Vahvista asennus seuraavassa näytössä.</string>
 </resources>

@@ -88,4 +88,12 @@
     <string name="h_stop">Disattiva tutto.</string>
     <string name="h_journal">Le ultime frasi riconosciute e tradotte.</string>
     <string name="h_update">Apre l\'ultima versione dell\'app da scaricare.</string>
+    <string name="upd_btn">⬇ Aggiorna l\'app</string>
+    <string name="h_upd">Cerca una nuova versione, la scarica e avvia l\'installazione. Le tue impostazioni vengono mantenute.</string>
+    <string name="upd_checking">Ricerca di aggiornamenti…</string>
+    <string name="upd_uptodate">Hai l\'ultima versione.</string>
+    <string name="upd_downloading">Download dell\'aggiornamento: %1$d%%</string>
+    <string name="upd_failed">Aggiornamento non riuscito. Controlla la connessione a Internet e riprova.</string>
+    <string name="upd_allow">Consenti l\'installazione di app da questa fonte, poi premi di nuovo il pulsante di aggiornamento.</string>
+    <string name="upd_installing">Aggiornamento scaricato. Conferma l\'installazione nella schermata successiva.</string>
 </resources>

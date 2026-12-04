@@ -88,4 +88,12 @@
     <string name="h_stop">Yn diffodd popeth.</string>
     <string name="h_journal">Yr ymadroddion diweddaraf a adnabuwyd ac a gyfieithwyd.</string>
     <string name="h_update">Yn agor fersiwn diweddaraf yr ap i\'w lawrlwytho.</string>
+    <string name="upd_btn">⬇ Diweddaru\'r ap</string>
+    <string name="h_upd">Yn gwirio am fersiwn newydd, yn ei lawrlwytho ac yn dechrau\'r gosod. Caiff eich gosodiadau eu cadw.</string>
+    <string name="upd_checking">Yn gwirio am ddiweddariadau…</string>
+    <string name="upd_uptodate">Mae gennych y fersiwn diweddaraf.</string>
+    <string name="upd_downloading">Yn lawrlwytho\'r diweddariad: %1$d%%</string>
+    <string name="upd_failed">Methodd y diweddariad. Gwiriwch eich cysylltiad rhyngrwyd a rhowch gynnig arall arni.</string>
+    <string name="upd_allow">Caniatewch osod apiau o\'r ffynhonnell hon, yna pwyswch y botwm diweddaru eto.</string>
+    <string name="upd_installing">Mae\'r diweddariad wedi\'i lawrlwytho. Cadarnhewch y gosod ar y sgrin nesaf.</string>
 </resources>

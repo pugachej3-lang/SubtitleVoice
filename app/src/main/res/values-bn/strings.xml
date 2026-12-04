@@ -88,4 +88,12 @@
     <string name="h_stop">সবকিছু বন্ধ করে।</string>
     <string name="h_journal">সর্বশেষ শনাক্ত ও অনুবাদ করা বাক্যগুলো।</string>
     <string name="h_update">ডাউনলোডের জন্য অ্যাপের নতুনতম সংস্করণ খোলে।</string>
+    <string name="upd_btn">⬇ অ্যাপ আপডেট করুন</string>
+    <string name="h_upd">নতুন সংস্করণ আছে কিনা দেখে, ডাউনলোড করে ও ইনস্টলেশন শুরু করে। আপনার সেটিংস অপরিবর্তিত থাকবে।</string>
+    <string name="upd_checking">আপডেট খোঁজা হচ্ছে…</string>
+    <string name="upd_uptodate">আপনার কাছে সর্বশেষ সংস্করণ আছে।</string>
+    <string name="upd_downloading">আপডেট ডাউনলোড হচ্ছে: %1$d%%</string>
+    <string name="upd_failed">আপডেট ব্যর্থ হয়েছে। আপনার ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।</string>
+    <string name="upd_allow">এই উৎস থেকে অ্যাপ ইনস্টল করার অনুমতি দিন, তারপর আবার আপডেট বোতাম চাপুন।</string>
+    <string name="upd_installing">আপডেট ডাউনলোড হয়েছে। পরবর্তী স্ক্রিনে ইনস্টলেশন নিশ্চিত করুন।</string>
 </resources>

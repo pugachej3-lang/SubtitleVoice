@@ -88,4 +88,12 @@
     <string name="h_stop">Išjungia viską.</string>
     <string name="h_journal">Naujausios atpažintos ir išverstos frazės.</string>
     <string name="h_update">Atidaro naujausią programėlės versiją atsisiuntimui.</string>
+    <string name="upd_btn">⬇ Atnaujinti programą</string>
+    <string name="h_upd">Patikrina, ar yra naujesnė versija, ją atsisiunčia ir pradeda diegimą. Jūsų nustatymai išsaugomi.</string>
+    <string name="upd_checking">Tikrinami naujiniai…</string>
+    <string name="upd_uptodate">Turite naujausią versiją.</string>
+    <string name="upd_downloading">Atsisiunčiamas naujinys: %1$d%%</string>
+    <string name="upd_failed">Atnaujinti nepavyko. Patikrinkite interneto ryšį ir bandykite dar kartą.</string>
+    <string name="upd_allow">Leiskite diegti programas iš šio šaltinio, tada dar kartą paspauskite naujinimo mygtuką.</string>
+    <string name="upd_installing">Naujinys atsisiųstas. Patvirtinkite diegimą kitame ekrane.</string>
 </resources>

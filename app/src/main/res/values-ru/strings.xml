@@ -88,4 +88,12 @@
     <string name="h_stop">Выключает всё.</string>
     <string name="h_journal">Последние распознанные и переведённые фразы.</string>
     <string name="h_update">Открывает новейшую версию приложения для скачивания.</string>
+    <string name="upd_btn">⬇ Обновить программу</string>
+    <string name="h_upd">Проверяет новую версию, скачивает её и запускает установку. Ваши настройки сохраняются.</string>
+    <string name="upd_checking">Проверка обновлений…</string>
+    <string name="upd_uptodate">У вас последняя версия.</string>
+    <string name="upd_downloading">Загрузка обновления: %1$d%%</string>
+    <string name="upd_failed">Не удалось обновить. Проверьте интернет и попробуйте ещё раз.</string>
+    <string name="upd_allow">Разрешите установку приложений из этого источника и нажмите кнопку обновления ещё раз.</string>
+    <string name="upd_installing">Обновление скачано. Подтвердите установку на следующем экране.</string>
 </resources>

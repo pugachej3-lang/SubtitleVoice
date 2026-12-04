@@ -88,4 +88,12 @@
     <string name="h_stop">Itfi kollox.</string>
     <string name="h_journal">L-aħħar frażijiet rikonoxxuti u tradotti.</string>
     <string name="h_update">Jiftaħ l-aħħar verżjoni tal-app biex titniżżel.</string>
+    <string name="upd_btn">⬇ Aġġorna l-app</string>
+    <string name="h_upd">Jiċċekkja jekk hemmx verżjoni ġdida, iniżżilha u jibda l-installazzjoni. L-issettjar tiegħek jinżamm.</string>
+    <string name="upd_checking">Qed jiġu ċċekkjati l-aġġornamenti…</string>
+    <string name="upd_uptodate">Għandek l-aħħar verżjoni.</string>
+    <string name="upd_downloading">Qed jiġi ndownloadjat l-aġġornament: %1$d%%</string>
+    <string name="upd_failed">L-aġġornament falla. Iċċekkja l-konnessjoni tal-internet tiegħek u erġa\' pprova.</string>
+    <string name="upd_allow">Ippermetti li jiġu installati apps minn din is-sors, imbagħad agħfas il-buttuna tal-aġġornament mill-ġdid.</string>
+    <string name="upd_installing">L-aġġornament ġie ndownloadjat. Ikkonferma l-installazzjoni fil-iskrin li jmiss.</string>
 </resources>

@@ -88,4 +88,12 @@
     <string name="h_stop">Mindent kikapcsol.</string>
     <string name="h_journal">A legutóbb felismert és lefordított mondatok.</string>
     <string name="h_update">Megnyitja az alkalmazás legújabb verzióját letöltésre.</string>
+    <string name="upd_btn">⬇ Alkalmazás frissítése</string>
+    <string name="h_upd">Új verziót keres, letölti, és elindítja a telepítést. A beállításaid megmaradnak.</string>
+    <string name="upd_checking">Frissítések keresése…</string>
+    <string name="upd_uptodate">A legújabb verziót használod.</string>
+    <string name="upd_downloading">Frissítés letöltése: %1$d%%</string>
+    <string name="upd_failed">A frissítés sikertelen. Ellenőrizd az internetkapcsolatot, és próbáld újra.</string>
+    <string name="upd_allow">Engedélyezd az alkalmazások telepítését ebből a forrásból, majd nyomd meg újra a frissítés gombot.</string>
+    <string name="upd_installing">A frissítés letöltve. Erősítsd meg a telepítést a következő képernyőn.</string>
 </resources>

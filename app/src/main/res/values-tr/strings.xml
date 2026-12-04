@@ -88,4 +88,12 @@
     <string name="h_stop">Her şeyi kapatır.</string>
     <string name="h_journal">En son tanınan ve çevrilen ifadeler.</string>
     <string name="h_update">Uygulamanın en yeni sürümünü indirmek için açar.</string>
+    <string name="upd_btn">⬇ Uygulamayı güncelle</string>
+    <string name="h_upd">Yeni sürümü kontrol eder, indirir ve kurulumu başlatır. Ayarlarınız korunur.</string>
+    <string name="upd_checking">Güncellemeler denetleniyor…</string>
+    <string name="upd_uptodate">En son sürüme sahipsiniz.</string>
+    <string name="upd_downloading">Güncelleme indiriliyor: %1$d%%</string>
+    <string name="upd_failed">Güncelleme başarısız oldu. İnternet bağlantınızı kontrol edip tekrar deneyin.</string>
+    <string name="upd_allow">Bu kaynaktan uygulama yüklemeye izin verin, ardından güncelle düğmesine tekrar basın.</string>
+    <string name="upd_installing">Güncelleme indirildi. Kurulumu sonraki ekranda onaylayın.</string>
 </resources>

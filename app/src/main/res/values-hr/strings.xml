@@ -88,4 +88,12 @@
     <string name="h_stop">Isključuje sve.</string>
     <string name="h_journal">Posljednje prepoznate i prevedene fraze.</string>
     <string name="h_update">Otvara najnoviju verziju aplikacije za preuzimanje.</string>
+    <string name="upd_btn">⬇ Ažuriraj aplikaciju</string>
+    <string name="h_upd">Provjerava ima li nove verzije, preuzima je i pokreće instalaciju. Vaše postavke ostaju sačuvane.</string>
+    <string name="upd_checking">Provjera ažuriranja…</string>
+    <string name="upd_uptodate">Imate najnoviju verziju.</string>
+    <string name="upd_downloading">Preuzimanje ažuriranja: %1$d%%</string>
+    <string name="upd_failed">Ažuriranje nije uspjelo. Provjerite internetsku vezu i pokušajte ponovno.</string>
+    <string name="upd_allow">Dopustite instaliranje aplikacija iz ovog izvora, zatim ponovno pritisnite gumb za ažuriranje.</string>
+    <string name="upd_installing">Ažuriranje je preuzeto. Potvrdite instalaciju na sljedećem zaslonu.</string>
 </resources>

@@ -88,4 +88,12 @@
     <string name="h_stop">سب کچھ بند کر دیتا ہے۔</string>
     <string name="h_journal">حال ہی میں پہچانے اور ترجمہ کیے گئے جملے۔</string>
     <string name="h_update">ڈاؤن لوڈ کے لیے ایپ کا تازہ ترین ورژن کھولتا ہے۔</string>
+    <string name="upd_btn">⬇ ایپ اپ ڈیٹ کریں</string>
+    <string name="h_upd">نئے ورژن کی جانچ کرتا ہے، اسے ڈاؤن لوڈ کرتا ہے اور انسٹالیشن شروع کرتا ہے۔ آپ کی ترتیبات برقرار رہتی ہیں۔</string>
+    <string name="upd_checking">اپ ڈیٹس کی جانچ ہو رہی ہے…</string>
+    <string name="upd_uptodate">آپ کے پاس تازہ ترین ورژن ہے۔</string>
+    <string name="upd_downloading">اپ ڈیٹ ڈاؤن لوڈ ہو رہی ہے: %1$d%%</string>
+    <string name="upd_failed">اپ ڈیٹ ناکام ہو گئی۔ اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="upd_allow">اس ذریعے سے ایپس انسٹال کرنے کی اجازت دیں، پھر اپ ڈیٹ بٹن دوبارہ دبائیں۔</string>
+    <string name="upd_installing">اپ ڈیٹ ڈاؤن لوڈ ہو گئی۔ اگلی اسکرین پر انسٹالیشن کی تصدیق کریں۔</string>
 </resources>

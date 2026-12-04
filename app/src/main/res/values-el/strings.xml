@@ -88,4 +88,12 @@
     <string name="h_stop">Απενεργοποιεί τα πάντα.</string>
     <string name="h_journal">Οι τελευταίες αναγνωρισμένες και μεταφρασμένες φράσεις.</string>
     <string name="h_update">Ανοίγει τη νεότερη έκδοση της εφαρμογής για λήψη.</string>
+    <string name="upd_btn">⬇ Ενημέρωση της εφαρμογής</string>
+    <string name="h_upd">Ελέγχει για νέα έκδοση, την κατεβάζει και ξεκινά την εγκατάσταση. Οι ρυθμίσεις σας διατηρούνται.</string>
+    <string name="upd_checking">Έλεγχος για ενημερώσεις…</string>
+    <string name="upd_uptodate">Έχετε την πιο πρόσφατη έκδοση.</string>
+    <string name="upd_downloading">Λήψη της ενημέρωσης: %1$d%%</string>
+    <string name="upd_failed">Η ενημέρωση απέτυχε. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο και δοκιμάστε ξανά.</string>
+    <string name="upd_allow">Επιτρέψτε την εγκατάσταση εφαρμογών από αυτήν την πηγή και πατήστε ξανά το κουμπί ενημέρωσης.</string>
+    <string name="upd_installing">Η ενημέρωση ελήφθη. Επιβεβαιώστε την εγκατάσταση στην επόμενη οθόνη.</string>
 </resources>

@@ -88,4 +88,12 @@
     <string name="h_stop">Fèmen tout bagay.</string>
     <string name="h_journal">Dènye fraz yo rekonèt ak tradui.</string>
     <string name="h_update">Louvri dènye vèsyon aplikasyon an pou telechaje.</string>
+    <string name="upd_btn">⬇ Mete aplikasyon an ajou</string>
+    <string name="h_upd">Li verifye si gen yon nouvo vèsyon, li telechaje l epi li kòmanse enstalasyon an. Paramèt ou yo rete jan yo ye a.</string>
+    <string name="upd_checking">Ap verifye si gen mizajou…</string>
+    <string name="upd_uptodate">Ou gen dènye vèsyon an.</string>
+    <string name="upd_downloading">Ap telechaje mizajou a: %1$d%%</string>
+    <string name="upd_failed">Mizajou a echwe. Verifye koneksyon entènèt ou a epi eseye ankò.</string>
+    <string name="upd_allow">Pèmèt enstalasyon aplikasyon ki soti nan sous sa a, answit peze bouton mizajou a ankò.</string>
+    <string name="upd_installing">Mizajou a telechaje. Konfime enstalasyon an sou pwochen ekran an.</string>
 </resources>

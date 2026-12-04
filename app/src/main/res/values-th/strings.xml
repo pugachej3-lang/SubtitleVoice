@@ -88,4 +88,12 @@
     <string name="h_stop">ปิดทุกอย่าง</string>
     <string name="h_journal">วลีที่รู้จำและแปลล่าสุด</string>
     <string name="h_update">เปิดแอปเวอร์ชันล่าสุดเพื่อดาวน์โหลด</string>
+    <string name="upd_btn">⬇ อัปเดตแอป</string>
+    <string name="h_upd">ตรวจหาเวอร์ชันใหม่ ดาวน์โหลด และเริ่มการติดตั้ง การตั้งค่าของคุณจะยังอยู่ครบ</string>
+    <string name="upd_checking">กำลังตรวจหาอัปเดต…</string>
+    <string name="upd_uptodate">คุณใช้เวอร์ชันล่าสุดอยู่แล้ว</string>
+    <string name="upd_downloading">กำลังดาวน์โหลดอัปเดต: %1$d%%</string>
+    <string name="upd_failed">อัปเดตไม่สำเร็จ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</string>
+    <string name="upd_allow">อนุญาตให้ติดตั้งแอปจากแหล่งนี้ แล้วกดปุ่มอัปเดตอีกครั้ง</string>
+    <string name="upd_installing">ดาวน์โหลดอัปเดตแล้ว ยืนยันการติดตั้งในหน้าจอถัดไป</string>
 </resources>

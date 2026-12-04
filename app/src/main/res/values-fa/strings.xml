@@ -88,4 +88,12 @@
     <string name="h_stop">همه چیز را خاموش می‌کند.</string>
     <string name="h_journal">آخرین عبارت‌های تشخیص‌داده‌شده و ترجمه‌شده.</string>
     <string name="h_update">جدیدترین نسخهٔ برنامه را برای دانلود باز می‌کند.</string>
+    <string name="upd_btn">⬇ به‌روزرسانی برنامه</string>
+    <string name="h_upd">نسخهٔ جدید را بررسی می‌کند، دانلود می‌کند و نصب را آغاز می‌کند. تنظیمات شما حفظ می‌شود.</string>
+    <string name="upd_checking">در حال بررسی به‌روزرسانی‌ها…</string>
+    <string name="upd_uptodate">شما آخرین نسخه را دارید.</string>
+    <string name="upd_downloading">در حال دانلود به‌روزرسانی: %1$d%%</string>
+    <string name="upd_failed">به‌روزرسانی ناموفق بود. اتصال اینترنت خود را بررسی کنید و دوباره تلاش کنید.</string>
+    <string name="upd_allow">نصب برنامه از این منبع را مجاز کنید، سپس دوباره دکمهٔ به‌روزرسانی را بزنید.</string>
+    <string name="upd_installing">به‌روزرسانی دانلود شد. نصب را در صفحهٔ بعد تأیید کنید.</string>
 </resources>

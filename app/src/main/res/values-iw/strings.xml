@@ -88,4 +88,12 @@
     <string name="h_stop">מכבה הכול.</string>
     <string name="h_journal">הביטויים האחרונים שזוהו ותורגמו.</string>
     <string name="h_update">פותח את הגרסה האחרונה של האפליקציה להורדה.</string>
+    <string name="upd_btn">⬇ עדכון האפליקציה</string>
+    <string name="h_upd">בודק אם יש גרסה חדשה, מוריד אותה ומתחיל בהתקנה. ההגדרות שלך נשמרות.</string>
+    <string name="upd_checking">בודק אם יש עדכונים…</string>
+    <string name="upd_uptodate">יש לך את הגרסה האחרונה.</string>
+    <string name="upd_downloading">מוריד את העדכון: %1$d%%</string>
+    <string name="upd_failed">העדכון נכשל. בדוק את חיבור האינטרנט ונסה שוב.</string>
+    <string name="upd_allow">אפשר התקנת אפליקציות ממקור זה, ואז לחץ שוב על לחצן העדכון.</string>
+    <string name="upd_installing">העדכון הורד. אשר את ההתקנה במסך הבא.</string>
 </resources>

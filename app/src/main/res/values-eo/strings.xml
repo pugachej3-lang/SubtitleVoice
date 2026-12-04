@@ -88,4 +88,12 @@
     <string name="h_stop">Malŝaltas ĉion.</string>
     <string name="h_journal">La plej novaj rekonitaj kaj tradukitaj frazoj.</string>
     <string name="h_update">Malfermas la plej novan version de la apo por elŝuto.</string>
+    <string name="upd_btn">⬇ Ĝisdatigi la apon</string>
+    <string name="h_upd">Kontrolas novan version, elŝutas ĝin kaj komencas la instaladon. Viaj agordoj estas konservitaj.</string>
+    <string name="upd_checking">Serĉado de ĝisdatigoj…</string>
+    <string name="upd_uptodate">Vi havas la plej novan version.</string>
+    <string name="upd_downloading">Elŝutado de la ĝisdatigo: %1$d%%</string>
+    <string name="upd_failed">Ĝisdatigo malsukcesis. Kontrolu vian retkonekton kaj reprovu.</string>
+    <string name="upd_allow">Permesu instaladon de aplikaĵoj el ĉi tiu fonto, poste premu la ĝisdatigan butonon denove.</string>
+    <string name="upd_installing">Ĝisdatigo elŝutita. Konfirmu la instaladon sur la sekva ekrano.</string>
 </resources>

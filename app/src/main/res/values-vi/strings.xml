@@ -88,4 +88,12 @@
     <string name="h_stop">Tắt mọi thứ.</string>
     <string name="h_journal">Các cụm từ được nhận dạng và dịch gần đây nhất.</string>
     <string name="h_update">Mở phiên bản mới nhất của ứng dụng để tải về.</string>
+    <string name="upd_btn">⬇ Cập nhật ứng dụng</string>
+    <string name="h_upd">Kiểm tra phiên bản mới, tải xuống và bắt đầu cài đặt. Cài đặt của bạn được giữ nguyên.</string>
+    <string name="upd_checking">Đang kiểm tra bản cập nhật…</string>
+    <string name="upd_uptodate">Bạn đang dùng phiên bản mới nhất.</string>
+    <string name="upd_downloading">Đang tải bản cập nhật: %1$d%%</string>
+    <string name="upd_failed">Cập nhật không thành công. Hãy kiểm tra kết nối internet và thử lại.</string>
+    <string name="upd_allow">Cho phép cài đặt ứng dụng từ nguồn này, sau đó nhấn lại nút cập nhật.</string>
+    <string name="upd_installing">Đã tải xong bản cập nhật. Hãy xác nhận cài đặt ở màn hình tiếp theo.</string>
 </resources>

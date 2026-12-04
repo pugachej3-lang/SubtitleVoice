@@ -88,4 +88,12 @@
     <string name="h_stop">Désactive tout.</string>
     <string name="h_journal">Les dernières phrases reconnues et traduites.</string>
     <string name="h_update">Ouvre la dernière version de l\'application à télécharger.</string>
+    <string name="upd_btn">⬇ Mettre à jour l\'application</string>
+    <string name="h_upd">Recherche une nouvelle version, la télécharge et lance l\'installation. Vos paramètres sont conservés.</string>
+    <string name="upd_checking">Recherche de mises à jour…</string>
+    <string name="upd_uptodate">Vous avez la dernière version.</string>
+    <string name="upd_downloading">Téléchargement de la mise à jour : %1$d%%</string>
+    <string name="upd_failed">Échec de la mise à jour. Vérifiez votre connexion Internet et réessayez.</string>
+    <string name="upd_allow">Autorisez l\'installation d\'applications depuis cette source, puis appuyez de nouveau sur le bouton de mise à jour.</string>
+    <string name="upd_installing">Mise à jour téléchargée. Confirmez l\'installation sur l\'écran suivant.</string>
 </resources>

@@ -88,4 +88,12 @@
     <string name="h_stop">Izslēdz visu.</string>
     <string name="h_journal">Pēdējās atpazītās un iztulkotās frāzes.</string>
     <string name="h_update">Atver lietotnes jaunāko versiju lejupielādei.</string>
+    <string name="upd_btn">⬇ Atjaunināt lietotni</string>
+    <string name="h_upd">Pārbauda, vai ir jauna versija, lejupielādē to un sāk instalēšanu. Jūsu iestatījumi tiek saglabāti.</string>
+    <string name="upd_checking">Notiek atjauninājumu meklēšana…</string>
+    <string name="upd_uptodate">Jums ir jaunākā versija.</string>
+    <string name="upd_downloading">Notiek atjauninājuma lejupielāde: %1$d%%</string>
+    <string name="upd_failed">Atjaunināšana neizdevās. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz.</string>
+    <string name="upd_allow">Atļaujiet lietotņu instalēšanu no šī avota un vēlreiz nospiediet atjaunināšanas pogu.</string>
+    <string name="upd_installing">Atjauninājums lejupielādēts. Apstipriniet instalēšanu nākamajā ekrānā.</string>
 </resources>
