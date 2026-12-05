@@ -4,6 +4,7 @@ import android.app.Activity
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.webkit.JavascriptInterface
 import android.webkit.ValueCallback
 import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
@@ -14,6 +15,12 @@ import android.webkit.WebViewClient
 import androidx.activity.ComponentActivity
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.webkit.WebViewAssetLoader
+import com.google.mlkit.nl.languageid.LanguageIdentification
+import com.google.mlkit.nl.translate.TranslateLanguage
+import com.google.mlkit.nl.translate.Translation
+import com.google.mlkit.nl.translate.Translator
+import com.google.mlkit.nl.translate.TranslatorOptions
+import org.json.JSONObject
 
 /** Чтение документов: страница из assets/www в WebView (PDF, DOCX, XLSX, PPTX, EPUB, FB2...). */
 class ReaderActivity : ComponentActivity() {
@@ -29,12 +36,53 @@ class ReaderActivity : ComponentActivity() {
         filePathCallback = null
     }
 
+    private val translators = HashMap<String, Translator>()
+
+    /** Мост для страницы чтения: язык перевода из настроек, определение языка, перевод (ML Kit). */
+    inner class Bridge {
+        @JavascriptInterface
+        fun target(): String = getSharedPreferences("cfg", MODE_PRIVATE).getString("tts", "ru") ?: "ru"
+
+        @JavascriptInterface
+        fun voiceName(): String = getSharedPreferences("cfg", MODE_PRIVATE).getString("voice", "") ?: ""
+
+        @JavascriptInterface
+        fun detect(id: Int, text: String) {
+            LanguageIdentification.getClient().identifyLanguage(text.take(1500))
+                .addOnSuccessListener { code -> reply(id, if (code == "und") "" else code) }
+                .addOnFailureListener { reply(id, "") }
+        }
+
+        @JavascriptInterface
+        fun translate(id: Int, text: String, src: String, dst: String) {
+            if (src == dst) { reply(id, text); return }
+            val s = TranslateLanguage.fromLanguageTag(src); val d = TranslateLanguage.fromLanguageTag(dst)
+            if (s == null || d == null) { reply(id, ""); return }
+            val t = synchronized(translators) {
+                translators.getOrPut("$s>$d") {
+                    Translation.getClient(TranslatorOptions.Builder().setSourceLanguage(s).setTargetLanguage(d).build())
+                }
+            }
+            t.downloadModelIfNeeded()
+                .addOnSuccessListener {
+                    t.translate(text).addOnSuccessListener { reply(id, it) }.addOnFailureListener { reply(id, "") }
+                }
+                .addOnFailureListener { reply(id, "") }
+        }
+
+        private fun reply(id: Int, value: String) {
+            val js = "window.onTr($id," + JSONObject.quote(value) + ")"
+            runOnUiThread { web.evaluateJavascript(js, null) }
+        }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val loader = WebViewAssetLoader.Builder()
             .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this)).build()
         web = WebView(this)
         web.settings.javaScriptEnabled = true
+        web.addJavascriptInterface(Bridge(), "NativeTr")
         web.settings.domStorageEnabled = true
         web.settings.mediaPlaybackRequiresUserGesture = false
         web.settings.cacheMode = WebSettings.LOAD_DEFAULT
@@ -58,5 +106,10 @@ class ReaderActivity : ComponentActivity() {
     @Deprecated("Deprecated in Java")
     override fun onBackPressed() {
         if (web.canGoBack()) web.goBack() else super.onBackPressed()
+    }
+
+    override fun onDestroy() {
+        synchronized(translators) { translators.values.forEach { try { it.close() } catch (_: Exception) {} } }
+        super.onDestroy()
     }
 }
