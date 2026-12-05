@@ -25,6 +25,7 @@ import android.widget.ArrayAdapter
 import android.widget.Button
 import android.widget.CheckBox
 import android.widget.LinearLayout
+import android.widget.HorizontalScrollView
 import android.widget.ScrollView
 import android.widget.SeekBar
 import android.widget.Spinner
@@ -73,6 +74,35 @@ class MainActivity : ComponentActivity() {
     private val cGrey = Color.rgb(91, 100, 117)
     private val cText = Color.rgb(27, 31, 42)
     private val cHint = Color.rgb(107, 115, 133)
+    private val cNavy = Color.rgb(20, 40, 120)
+    private val cOrange = Color.rgb(240, 120, 20)
+    private val cGold = Color.rgb(255, 214, 0)
+    private val cBanner = Color.rgb(222, 8, 20)
+
+    private fun mix(c: Int, w: Int, f: Float) = Color.rgb(
+        (Color.red(c) + (w - Color.red(c)) * f).toInt(), (Color.green(c) + (w - Color.green(c)) * f).toInt(), (Color.blue(c) + (w - Color.blue(c)) * f).toInt())
+
+    /** Глянцевая кнопка: светлый верх, тёмный низ, рамка. */
+    private fun glossy(color: Int, r: Int = 20) = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
+        intArrayOf(mix(color, 255, 0.40f), color, mix(color, 0, 0.18f))).apply {
+        cornerRadius = dp(r).toFloat(); setStroke(dp(2), mix(color, 0, 0.35f))
+    }
+
+    private val pages = mutableListOf<LinearLayout>()
+    private val tabViews = mutableListOf<TextView>()
+    private fun selectTab(i: Int) {
+        prefs.edit().putInt("tab", i).apply()
+        pages.forEachIndexed { k, p -> p.visibility = if (k == i) View.VISIBLE else View.GONE }
+        tabViews.forEachIndexed { k, t ->
+            val on = k == i
+            t.background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
+                if (on) intArrayOf(Color.rgb(255, 235, 90), cGold) else intArrayOf(Color.rgb(235, 242, 252), Color.rgb(196, 214, 238))).apply {
+                cornerRadii = floatArrayOf(dp(16).toFloat(), dp(16).toFloat(), dp(16).toFloat(), dp(16).toFloat(), 0f, 0f, 0f, 0f)
+                setStroke(dp(2), if (on) Color.rgb(235, 170, 0) else Color.rgb(150, 180, 215))
+            }
+            t.setTextColor(if (on) Color.BLACK else Color.rgb(40, 55, 90))
+        }
+    }
 
     private fun rounded(color: Int, r: Int, stroke: Int = 0) = GradientDrawable().apply {
         setColor(color); cornerRadius = dp(r).toFloat()
@@ -84,11 +114,11 @@ class MainActivity : ComponentActivity() {
     private fun card(root: LinearLayout, title: String): LinearLayout {
         val c = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            background = rounded(Color.WHITE, 16, Color.rgb(225, 229, 238))
+            background = rounded(Color.argb(235, 255, 255, 255), 20, Color.rgb(150, 195, 240))
             setPadding(dp(16), dp(14), dp(16), dp(16))
             elevation = dp(2).toFloat()
         }
-        c.addView(TextView(this).apply { text = title; textSize = 18f; setTypeface(null, Typeface.BOLD); setTextColor(cPrimary); setPadding(0, 0, 0, dp(4)) })
+        c.addView(TextView(this).apply { text = title; textSize = 19f; setTypeface(null, Typeface.BOLD); setTextColor(cNavy); setPadding(0, 0, 0, dp(4)) })
         root.addView(c, lp(12))
         return c
     }
@@ -104,9 +134,10 @@ class MainActivity : ComponentActivity() {
 
     private fun bigButton(box: LinearLayout, text: String, color: Int, hintText: String?, onClick: () -> Unit) {
         val b = Button(this).apply {
-            this.text = text; isAllCaps = false; setTextColor(Color.WHITE); textSize = 16f
-            setTypeface(null, Typeface.BOLD); minHeight = dp(56); minimumHeight = dp(56)
-            background = RippleDrawable(ColorStateList.valueOf(Color.argb(70, 255, 255, 255)), rounded(color, 14), null)
+            this.text = text; isAllCaps = false; setTextColor(Color.WHITE); textSize = 18f
+            setTypeface(Typeface.create(Typeface.DEFAULT, Typeface.BOLD_ITALIC)); minHeight = dp(62); minimumHeight = dp(62)
+            setShadowLayer(dp(2).toFloat(), 0f, dp(1).toFloat(), Color.argb(200, 0, 0, 0))
+            background = RippleDrawable(ColorStateList.valueOf(Color.argb(90, 255, 255, 255)), glossy(color), null)
             stateListAnimator = null
             setOnClickListener { onClick() }
         }
@@ -189,7 +220,8 @@ class MainActivity : ComponentActivity() {
         // шапка с названием и короткой инструкцией
         val banner = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            background = GradientDrawable(GradientDrawable.Orientation.TL_BR, intArrayOf(Color.rgb(43, 108, 255), Color.rgb(122, 79, 224))).apply {
+            background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, intArrayOf(Color.rgb(240, 30, 40), cBanner, Color.rgb(170, 0, 12))).apply {
+                setStroke(dp(3), cGold)
                 cornerRadii = floatArrayOf(0f, 0f, 0f, 0f, dp(22).toFloat(), dp(22).toFloat(), dp(22).toFloat(), dp(22).toFloat())
             }
             setPadding(dp(20), dp(40), dp(20), dp(22))
@@ -202,19 +234,40 @@ class MainActivity : ComponentActivity() {
             background = rounded(Color.WHITE, 12)
             setPadding(dp(10), dp(6), dp(10), dp(6))
         }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, dp(52)).apply { bottomMargin = dp(12); gravity = Gravity.START })
-        banner.addView(TextView(this).apply { text = "🎧 " + getString(R.string.app_title); textSize = 26f; setTypeface(null, Typeface.BOLD); setTextColor(Color.WHITE) })
+        banner.addView(TextView(this).apply { text = "🎧 " + getString(R.string.app_title); textSize = 28f; setTypeface(Typeface.create(Typeface.SERIF, Typeface.BOLD_ITALIC)); setTextColor(cGold)
+            setShadowLayer(dp(4).toFloat(), dp(1).toFloat(), dp(2).toFloat(), Color.rgb(110, 40, 0)) })
         banner.addView(TextView(this).apply { text = getString(R.string.howto); textSize = 14f; setTextColor(Color.argb(235, 255, 255, 255)); setPadding(0, dp(8), 0, 0) })
         root.addView(banner, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { setMargins(-dp(14), 0, -dp(14), 0) })
 
+        // закладки
+        val tabRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        val labels = listOf("🏠 " + getString(R.string.sec_actions), "🌐 " + getString(R.string.sec_lang),
+            "🔊 " + getString(R.string.sec_options), "🖼 " + getString(R.string.sec_area), "🔄")
+        for (i in labels.indices) {
+            val t = TextView(this).apply {
+                text = labels[i]; textSize = 15f; setTypeface(null, Typeface.BOLD); gravity = Gravity.CENTER
+                maxLines = 1; setPadding(dp(14), dp(12), dp(14), dp(12))
+                setOnClickListener { selectTab(i) }
+            }
+            tabViews.add(t)
+            tabRow.addView(t, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { rightMargin = dp(4) })
+        }
+        root.addView(HorizontalScrollView(this).apply { isHorizontalScrollBarEnabled = false; addView(tabRow) }, lp(14))
+        root.addView(View(this).apply { setBackgroundColor(Color.rgb(235, 170, 0)) }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(3)))
+        for (i in 0 until 5) {
+            val pg = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+            pages.add(pg); root.addView(pg)
+        }
+
         // главные действия
-        val act = card(root, getString(R.string.sec_actions))
-        bigButton(act, "▶  " + getString(R.string.start).removePrefix("▶").trim(), cPrimary, getString(R.string.h_start)) {
+        val act = card(pages[0], getString(R.string.sec_actions))
+        bigButton(act, "▶  " + getString(R.string.start).removePrefix("▶").trim(), cGreen, getString(R.string.h_start)) {
             if (!Settings.canDrawOverlays(this)) {
                 Toast.makeText(this, getString(R.string.overlay_perm), Toast.LENGTH_LONG).show()
                 startActivity(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:$packageName")))
             } else beginCapture("sub")
         }
-        bigButton(act, getString(R.string.btn_ocr), cGreen, getString(R.string.h_ocr)) {
+        bigButton(act, getString(R.string.btn_ocr), cOrange, getString(R.string.h_ocr)) {
             if (!Settings.canDrawOverlays(this)) {
                 Toast.makeText(this, getString(R.string.overlay_perm), Toast.LENGTH_LONG).show()
                 startActivity(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:$packageName")))
@@ -229,7 +282,7 @@ class MainActivity : ComponentActivity() {
         }
 
         // языки
-        val lang = card(root, getString(R.string.sec_lang))
+        val lang = card(pages[1], getString(R.string.sec_lang))
         lang.addView(label(getString(R.string.ui_lang)))
         val uiSp = Spinner(this)
         uiSp.adapter = ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item, LANGS.map { it.name })
@@ -248,7 +301,7 @@ class MainActivity : ComponentActivity() {
         trCb = check(lang, R.string.translate_cb, "translate", true, R.string.h_translate)
 
         // голос и параметры
-        val opt = card(root, getString(R.string.sec_options))
+        val opt = card(pages[2], getString(R.string.sec_options))
         check(opt, R.string.ocr2_cb, "ocr2", false, R.string.h_ocr2)
         check(opt, R.string.ov_tr_cb, "ovtr", false, R.string.h_ovtr)
         check(opt, R.string.interrupt_cb, "interrupt", true, R.string.h_interrupt)
@@ -267,7 +320,7 @@ class MainActivity : ComponentActivity() {
         tts = TextToSpeech(this) { st -> if (st == TextToSpeech.SUCCESS) runOnUiThread { refreshVoices() } }
 
         // область и распознавание
-        val area = card(root, getString(R.string.sec_area))
+        val area = card(pages[3], getString(R.string.sec_area))
         regionTv = TextView(this).apply { textSize = 15f; setTextColor(cText); setTypeface(null, Typeface.BOLD) }
         area.addView(regionTv)
         hint(area, getString(R.string.h_area))
@@ -284,7 +337,7 @@ class MainActivity : ComponentActivity() {
             override fun onStopTrackingTouch(s: SeekBar?) {}
         }
         topSb.setOnSeekBarChangeListener(upd); hSb.setOnSeekBarChangeListener(upd); updateRegionInfo()
-        bigButton(area, getString(R.string.region_reset), cGrey, null) {
+        bigButton(area, getString(R.string.region_reset), cNavy, null) {
             prefs.edit().putInt("rl", -1).putInt("rt", -1).putInt("rr", -1).putInt("rb", -1).apply(); updateRegionInfo()
         }
         seek(area, R.string.interval_lbl, "interval", 200, 2000, 700, 100, R.string.h_interval)
@@ -292,20 +345,24 @@ class MainActivity : ComponentActivity() {
         seek(area, R.string.sim_lbl, "sim", 50, 95, 80, 5, R.string.h_sim)
 
         // журнал, обновление, примечание
-        val more = card(root, "📜 ")
-        bigButton(more, getString(R.string.journal_btn), cGrey, getString(R.string.h_journal)) {
+        val more = card(pages[4], "📜 ")
+        bigButton(more, getString(R.string.journal_btn), cNavy, getString(R.string.h_journal)) {
             val txt = if (LogStore.items.isEmpty()) getString(R.string.journal_empty) else LogStore.items.reversed().joinToString("\n\n")
             AlertDialog.Builder(this).setTitle(getString(R.string.journal_btn)).setMessage(txt)
                 .setPositiveButton(getString(R.string.close_btn), null).show()
         }
         val updStatus = TextView(this).apply { textSize = 14f; setTextColor(cPrimary); setTypeface(null, Typeface.BOLD); setPadding(0, dp(4), 0, dp(4)) }
-        bigButton(more, getString(R.string.upd_btn), cPrimary, getString(R.string.h_upd)) {
+        bigButton(more, getString(R.string.upd_btn), cGreen, getString(R.string.h_upd)) {
             Thread { Updater.run(applicationContext) { t -> runOnUiThread { updStatus.text = t } } }.start()
         }
         more.addView(updStatus)
         hint(more, getString(R.string.note))
 
-        setContentView(ScrollView(this).apply { setBackgroundColor(Color.rgb(238, 241, 246)); addView(root) })
+        selectTab(prefs.getInt("tab", 0).coerceIn(0, 4))
+        setContentView(ScrollView(this).apply {
+            background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, intArrayOf(Color.rgb(205, 232, 252), Color.rgb(236, 247, 255), Color.WHITE))
+            addView(root)
+        })
     }
 
     private fun beginCapture(m: String) {
