@@ -53,7 +53,7 @@
     <string name="sim_lbl">Skip repeated text, similarity: %1$d%%</string>
     <string name="ocr2_cb">Also recognize English text</string>
     <string name="interrupt_cb">Interrupt the previous phrase when new text appears</string>
-    <string name="ov_tr_cb">Show the translation as text on the screen (above the subtitle area)</string>
+    <string name="ov_tr_cb">Replace the original on the screen with the translation (black background, white letters)</string>
     <string name="region_saved">Subtitle area: %1$d x %2$d px at position %3$d, %4$d</string>
     <string name="region_reset">Use the sliders instead of the saved area</string>
     <string name="region_pick_hint">Drag a rectangle over the subtitles</string>
@@ -76,7 +76,7 @@
     <string name="h_tts">The language you want to hear. If it differs from the subtitles, the text is translated.</string>
     <string name="h_translate">Internet is needed only once, to download the translation model.</string>
     <string name="h_ocr2">Helps when the subtitles mix two languages.</string>
-    <string name="h_ovtr">Shows the translated text on the screen, above the subtitles.</string>
+    <string name="h_ovtr">The translation appears in the same place as the original subtitles and covers them.</string>
     <string name="h_interrupt">Stops the old phrase as soon as new text appears, so the voice stays in sync with the picture.</string>
     <string name="h_voice">Pick a voice installed on your phone. More voices: Settings, Text-to-speech.</string>
     <string name="h_area">While voicing is running, press ⛶ on the floating panel and drag a rectangle over the subtitles. Or use the sliders below.</string>
@@ -96,4 +96,8 @@
     <string name="upd_failed">Update failed. Check your internet connection and try again.</string>
     <string name="upd_allow">Allow installing apps from this source, then press the update button again.</string>
     <string name="upd_installing">Update downloaded. Confirm the installation on the next screen.</string>
+    <string name="ov_hl_cb">Highlight the spoken words in yellow</string>
+    <string name="h_ovhl">The word being spoken right now turns yellow in the translation on the screen.</string>
+    <string name="ov_font_lbl">Translation font size: %1$d%%</string>
+    <string name="h_ovfont">Value 100 equals the size of the original subtitles. Increase it for easier reading.</string>
 </resources>

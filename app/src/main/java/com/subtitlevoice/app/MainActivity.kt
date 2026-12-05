@@ -303,7 +303,9 @@ class MainActivity : ComponentActivity() {
         // голос и параметры
         val opt = card(pages[2], getString(R.string.sec_options))
         check(opt, R.string.ocr2_cb, "ocr2", false, R.string.h_ocr2)
-        check(opt, R.string.ov_tr_cb, "ovtr", false, R.string.h_ovtr)
+        check(opt, R.string.ov_tr_cb, "ovtr", true, R.string.h_ovtr)
+        check(opt, R.string.ov_hl_cb, "ovhl", true, R.string.h_ovhl)
+        seek(opt, R.string.ov_font_lbl, "ovfont", 50, 250, 100, 5, R.string.h_ovfont)
         check(opt, R.string.interrupt_cb, "interrupt", true, R.string.h_interrupt)
         opt.addView(label(getString(R.string.sec_voice) + ": " + getString(R.string.voice_lbl).removeSuffix(":")))
         voiceSp = Spinner(this); opt.addView(voiceSp); hint(opt, getString(R.string.h_voice))

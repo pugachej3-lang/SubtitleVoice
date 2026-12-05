@@ -27,6 +27,11 @@ import android.os.HandlerThread
 import android.os.IBinder
 import android.os.Looper
 import android.speech.tts.TextToSpeech
+import android.speech.tts.UtteranceProgressListener
+import android.text.Spannable
+import android.text.SpannableString
+import android.text.style.ForegroundColorSpan
+import android.util.TypedValue
 import android.view.Gravity
 import android.view.MotionEvent
 import android.view.View
@@ -71,7 +76,11 @@ class SubtitleService : Service() {
     private var picker: PickerView? = null
     private var trView: TextView? = null
     private var dot: StatusDot? = null
-    private val hideTr = Runnable { trView?.visibility = View.GONE }
+    @Volatile private var curBox: Rect? = null
+    @Volatile private var curLineH = 0
+    private var trText = ""
+    private var emptyCount = 0
+    private var uttN = 0
 
     private fun toast(t: String) = main.post { Toast.makeText(applicationContext, t, Toast.LENGTH_LONG).show() }
     private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
@@ -113,6 +122,14 @@ class SubtitleService : Service() {
                 }
                 t?.setSpeechRate(prefs.getInt("rate", 100) / 100f)
                 t?.setPitch(prefs.getInt("pitch", 100) / 100f)
+                t?.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
+                    override fun onStart(id: String?) {}
+                    override fun onDone(id: String?) { if (id == "sv$uttN") main.post { highlight(-1, -1) } }
+                    @Deprecated("Deprecated in Java") override fun onError(id: String?) {}
+                    override fun onRangeStart(id: String?, start: Int, end: Int, frame: Int) {
+                        if (id == "sv$uttN") main.post { highlight(start, end) }
+                    }
+                })
                 ttsReady = true
             } else toast(getString(R.string.tts_fail))
         }
@@ -194,7 +211,13 @@ class SubtitleService : Service() {
 
     private fun tick() {
         if (paused || picking) return
-        val img = reader?.acquireLatestImage() ?: return
+        // перевод закрывает оригинал: на долю секунды делаем его прозрачным, чтобы увидеть, что под ним
+        val ov = trView
+        val covering = ov != null && ov.visibility == View.VISIBLE && ov.alpha > 0.5f
+        if (covering) { main.post { ov?.alpha = 0f }; try { Thread.sleep(140) } catch (_: Exception) {} }
+        val img = reader?.acquireLatestImage()
+        if (img == null) { if (covering) main.post { ov?.alpha = 1f }; return }
+        var rx = 0; var ry = 0
         val bmp: Bitmap
         try {
             val pl = img.planes[0]
@@ -203,16 +226,46 @@ class SubtitleService : Service() {
             full.copyPixelsFromBuffer(pl.buffer)
             val r = region()
             val x = r.left.coerceIn(0, img.width - 4); val y = r.top.coerceIn(0, img.height - 4)
+            rx = x; ry = y
             bmp = Bitmap.createBitmap(full, x, y, r.width().coerceAtMost(img.width - x), r.height().coerceAtMost(img.height - y))
-        } finally { img.close() }
+        } finally { img.close(); if (covering) main.post { ov?.alpha = 1f } }
         val api = tess ?: return
         api.setImage(bmp)
         val text = (api.getUTF8Text() ?: "").replace(Regex("\\s+"), " ").trim()
-        if (text.length < 3 || text.count { it.isLetter() } * 2 < text.length) { cand = ""; candCount = 0; return }
+        if (text.length < 3 || text.count { it.isLetter() } * 2 < text.length) {
+            cand = ""; candCount = 0
+            if (++emptyCount >= 2) { emptyCount = 0; last = ""; main.post { hideOverlay() } }
+            return
+        }
+        emptyCount = 0
         val sim = prefs.getInt("sim", 80) / 100.0
         if (dice(text, last) > sim) return
         if (dice(text, cand) > 0.8) candCount++ else { cand = text; candCount = 1 }
-        if (candCount >= prefs.getInt("stable", 2)) { last = text; cand = ""; candCount = 0; say(text) }
+        if (candCount >= prefs.getInt("stable", 2)) {
+            last = text; cand = ""; candCount = 0
+            if (prefs.getBoolean("ovtr", true)) textBox(api, rx, ry)
+            say(text)
+        }
+    }
+
+    /** Рамка распознанных строк (в координатах экрана) и средняя высота строки: сюда ляжет перевод. */
+    private fun textBox(api: TessBaseAPI, ox: Int, oy: Int) {
+        try {
+            val it = api.resultIterator ?: return
+            var u: Rect? = null; var n = 0; var hs = 0
+            it.begin()
+            do {
+                val r = it.getBoundingRect(TessBaseAPI.PageIteratorLevel.RIL_TEXTLINE)
+                val conf = it.confidence(TessBaseAPI.PageIteratorLevel.RIL_TEXTLINE)
+                if (r != null && conf >= 40 && r.width() > 8 && r.height() > 8) {
+                    val rr = Rect(r.left + ox, r.top + oy, r.right + ox, r.bottom + oy)
+                    if (u == null) u = rr else u.union(rr)
+                    n++; hs += r.height()
+                }
+            } while (it.next(TessBaseAPI.PageIteratorLevel.RIL_TEXTLINE))
+            it.delete()
+            curBox = u; curLineH = if (n > 0) hs / n else 0
+        } catch (_: Exception) { curBox = null }
     }
 
     private fun dice(a: String, b: String): Double {
@@ -234,7 +287,7 @@ class SubtitleService : Service() {
     private fun done(orig: String, out: String) {
         LogStore.add(if (orig == out) orig else "$orig\n→ $out")
         dot?.flash()
-        if (prefs.getBoolean("ovtr", false) && orig != out) showTranslation(out)
+        if (prefs.getBoolean("ovtr", true) && orig != out) showTranslation(out)
         speak(out)
     }
 
@@ -242,40 +295,67 @@ class SubtitleService : Service() {
         if (!ttsReady) return
         val b = Bundle().apply { putFloat(TextToSpeech.Engine.KEY_PARAM_VOLUME, prefs.getInt("vol", 100) / 100f) }
         val mode = if (prefs.getBoolean("interrupt", true)) TextToSpeech.QUEUE_FLUSH else TextToSpeech.QUEUE_ADD
-        tts?.speak(text, mode, b, "sv")
+        uttN++
+        tts?.speak(text, mode, b, "sv$uttN")
     }
 
-    // ---- перевод текстом на экране (над областью субтитров) ----
+    // ---- перевод на экране: чёрная плашка поверх оригинала, белый текст, жёлтое озвучиваемое слово ----
     private fun overlayType() = WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY
 
     private fun showTranslation(text: String) {
+        val box = curBox
+        val lineH = curLineH
         main.post {
             try {
                 val r = region()
+                trText = text
                 var v = trView
                 if (v == null) {
                     v = TextView(this).apply {
-                        setTextColor(Color.WHITE); setBackgroundColor(Color.argb(215, 0, 0, 0))
-                        textSize = 18f; setPadding(dp(10), dp(6), dp(10), dp(6))
+                        setTextColor(Color.WHITE); setBackgroundColor(Color.BLACK)
+                        typeface = android.graphics.Typeface.DEFAULT_BOLD; gravity = Gravity.CENTER
                     }
                     val lp = WindowManager.LayoutParams(WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.WRAP_CONTENT, overlayType(),
                         WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE or
                             WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN or WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS, PixelFormat.TRANSLUCENT)
-                    lp.gravity = Gravity.BOTTOM or Gravity.START
+                    lp.gravity = Gravity.TOP or Gravity.START
                     wm.addView(v, lp); trView = v
                 }
-                v.text = text
-                v.maxWidth = (sw - dp(16)).coerceAtLeast(dp(120))
+                val pad = dp(6)
+                val b = box ?: Rect(r.left, r.top, r.right, r.bottom)
+                // размер шрифта: как у оригинала (высота строки) x настройка
+                val pct = prefs.getInt("ovfont", 100).coerceIn(30, 400) / 100f
+                val base = if (lineH > 0) lineH * 0.8f else dp(18).toFloat()
+                v.setTextSize(TypedValue.COMPLEX_UNIT_PX, (base * pct).coerceAtLeast(dp(8).toFloat()))
+                v.setPadding(pad, pad, pad, pad)
+                val w = (b.width() * 1.25f + 2 * pad).toInt().coerceIn(dp(120), r.width().coerceAtLeast(dp(120)))
                 val lp = v.layoutParams as WindowManager.LayoutParams
-                if (r.top > dp(110)) { lp.gravity = Gravity.BOTTOM or Gravity.START; lp.y = sh - r.top }
-                else { lp.gravity = Gravity.TOP or Gravity.START; lp.y = r.bottom }
-                lp.x = dp(8)
+                lp.width = w
+                lp.x = (b.centerX() - w / 2).coerceIn(0, (sw - w).coerceAtLeast(0))
+                lp.y = (b.top - pad).coerceIn(0, (sh - dp(24)).coerceAtLeast(0))
+                v.minHeight = b.height() + 2 * pad
+                v.maxWidth = w
+                v.text = text
+                v.alpha = 1f
                 v.visibility = View.VISIBLE
                 wm.updateViewLayout(v, lp)
-                main.removeCallbacks(hideTr); main.postDelayed(hideTr, 7000)
             } catch (e: Exception) { /* нет разрешения «поверх других приложений» */ }
         }
     }
+
+    /** Жёлтым подсвечивается слово, которое сейчас произносит синтезатор. */
+    private fun highlight(start: Int, end: Int) {
+        val v = trView ?: return
+        if (trText.isEmpty()) return
+        if (start < 0 || end <= start || end > trText.length || !prefs.getBoolean("ovhl", true)) {
+            v.text = trText; return
+        }
+        val sp = SpannableString(trText)
+        sp.setSpan(ForegroundColorSpan(Color.rgb(255, 214, 0)), start, end, Spannable.SPAN_EXCLUSIVE_EXCLUSIVE)
+        v.text = sp
+    }
+
+    private fun hideOverlay() { trView?.visibility = View.GONE; trText = "" }
 
     // ---- плавающая панель: пауза, выбор области, стоп ----
     private fun addPanel() {
@@ -336,7 +416,6 @@ class SubtitleService : Service() {
 
     override fun onDestroy() {
         running = false
-        main.removeCallbacks(hideTr)
         if (::wm.isInitialized) {
             try { panel?.let { wm.removeView(it) } } catch (_: Exception) {}
             try { picker?.let { wm.removeView(it) } } catch (_: Exception) {}
