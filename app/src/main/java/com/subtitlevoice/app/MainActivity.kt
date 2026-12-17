@@ -24,6 +24,9 @@ import android.widget.AdapterView
 import android.widget.ArrayAdapter
 import android.widget.Button
 import android.widget.CheckBox
+import android.widget.EditText
+import android.widget.RadioButton
+import android.widget.RadioGroup
 import android.widget.LinearLayout
 import android.widget.HorizontalScrollView
 import android.widget.ScrollView
@@ -49,6 +52,10 @@ class MainActivity : ComponentActivity() {
     private var tts: TextToSpeech? = null
     private var voiceNames: List<String> = emptyList()
     private var refreshing = false
+    private lateinit var areaSp: Spinner
+    private lateinit var modeGroup: RadioGroup
+    private var areaList = mutableListOf<Areas.Area>()
+    private var areaRefreshing = false
 
     private val projLauncher = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { r ->
         val data = r.data
@@ -242,7 +249,7 @@ class MainActivity : ComponentActivity() {
         // закладки
         val tabRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
         val labels = listOf("🏠 " + getString(R.string.sec_actions), "🌐 " + getString(R.string.sec_lang),
-            "🔊 " + getString(R.string.sec_options), "🖼 " + getString(R.string.sec_area), "🔄")
+            "🔊 " + getString(R.string.sec_options), "🎬 " + getString(R.string.sec_subs), "🖼 " + getString(R.string.sec_area), "🔄")
         for (i in labels.indices) {
             val t = TextView(this).apply {
                 text = labels[i]; textSize = 15f; setTypeface(null, Typeface.BOLD); gravity = Gravity.CENTER
@@ -254,7 +261,7 @@ class MainActivity : ComponentActivity() {
         }
         root.addView(HorizontalScrollView(this).apply { isHorizontalScrollBarEnabled = false; addView(tabRow) }, lp(14))
         root.addView(View(this).apply { setBackgroundColor(Color.rgb(235, 170, 0)) }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(3)))
-        for (i in 0 until 5) {
+        for (i in labels.indices) {
             val pg = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
             pages.add(pg); root.addView(pg)
         }
@@ -305,7 +312,6 @@ class MainActivity : ComponentActivity() {
         check(opt, R.string.ocr2_cb, "ocr2", false, R.string.h_ocr2)
         check(opt, R.string.ov_tr_cb, "ovtr", true, R.string.h_ovtr)
         check(opt, R.string.ov_hl_cb, "ovhl", true, R.string.h_ovhl)
-        seek(opt, R.string.ov_font_lbl, "ovfont", 50, 250, 100, 5, R.string.h_ovfont)
         check(opt, R.string.interrupt_cb, "interrupt", true, R.string.h_interrupt)
         opt.addView(label(getString(R.string.sec_voice) + ": " + getString(R.string.voice_lbl).removeSuffix(":")))
         voiceSp = Spinner(this); opt.addView(voiceSp); hint(opt, getString(R.string.h_voice))
@@ -322,7 +328,7 @@ class MainActivity : ComponentActivity() {
         tts = TextToSpeech(this) { st -> if (st == TextToSpeech.SUCCESS) runOnUiThread { refreshVoices() } }
 
         // область и распознавание
-        val area = card(pages[3], getString(R.string.sec_area))
+        val area = card(pages[4], getString(R.string.sec_area))
         regionTv = TextView(this).apply { textSize = 15f; setTextColor(cText); setTypeface(null, Typeface.BOLD) }
         area.addView(regionTv)
         hint(area, getString(R.string.h_area))
@@ -340,14 +346,14 @@ class MainActivity : ComponentActivity() {
         }
         topSb.setOnSeekBarChangeListener(upd); hSb.setOnSeekBarChangeListener(upd); updateRegionInfo()
         bigButton(area, getString(R.string.region_reset), cNavy, null) {
-            prefs.edit().putInt("rl", -1).putInt("rt", -1).putInt("rr", -1).putInt("rb", -1).apply(); updateRegionInfo()
+            Areas.setRect(this, prefs, -1, -1, -1, -1); updateRegionInfo()
         }
         seek(area, R.string.interval_lbl, "interval", 200, 2000, 700, 100, R.string.h_interval)
         seek(area, R.string.stable_lbl, "stable", 1, 4, 2, 1, R.string.h_stable)
         seek(area, R.string.sim_lbl, "sim", 50, 95, 80, 5, R.string.h_sim)
 
         // журнал, обновление, примечание
-        val more = card(pages[4], "📜 ")
+        val more = card(pages[5], "📜 ")
         bigButton(more, getString(R.string.journal_btn), cNavy, getString(R.string.h_journal)) {
             val txt = if (LogStore.items.isEmpty()) getString(R.string.journal_empty) else LogStore.items.reversed().joinToString("\n\n")
             AlertDialog.Builder(this).setTitle(getString(R.string.journal_btn)).setMessage(txt)
@@ -360,11 +366,111 @@ class MainActivity : ComponentActivity() {
         more.addView(updStatus)
         hint(more, getString(R.string.note))
 
-        selectTab(prefs.getInt("tab", 0).coerceIn(0, 4))
+        buildSubsPage(pages[3])
+        selectTab(prefs.getInt("tab", 0).coerceIn(0, labels.size - 1))
         setContentView(ScrollView(this).apply {
             background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, intArrayOf(Color.rgb(205, 232, 252), Color.rgb(236, 247, 255), Color.WHITE))
             addView(root)
         })
+    }
+
+    // ---- закладка «Субтитры»: области, режимы озвучки, размер шрифта, отставание ----
+    private fun smallButton(text: String, color: Int, onClick: () -> Unit) = Button(this).apply {
+        this.text = text; isAllCaps = false; setTextColor(Color.WHITE); textSize = 14f
+        setTypeface(Typeface.create(Typeface.DEFAULT, Typeface.BOLD))
+        background = RippleDrawable(ColorStateList.valueOf(Color.argb(90, 255, 255, 255)), glossy(color, 14), null)
+        stateListAnimator = null; setOnClickListener { onClick() }
+    }
+
+    private fun refreshAreas() {
+        areaRefreshing = true
+        areaList = Areas.ensure(this, prefs)
+        val idx = Areas.index(prefs, areaList.size)
+        areaSp.adapter = ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item, areaList.map { it.name })
+        areaSp.setSelection(idx)
+        refreshModes()
+        areaRefreshing = false
+    }
+
+    private fun refreshModes() {
+        val idx = Areas.index(prefs, areaList.size)
+        val m = areaList.getOrNull(idx)?.mode ?: Areas.DEFAULT_MODE
+        for (k in 0 until modeGroup.childCount) {
+            val rb = modeGroup.getChildAt(k) as RadioButton
+            rb.isChecked = rb.tag == m
+        }
+    }
+
+    private fun buildSubsPage(page: LinearLayout) {
+        val c = card(page, getString(R.string.sec_subs))
+        hint(c, getString(R.string.subs_hint))
+        c.addView(label(getString(R.string.areas_saved)))
+        areaSp = Spinner(this); c.addView(areaSp)
+        val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        val wl = { LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f).apply { rightMargin = dp(4) } }
+        row.addView(smallButton("➕ " + getString(R.string.area_add), cGreen) {
+            val list = Areas.ensure(this, prefs)
+            val cur = list[Areas.index(prefs, list.size)]
+            list.add(Areas.Area(Areas.nextName(this, list), cur.l, cur.t, cur.r, cur.b, cur.mode))
+            Areas.save(prefs, list); Areas.apply(prefs, list, list.size - 1)
+            refreshAreas(); Toast.makeText(this, getString(R.string.area_added), Toast.LENGTH_LONG).show()
+        }, wl())
+        row.addView(smallButton("✏ " + getString(R.string.area_rename), cPrimary) {
+            val list = Areas.ensure(this, prefs); val i = Areas.index(prefs, list.size)
+            val et = EditText(this).apply { setText(list[i].name); setSelectAllOnFocus(true) }
+            AlertDialog.Builder(this).setTitle(getString(R.string.area_rename)).setView(et)
+                .setPositiveButton(getString(R.string.ok_btn)) { _, _ ->
+                    val n = et.text.toString().trim().take(60)
+                    if (n.isNotEmpty()) { list[i].name = n; Areas.save(prefs, list); refreshAreas() }
+                }.setNegativeButton(getString(R.string.cancel_btn), null).show()
+        }, wl())
+        row.addView(smallButton("🗑 " + getString(R.string.area_delete), cRed) {
+            val list = Areas.ensure(this, prefs); val i = Areas.index(prefs, list.size)
+            if (list.size <= 1) Toast.makeText(this, getString(R.string.area_keep_one), Toast.LENGTH_LONG).show()
+            else AlertDialog.Builder(this).setMessage(getString(R.string.area_delete_q, list[i].name))
+                .setPositiveButton(getString(R.string.ok_btn)) { _, _ ->
+                    list.removeAt(i); Areas.save(prefs, list); Areas.apply(prefs, list, (i - 1).coerceAtLeast(0)); refreshAreas()
+                }.setNegativeButton(getString(R.string.cancel_btn), null).show()
+        }, wl())
+        c.addView(row, lp(8))
+        c.addView(smallButton("🎯 " + getString(R.string.area_repick), cOrange) {
+            AlertDialog.Builder(this).setMessage(getString(R.string.area_hint)).setPositiveButton(getString(R.string.close_btn), null).show()
+        }, lp(6))
+        onSelected(areaSp) { pos ->
+            if (!areaRefreshing && pos != Areas.index(prefs, areaList.size)) { Areas.apply(prefs, areaList, pos); refreshModes() }
+        }
+
+        c.addView(label(getString(R.string.mode_title)))
+        modeGroup = RadioGroup(this).apply { orientation = RadioGroup.VERTICAL }
+        for (m in Areas.MODES) {
+            modeGroup.addView(RadioButton(this).apply {
+                id = View.generateViewId(); tag = m; text = getString(Areas.modeRes(m)); textSize = 15f; setTextColor(cText)
+            })
+        }
+        modeGroup.setOnCheckedChangeListener { g, id ->
+            if (areaRefreshing) return@setOnCheckedChangeListener
+            val rb = g.findViewById<RadioButton>(id) ?: return@setOnCheckedChangeListener
+            val m = rb.tag as? String ?: return@setOnCheckedChangeListener
+            Areas.setMode(this, prefs, m)
+            areaList = Areas.load(prefs)
+        }
+        c.addView(modeGroup)
+        hint(c, getString(R.string.mode_hint))
+
+        val f = card(page, getString(R.string.sec_font))
+        seek(f, R.string.ov_font_lbl, "ovfont", 50, 250, 100, 5, R.string.h_ovfont)
+
+        val lg = card(page, getString(R.string.lag_section))
+        hint(lg, getString(R.string.lag_hint))
+        lg.addView(label(getString(R.string.lag_action_lbl)))
+        val keys = listOf("ask", "faster", "pause", "none")
+        val names = listOf(R.string.lag_ask, R.string.lag_faster_auto, R.string.lag_pause_auto, R.string.lag_none).map { getString(it) }
+        val lsp = Spinner(this)
+        lsp.adapter = ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item, names)
+        lsp.setSelection(keys.indexOf(prefs.getString("lag", "ask")).coerceAtLeast(0))
+        onSelected(lsp) { pos -> prefs.edit().putString("lag", keys[pos]).apply() }
+        lg.addView(lsp)
+        refreshAreas()
     }
 
     private fun beginCapture(m: String) {
@@ -382,7 +488,7 @@ class MainActivity : ComponentActivity() {
         projLauncher.launch(mpm.createScreenCaptureIntent())
     }
 
-    override fun onResume() { super.onResume(); if (::regionTv.isInitialized) updateRegionInfo() }
+    override fun onResume() { super.onResume(); if (::regionTv.isInitialized) updateRegionInfo(); if (::areaSp.isInitialized) refreshAreas() }
 
     override fun onDestroy() {
         try { tts?.shutdown() } catch (_: Exception) {}

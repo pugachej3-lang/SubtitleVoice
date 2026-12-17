@@ -17,6 +17,7 @@ import android.graphics.PixelFormat
 import android.graphics.Rect
 import android.hardware.display.DisplayManager
 import android.hardware.display.VirtualDisplay
+import android.media.AudioManager
 import android.media.ImageReader
 import android.media.projection.MediaProjection
 import android.media.projection.MediaProjectionManager
@@ -33,6 +34,7 @@ import android.text.SpannableString
 import android.text.style.ForegroundColorSpan
 import android.util.TypedValue
 import android.view.Gravity
+import android.view.KeyEvent
 import android.view.MotionEvent
 import android.view.View
 import android.view.WindowManager
@@ -81,6 +83,27 @@ class SubtitleService : Service() {
     private var trText = ""
     private var emptyCount = 0
     private var uttN = 0
+    private var ttsA: TextToSpeech? = null          // голос языка оригинала (режимы «оригинал, затем перевод»)
+    private var ttsAReady = false
+    private var ocrCode = "en"
+    private var speakCode = "ru"
+    private class Item(val text: String, val orig: Boolean, val plate: String?, val below: Boolean)
+    private val q = ArrayDeque<Item>()
+    private var cur: Item? = null
+    private var curId = ""
+    private var curStart = 0L
+    @Volatile private var textGone = false
+    private var chip: TextView? = null
+    private var chipLp: WindowManager.LayoutParams? = null
+    private var menuView: LinearLayout? = null
+    private var offerView: LinearLayout? = null
+    private var pickNew = false
+    private var panelLp: WindowManager.LayoutParams? = null
+    private var lagSince = 0L
+    private var lagCool = 0L
+    private var videoPaused = false
+    private var pausedAt = 0L
+    private var drainedSince = 0L
 
     private fun toast(t: String) = main.post { Toast.makeText(applicationContext, t, Toast.LENGTH_LONG).show() }
     private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
@@ -108,33 +131,12 @@ class SubtitleService : Service() {
         thread = HandlerThread("ocr").also { it.start() }
         worker = Handler(thread!!.looper)
 
-        tts = TextToSpeech(this) { st ->
-            if (st == TextToSpeech.SUCCESS) {
-                val t = tts
-                val tag = LANGS.firstOrNull { it.code == speakCode }?.tag ?: speakCode
-                val r = t?.setLanguage(Locale.forLanguageTag(tag))
-                if (r == TextToSpeech.LANG_MISSING_DATA || r == TextToSpeech.LANG_NOT_SUPPORTED)
-                    toast(getString(R.string.tts_missing, speakCode))
-                val vn = prefs.getString("voice", "") ?: ""
-                if (vn.isNotEmpty() && t != null) {
-                    val vo = t.voices?.firstOrNull { it.name == vn }
-                    if (vo != null) t.setVoice(vo)
-                }
-                t?.setSpeechRate(prefs.getInt("rate", 100) / 100f)
-                t?.setPitch(prefs.getInt("pitch", 100) / 100f)
-                t?.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
-                    override fun onStart(id: String?) {}
-                    override fun onDone(id: String?) { if (id == "sv$uttN") main.post { highlight(-1, -1) } }
-                    @Deprecated("Deprecated in Java") override fun onError(id: String?) {}
-                    override fun onRangeStart(id: String?, start: Int, end: Int, frame: Int) {
-                        if (id == "sv$uttN") main.post { highlight(start, end) }
-                    }
-                })
-                ttsReady = true
-            } else toast(getString(R.string.tts_fail))
-        }
+        ocrCode = ocr.code
+        this.speakCode = speakCode
+        tts = makeTts(speakCode, true) { ttsReady = true }
+        if (ocr.code != speakCode) ttsA = makeTts(ocr.code, false) { ttsAReady = true } else ttsA = null
         if (wantTr) setupTranslator(ocr.code, ttsLang)
-        main.post { addPanel() }
+        main.post { addPanel(); addChip(); lagLoop() }
 
         worker!!.post {
             try {
@@ -153,6 +155,36 @@ class SubtitleService : Service() {
             }
         }
         return START_NOT_STICKY
+    }
+
+    private fun makeTts(code: String, useVoice: Boolean, ready: () -> Unit): TextToSpeech {
+        val holder = arrayOfNulls<TextToSpeech>(1)
+        holder[0] = TextToSpeech(this) { st ->
+            val t = holder[0]
+            if (st == TextToSpeech.SUCCESS && t != null) {
+                val tag = LANGS.firstOrNull { it.code == code }?.tag ?: code
+                val r = t.setLanguage(Locale.forLanguageTag(tag))
+                if (r == TextToSpeech.LANG_MISSING_DATA || r == TextToSpeech.LANG_NOT_SUPPORTED)
+                    toast(getString(R.string.tts_missing, code))
+                val vn = prefs.getString("voice", "") ?: ""
+                if (useVoice && vn.isNotEmpty()) {
+                    val vo = t.voices?.firstOrNull { it.name == vn }
+                    if (vo != null) t.setVoice(vo)
+                }
+                t.setSpeechRate(prefs.getInt("rate", 100) / 100f)
+                t.setPitch(prefs.getInt("pitch", 100) / 100f)
+                t.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
+                    override fun onStart(id: String?) {}
+                    override fun onDone(id: String?) { main.post { utteranceDone(id) } }
+                    @Deprecated("Deprecated in Java") override fun onError(id: String?) { main.post { utteranceDone(id) } }
+                    override fun onRangeStart(id: String?, start: Int, end: Int, frame: Int) {
+                        if (id == curId) main.post { if (id == curId) highlight(start, end) }
+                    }
+                })
+                ready()
+            } else toast(getString(R.string.tts_fail))
+        }
+        return holder[0]!!
     }
 
     private fun startFg() {
@@ -234,10 +266,13 @@ class SubtitleService : Service() {
         val text = (api.getUTF8Text() ?: "").replace(Regex("\\s+"), " ").trim()
         if (text.length < 3 || text.count { it.isLetter() } * 2 < text.length) {
             cand = ""; candCount = 0
-            if (++emptyCount >= 2) { emptyCount = 0; last = ""; main.post { hideOverlay() } }
+            if (++emptyCount >= 2) {
+                emptyCount = 0; last = ""; textGone = true
+                main.post { if (cur == null && q.isEmpty()) hideOverlay() }
+            }
             return
         }
-        emptyCount = 0
+        emptyCount = 0; textGone = false
         val sim = prefs.getInt("sim", 80) / 100.0
         if (dice(text, last) > sim) return
         if (dice(text, cand) > 0.8) candCount++ else { cand = text; candCount = 1 }
@@ -277,32 +312,273 @@ class SubtitleService : Service() {
         return 2.0 * common / (a.length - 1 + b.length - 1)
     }
 
+    private fun curMode() = prefs.getString("submode", Areas.DEFAULT_MODE) ?: Areas.DEFAULT_MODE
+
+    private fun splitUnits(src: String, mode: String): List<String> {
+        fun sents() = src.split(Regex("(?<=[.!?…])\\s+")).map { it.trim() }.filter { it.isNotEmpty() }
+        return when (mode) {
+            "sent" -> sents()
+            "phrase" -> src.split(Regex("(?<=[,;:.!?…])\\s+|\\s+[—–-]\\s+")).map { it.trim() }.filter { it.isNotEmpty() }
+            else -> {
+                val w = Regex("[\\p{L}\\p{N}]+(?:['’\\-][\\p{L}\\p{N}]+)*").findAll(src).map { it.value }.toList()
+                if (w.size > 40) sents() else w
+            }
+        }
+    }
+
     private fun say(text: String) {
+        val mode = curMode()
         val t = translator
-        if (t != null && translatorReady) {
-            t.translate(text).addOnSuccessListener { done(text, it) }.addOnFailureListener { done(text, text) }
-        } else done(text, text)
+        if (t == null || !translatorReady || mode == "orig") { done(text, null, mode, null, null); return }
+        if (mode == "word" || mode == "phrase" || mode == "sent") {
+            val units = splitUnits(text, mode).take(60)
+            if (units.isEmpty()) { done(text, null, mode, null, null); return }
+            val res = arrayOfNulls<String>(units.size)
+            val left = java.util.concurrent.atomic.AtomicInteger(units.size)
+            units.forEachIndexed { i, u ->
+                t.translate(u).addOnSuccessListener { res[i] = it }.addOnFailureListener { res[i] = u }
+                    .addOnCompleteListener { if (left.decrementAndGet() == 0) done(text, null, mode, units, res.map { it ?: "" }) }
+            }
+        } else {
+            t.translate(text).addOnSuccessListener { done(text, it, mode, null, null) }.addOnFailureListener { done(text, null, mode, null, null) }
+        }
     }
 
-    private fun done(orig: String, out: String) {
-        LogStore.add(if (orig == out) orig else "$orig\n→ $out")
+    /** Строит очередь озвучки для выбранного режима: что произнести, каким голосом и что показать на плашке. */
+    private fun done(orig: String, tr: String?, mode: String, units: List<String>?, trUnits: List<String>?) {
+        val ovOn = prefs.getBoolean("ovtr", true)
+        val hl = prefs.getBoolean("ovhl", true)
+        val items = mutableListOf<Item>()
+        val hasTr = tr != null && tr != orig
+        if (units != null && trUnits != null) {
+            LogStore.add(orig + "\n→ " + trUnits.joinToString(" "))
+            for (i in units.indices) {
+                items.add(Item(units[i], true, if (ovOn) units[i] else null, true))
+                if (trUnits[i].isNotBlank()) items.add(Item(trUnits[i], false, if (ovOn) trUnits[i] else null, true))
+            }
+        } else if (!hasTr) {
+            LogStore.add(orig)
+            items.add(Item(orig, true, if (ovOn && hl) orig else null, false))
+        } else {
+            LogStore.add("$orig\n→ $tr")
+            when (mode) {
+                "keep" -> items.add(Item(tr!!, false, if (ovOn) tr else null, true))
+                "all" -> { items.add(Item(orig, true, if (ovOn) orig else null, true)); items.add(Item(tr!!, false, if (ovOn) tr else null, true)) }
+                else -> items.add(Item(tr!!, false, if (ovOn) tr else null, false))
+            }
+        }
         dot?.flash()
-        if (prefs.getBoolean("ovtr", true) && orig != out) showTranslation(out)
-        speak(out)
+        main.post { enqueue(items) }
     }
 
-    private fun speak(text: String) {
-        if (!ttsReady) return
-        val b = Bundle().apply { putFloat(TextToSpeech.Engine.KEY_PARAM_VOLUME, prefs.getInt("vol", 100) / 100f) }
-        val mode = if (prefs.getBoolean("interrupt", true)) TextToSpeech.QUEUE_FLUSH else TextToSpeech.QUEUE_ADD
-        uttN++
-        tts?.speak(text, mode, b, "sv$uttN")
+    // ---- очередь озвучки: свой порядок, чтобы читать оригинал и перевод разными голосами ----
+    private fun engine(orig: Boolean): TextToSpeech? =
+        if (orig && ttsA != null) (if (ttsAReady) ttsA else null) else (if (ttsReady) tts else null)
+
+    private fun enqueue(items: List<Item>) {
+        if (prefs.getBoolean("interrupt", true)) {
+            q.clear()
+            if (cur != null) { try { tts?.stop(); ttsA?.stop() } catch (_: Exception) {}; cur = null; curId = "" }
+        }
+        q.addAll(items)
+        if (cur == null) playNext()
+    }
+
+    private fun playNext() {
+        if (!running || paused) return
+        while (true) {
+            val item = q.removeFirstOrNull()
+            if (item == null) {
+                cur = null; curId = ""
+                if (textGone) hideOverlay()
+                return
+            }
+            val e = engine(item.orig) ?: continue
+            cur = item; uttN++; curId = "sv$uttN"; curStart = System.currentTimeMillis()
+            if (item.plate != null) showTranslation(item.plate, item.below) else trText = ""
+            val b = Bundle().apply { putFloat(TextToSpeech.Engine.KEY_PARAM_VOLUME, prefs.getInt("vol", 100) / 100f) }
+            e.speak(item.text, TextToSpeech.QUEUE_FLUSH, b, curId)
+            return
+        }
+    }
+
+    private fun utteranceDone(id: String?) {
+        if (id != curId) return
+        cur = null; curId = ""
+        highlight(-1, -1)
+        playNext()
+    }
+
+    private fun backlog() = q.size + (if (cur != null) 1 else 0)
+
+    // ---- быстрые меню поверх экрана: режимы озвучки и области ----
+    private fun closeMenu() { try { menuView?.let { wm.removeView(it) } } catch (_: Exception) {}; menuView = null }
+
+    private fun showMenu(entries: List<Pair<String, () -> Unit>>, x: Int, y: Int, checked: Int) {
+        closeMenu()
+        val col = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setBackgroundColor(Color.argb(235, 20, 40, 28)); setPadding(dp(2), dp(2), dp(2), dp(2)) }
+        entries.forEachIndexed { i, e ->
+            col.addView(TextView(this).apply {
+                text = (if (i == checked) "✔ " else "    ") + e.first
+                textSize = 14f; setTextColor(if (i == checked) Color.rgb(255, 214, 0) else Color.WHITE)
+                setPadding(dp(12), dp(9), dp(12), dp(9)); maxWidth = (sw * 0.9f).toInt()
+                setOnClickListener { closeMenu(); e.second() }
+            })
+        }
+        val lp = WindowManager.LayoutParams(WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.WRAP_CONTENT, overlayType(),
+            WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS, PixelFormat.TRANSLUCENT)
+        lp.gravity = Gravity.TOP or Gravity.START
+        lp.x = x.coerceAtLeast(0); lp.y = y.coerceAtLeast(0)
+        try { wm.addView(col, lp); menuView = col } catch (_: Exception) { return }
+        main.postDelayed({ if (menuView === col) closeMenu() }, 10000)
+    }
+
+    private fun chipText(): String {
+        val mode = curMode()
+        val trOn = translator != null && mode != "orig"
+        val l1 = if (trOn) getString(R.string.chip_tr_on, speakCode) else getString(R.string.chip_tr_off)
+        return l1 + "\n▾ " + getString(Areas.modeRes(mode))
+    }
+
+    private fun updateChip() { chip?.text = chipText() }
+
+    private fun addChip() {
+        try {
+            val tv = TextView(this).apply {
+                textSize = 12f; setTextColor(Color.WHITE); setBackgroundColor(Color.argb(215, 20, 40, 28))
+                setPadding(dp(10), dp(6), dp(10), dp(6)); maxWidth = (sw * 0.78f).toInt()
+                setTypeface(null, android.graphics.Typeface.BOLD)
+                setOnClickListener { toggleModeMenu() }
+            }
+            val lp = WindowManager.LayoutParams(WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.WRAP_CONTENT, overlayType(),
+                WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS, PixelFormat.TRANSLUCENT)
+            lp.gravity = Gravity.TOP or Gravity.START; lp.x = dp(8); lp.y = dp(36)
+            tv.text = chipText()
+            wm.addView(tv, lp); chip = tv; chipLp = lp
+        } catch (_: Exception) {}
+    }
+
+    private fun toggleModeMenu() {
+        if (menuView != null) { closeMenu(); return }
+        val cur = Areas.MODES.indexOf(curMode())
+        val entries = Areas.MODES.map { m -> getString(Areas.modeRes(m)) to { setMode(m) } }
+        val lp = chipLp
+        showMenu(entries, lp?.x ?: dp(8), (lp?.y ?: dp(36)) + (chip?.height ?: dp(40)) + dp(2), cur)
+    }
+
+    private fun setMode(m: String) {
+        Areas.setMode(this, prefs, m)
+        last = ""; cand = ""
+        updateChip()
+    }
+
+    private fun showAreaMenu() {
+        if (menuView != null) { closeMenu(); return }
+        val list = Areas.ensure(this, prefs)
+        val idx = Areas.index(prefs, list.size)
+        val entries = list.mapIndexed { i, a -> a.name to { selectArea(i) } }.toMutableList()
+        entries.add(getString(R.string.area_menu_new) to { startPicker(true) })
+        showMenu(entries, (sw * 0.15f).toInt(), (panelLp?.y ?: sh / 4), idx)
+    }
+
+    private fun selectArea(i: Int) {
+        val list = Areas.ensure(this, prefs)
+        Areas.apply(prefs, list, i)
+        last = ""; cand = ""
+        updateChip()
+        toast(getString(R.string.area_selected, list[i.coerceIn(0, list.size - 1)].name))
+    }
+
+    // ---- отставание озвучки от субтитров ----
+    private fun lagLoop() {
+        if (!running) return
+        try { lagCheck() } catch (_: Exception) {}
+        main.postDelayed({ lagLoop() }, 500)
+    }
+
+    private fun mediaKey(code: Int) {
+        try {
+            val am = getSystemService(Context.AUDIO_SERVICE) as AudioManager
+            am.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, code))
+            am.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_UP, code))
+        } catch (_: Exception) {}
+    }
+
+    private fun lagCheck() {
+        val now = System.currentTimeMillis()
+        // зависшая фраза (синтезатор не сообщил об окончании)
+        if (cur != null && now - curStart > 25000) { cur = null; curId = ""; playNext() }
+        val bl = backlog()
+        if (videoPaused) {
+            if (bl == 0) { if (drainedSince == 0L) drainedSince = now } else drainedSince = 0L
+            if ((drainedSince != 0L && now - drainedSince >= 1500) || now - pausedAt > 90000) resumeVideo()
+            return
+        }
+        if (bl >= 3) {
+            if (lagSince == 0L) lagSince = now
+            if (now - lagSince >= 2500 && now > lagCool) { lagSince = 0L; onLag() }
+        } else {
+            lagSince = 0L
+            if (bl <= 1) hideOffer()
+        }
+    }
+
+    private fun onLag() {
+        val act = prefs.getString("lag", "ask") ?: "ask"
+        if (act == "none") return
+        if (act == "faster") {
+            if (prefs.getInt("rate", 100) < 250) { faster(15); lagCool = System.currentTimeMillis() + 8000 } else pauseVideo()
+        } else if (act == "pause") pauseVideo()
+        else {
+            showOffer(getString(R.string.lag_title), listOf(
+                getString(R.string.lag_faster) to { faster(25); hideOffer() },
+                getString(R.string.lag_pause) to { hideOffer(); pauseVideo() },
+                getString(R.string.lag_dismiss) to { hideOffer() }))
+            lagCool = System.currentTimeMillis() + 45000
+        }
+    }
+
+    private fun faster(step: Int) {
+        val v = (prefs.getInt("rate", 100) + step).coerceAtMost(250)
+        prefs.edit().putInt("rate", v).apply()
+        tts?.setSpeechRate(v / 100f); ttsA?.setSpeechRate(v / 100f)
+    }
+
+    private fun pauseVideo() {
+        mediaKey(KeyEvent.KEYCODE_MEDIA_PAUSE)
+        videoPaused = true; pausedAt = System.currentTimeMillis(); drainedSince = 0L; lagSince = 0L
+        showOffer(getString(R.string.lag_paused_msg), listOf(getString(R.string.lag_resume) to { resumeVideo() }))
+    }
+
+    private fun resumeVideo() {
+        if (!videoPaused) return
+        videoPaused = false; drainedSince = 0L; lagCool = System.currentTimeMillis() + 10000
+        mediaKey(KeyEvent.KEYCODE_MEDIA_PLAY)
+        hideOffer()
+    }
+
+    private fun hideOffer() { try { offerView?.let { wm.removeView(it) } } catch (_: Exception) {}; offerView = null }
+
+    private fun showOffer(title: String, buttons: List<Pair<String, () -> Unit>>) {
+        hideOffer()
+        try {
+            val col = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setBackgroundColor(Color.argb(235, 74, 42, 20)); setPadding(dp(8), dp(8), dp(8), dp(8)) }
+            col.addView(TextView(this).apply { text = title; textSize = 14f; setTextColor(Color.rgb(255, 179, 90)); setTypeface(null, android.graphics.Typeface.BOLD); setPadding(dp(4), 0, dp(4), dp(6)) })
+            for (b in buttons) col.addView(TextView(this).apply {
+                text = b.first; textSize = 14f; setTextColor(Color.rgb(255, 214, 0)); setBackgroundColor(Color.rgb(122, 63, 26))
+                setPadding(dp(12), dp(10), dp(12), dp(10)); setOnClickListener { b.second() }
+            }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = dp(4) })
+            val lp = WindowManager.LayoutParams((sw * 0.8f).toInt(), WindowManager.LayoutParams.WRAP_CONTENT, overlayType(),
+                WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS, PixelFormat.TRANSLUCENT)
+            lp.gravity = Gravity.TOP or Gravity.START; lp.x = (sw * 0.1f).toInt(); lp.y = dp(120)
+            wm.addView(col, lp); offerView = col
+        } catch (_: Exception) {}
     }
 
     // ---- перевод на экране: чёрная плашка поверх оригинала, белый текст, жёлтое озвучиваемое слово ----
     private fun overlayType() = WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY
 
-    private fun showTranslation(text: String) {
+    private fun showTranslation(text: String, below: Boolean = false) {
         val box = curBox
         val lineH = curLineH
         main.post {
@@ -332,8 +608,11 @@ class SubtitleService : Service() {
                 val lp = v.layoutParams as WindowManager.LayoutParams
                 lp.width = w
                 lp.x = (b.centerX() - w / 2).coerceIn(0, (sw - w).coerceAtLeast(0))
-                lp.y = (b.top - pad).coerceIn(0, (sh - dp(24)).coerceAtLeast(0))
-                v.minHeight = b.height() + 2 * pad
+                val est = b.height() + 2 * pad
+                lp.y = if (below) {
+                    (if (b.bottom + est + pad <= sh) b.bottom + pad / 2 else b.top - est - pad).coerceIn(0, (sh - dp(24)).coerceAtLeast(0))
+                } else (b.top - pad).coerceIn(0, (sh - dp(24)).coerceAtLeast(0))
+                v.minHeight = est
                 v.maxWidth = w
                 v.text = text
                 v.alpha = 1f
@@ -383,23 +662,31 @@ class SubtitleService : Service() {
                 paused = !paused
                 dot?.setBase(if (paused) DOT_ORANGE else DOT_GREEN)
                 b.text = if (paused) "▶" else "⏸"
-                if (paused) tts?.stop()
+                if (paused) { q.clear(); cur = null; curId = ""; try { tts?.stop(); ttsA?.stop() } catch (_: Exception) {} }
                 toast(getString(if (paused) R.string.paused_msg else R.string.resumed_msg))
             })
-            col.addView(btn("⛶") { startPicker() })
+            col.addView(btn("📍") { showAreaMenu() })
+            col.addView(btn("⛶") { startPicker(false) })
             col.addView(btn("✕") { stopSelf() })
-            wm.addView(col, lp); panel = col
+            wm.addView(col, lp); panel = col; panelLp = lp
         } catch (e: Exception) { toast(getString(R.string.overlay_perm)) }
     }
 
-    private fun startPicker() {
+    private fun startPicker(newArea: Boolean) {
         if (picker != null) return
+        pickNew = newArea
         picking = true
         panel?.visibility = View.GONE
         trView?.visibility = View.GONE
         val pv = PickerView(this, getString(R.string.region_pick_hint)) { rect ->
             if (rect != null) {
-                prefs.edit().putInt("rl", rect.left).putInt("rt", rect.top).putInt("rr", rect.right).putInt("rb", rect.bottom).apply()
+                if (pickNew) {
+                    val list = Areas.ensure(this, prefs)
+                    list.add(Areas.Area(Areas.nextName(this, list), rect.left, rect.top, rect.right, rect.bottom, curMode()))
+                    Areas.save(prefs, list)
+                    Areas.apply(prefs, list, list.size - 1)
+                } else Areas.setRect(this, prefs, rect.left, rect.top, rect.right, rect.bottom)
+                updateChip()
                 last = ""; cand = ""
                 toast(getString(R.string.region_done))
             }
@@ -420,6 +707,8 @@ class SubtitleService : Service() {
             try { panel?.let { wm.removeView(it) } } catch (_: Exception) {}
             try { picker?.let { wm.removeView(it) } } catch (_: Exception) {}
             try { trView?.let { wm.removeView(it) } } catch (_: Exception) {}
+            try { chip?.let { wm.removeView(it) } } catch (_: Exception) {}
+            closeMenu(); hideOffer()
             dot?.remove()
         }
         try { display?.release() } catch (_: Exception) {}
@@ -427,6 +716,7 @@ class SubtitleService : Service() {
         try { projection?.stop() } catch (_: Exception) {}
         try { tess?.recycle() } catch (_: Exception) {}
         try { tts?.stop(); tts?.shutdown() } catch (_: Exception) {}
+        try { ttsA?.stop(); ttsA?.shutdown() } catch (_: Exception) {}
         try { translator?.close() } catch (_: Exception) {}
         thread?.quitSafely()
         super.onDestroy()
