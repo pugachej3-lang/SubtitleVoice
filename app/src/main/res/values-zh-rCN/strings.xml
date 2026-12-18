@@ -140,4 +140,15 @@
     <string name="h_ovhl">正在朗读的词会在屏幕上的译文中变成黄色。</string>
     <string name="ov_font_lbl">译文字体大小：%1$d%%</string>
     <string name="h_ovfont">数值 100 等于原字幕的大小。调大可更容易阅读。</string>
+    <string name="look_title">外观</string>
+    <string name="look_style">样式</string>
+    <string name="look_dark">深色模式</string>
+    <string name="look_apply">应用</string>
+    <string name="look_default">默认外观</string>
+    <string name="look_note">应用后将重绘界面。深色模式在夜间更护眼。</string>
+    <string name="style_banner">横幅（黄色和蓝色）</string>
+    <string name="style_ocean">海洋（浅蓝）</string>
+    <string name="style_forest">森林（绿色）</string>
+    <string name="style_violet">紫罗兰（紫色）</string>
+    <string name="style_sunset">日落（橙色）</string>
 </resources>

@@ -140,4 +140,15 @@
     <string name="h_ovhl">La palabra que se está leyendo se vuelve amarilla en la traducción de la pantalla.</string>
     <string name="ov_font_lbl">Tamaño de letra de la traducción: %1$d%%</string>
     <string name="h_ovfont">El valor 100 equivale al tamaño de los subtítulos originales. Auméntalo para leer mejor.</string>
+    <string name="look_title">Apariencia</string>
+    <string name="look_style">Estilo</string>
+    <string name="look_dark">Modo oscuro</string>
+    <string name="look_apply">Aplicar</string>
+    <string name="look_default">Apariencia predeterminada</string>
+    <string name="look_note">Al aplicar se redibuja la pantalla. El modo oscuro es más cómodo para la vista de noche.</string>
+    <string name="style_banner">Banner (amarillo y azul)</string>
+    <string name="style_ocean">Océano (azul claro)</string>
+    <string name="style_forest">Bosque (verde)</string>
+    <string name="style_violet">Violeta (morado)</string>
+    <string name="style_sunset">Atardecer (naranja)</string>
 </resources>

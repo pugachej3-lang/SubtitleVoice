@@ -140,4 +140,15 @@
     <string name="h_ovhl">Şu anda okunan kelime, ekrandaki çeviride sarı olur.</string>
     <string name="ov_font_lbl">Çeviri yazı boyutu: %1$d%%</string>
     <string name="h_ovfont">100 değeri orijinal altyazıların boyutuna eşittir. Daha rahat okumak için artırın.</string>
+    <string name="look_title">Görünüm</string>
+    <string name="look_style">Stil</string>
+    <string name="look_dark">Koyu mod</string>
+    <string name="look_apply">Uygula</string>
+    <string name="look_default">Varsayılan görünüm</string>
+    <string name="look_note">Uygulandığında ekran yeniden çizilir. Koyu mod geceleri gözlere daha rahat gelir.</string>
+    <string name="style_banner">Afiş (sarı ve mavi)</string>
+    <string name="style_ocean">Okyanus (açık mavi)</string>
+    <string name="style_forest">Orman (yeşil)</string>
+    <string name="style_violet">Menekşe (mor)</string>
+    <string name="style_sunset">Gün batımı (turuncu)</string>
 </resources>

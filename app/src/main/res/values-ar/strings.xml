@@ -140,4 +140,15 @@
     <string name="h_ovhl">تتحول الكلمة المنطوقة حالياً إلى اللون الأصفر في الترجمة على الشاشة.</string>
     <string name="ov_font_lbl">حجم خط الترجمة: %1$d%%</string>
     <string name="h_ovfont">القيمة 100 تساوي حجم الترجمات الأصلية. زِد القيمة لقراءة أسهل.</string>
+    <string name="look_title">المظهر</string>
+    <string name="look_style">النمط</string>
+    <string name="look_dark">الوضع الداكن</string>
+    <string name="look_apply">تطبيق</string>
+    <string name="look_default">المظهر الافتراضي</string>
+    <string name="look_note">تتم إعادة رسم الشاشة عند التطبيق. الوضع الداكن أريح للعين ليلاً.</string>
+    <string name="style_banner">اللافتة (أصفر وأزرق)</string>
+    <string name="style_ocean">المحيط (أزرق فاتح)</string>
+    <string name="style_forest">الغابة (أخضر)</string>
+    <string name="style_violet">البنفسج (بنفسجي)</string>
+    <string name="style_sunset">الغروب (برتقالي)</string>
 </resources>

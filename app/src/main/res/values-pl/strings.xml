@@ -140,4 +140,15 @@
     <string name="h_ovhl">Słowo wypowiadane w danej chwili robi się żółte w tłumaczeniu na ekranie.</string>
     <string name="ov_font_lbl">Rozmiar czcionki tłumaczenia: %1$d%%</string>
     <string name="h_ovfont">Wartość 100 odpowiada rozmiarowi oryginalnych napisów. Zwiększ ją, aby łatwiej czytać.</string>
+    <string name="look_title">Wygląd</string>
+    <string name="look_style">Styl</string>
+    <string name="look_dark">Tryb ciemny</string>
+    <string name="look_apply">Zastosuj</string>
+    <string name="look_default">Wygląd domyślny</string>
+    <string name="look_note">Po zastosowaniu ekran zostanie odświeżony. Tryb ciemny jest wygodniejszy dla oczu nocą.</string>
+    <string name="style_banner">Baner (żółty i niebieski)</string>
+    <string name="style_ocean">Ocean (błękitny)</string>
+    <string name="style_forest">Las (zielony)</string>
+    <string name="style_violet">Fiolet (fioletowy)</string>
+    <string name="style_sunset">Zachód słońca (pomarańczowy)</string>
 </resources>

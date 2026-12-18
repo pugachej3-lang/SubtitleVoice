@@ -140,4 +140,15 @@
     <string name="h_ovhl">지금 읽고 있는 단어가 화면의 번역에서 노란색으로 바뀝니다.</string>
     <string name="ov_font_lbl">번역 글꼴 크기: %1$d%%</string>
     <string name="h_ovfont">100은 원래 자막과 같은 크기입니다. 더 읽기 쉽게 하려면 늘리세요.</string>
+    <string name="look_title">모양</string>
+    <string name="look_style">스타일</string>
+    <string name="look_dark">다크 모드</string>
+    <string name="look_apply">적용</string>
+    <string name="look_default">기본 모양</string>
+    <string name="look_note">적용하면 화면이 다시 그려집니다. 다크 모드는 밤에 눈이 편합니다.</string>
+    <string name="style_banner">배너(노랑·파랑)</string>
+    <string name="style_ocean">오션(하늘색)</string>
+    <string name="style_forest">포레스트(초록)</string>
+    <string name="style_violet">바이올렛(보라)</string>
+    <string name="style_sunset">선셋(주황)</string>
 </resources>

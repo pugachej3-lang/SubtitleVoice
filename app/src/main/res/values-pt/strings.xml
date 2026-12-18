@@ -140,4 +140,15 @@
     <string name="h_ovhl">A palavra que está sendo falada agora fica amarela na tradução da tela.</string>
     <string name="ov_font_lbl">Tamanho da fonte da tradução: %1$d%%</string>
     <string name="h_ovfont">O valor 100 equivale ao tamanho das legendas originais. Aumente para ler melhor.</string>
+    <string name="look_title">Aparência</string>
+    <string name="look_style">Estilo</string>
+    <string name="look_dark">Modo escuro</string>
+    <string name="look_apply">Aplicar</string>
+    <string name="look_default">Aparência padrão</string>
+    <string name="look_note">A tela é redesenhada ao aplicar. O modo escuro é mais confortável para os olhos à noite.</string>
+    <string name="style_banner">Banner (amarelo e azul)</string>
+    <string name="style_ocean">Oceano (azul-claro)</string>
+    <string name="style_forest">Floresta (verde)</string>
+    <string name="style_violet">Violeta (roxo)</string>
+    <string name="style_sunset">Pôr do sol (laranja)</string>
 </resources>

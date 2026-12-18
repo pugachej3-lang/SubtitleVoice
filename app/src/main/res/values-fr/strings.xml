@@ -140,4 +140,15 @@
     <string name="h_ovhl">Le mot prononcé en ce moment devient jaune dans la traduction affichée à l\'écran.</string>
     <string name="ov_font_lbl">Taille de police de la traduction : %1$d%%</string>
     <string name="h_ovfont">La valeur 100 correspond à la taille des sous-titres d\'origine. Augmentez-la pour lire plus facilement.</string>
+    <string name="look_title">Apparence</string>
+    <string name="look_style">Style</string>
+    <string name="look_dark">Mode sombre</string>
+    <string name="look_apply">Appliquer</string>
+    <string name="look_default">Apparence par défaut</string>
+    <string name="look_note">L\'écran est redessiné à l\'application. Le mode sombre repose les yeux la nuit.</string>
+    <string name="style_banner">Bannière (jaune et bleu)</string>
+    <string name="style_ocean">Océan (bleu clair)</string>
+    <string name="style_forest">Forêt (vert)</string>
+    <string name="style_violet">Violet (mauve)</string>
+    <string name="style_sunset">Coucher de soleil (orange)</string>
 </resources>

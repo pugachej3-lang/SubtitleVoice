@@ -19,6 +19,7 @@ import android.speech.tts.TextToSpeech
 import android.speech.tts.Voice
 import android.view.Gravity
 import android.view.View
+import android.view.ViewGroup
 import android.widget.ImageView
 import android.widget.AdapterView
 import android.widget.ArrayAdapter
@@ -79,9 +80,53 @@ class MainActivity : ComponentActivity() {
     private val cRed = Color.rgb(229, 72, 77)
     private val cPurple = Color.rgb(122, 79, 224)
     private val cGrey = Color.rgb(91, 100, 117)
-    private val cText = Color.rgb(27, 31, 42)
-    private val cHint = Color.rgb(107, 115, 133)
-    private val cNavy = Color.rgb(20, 40, 120)
+    private val cNavy = Color.rgb(20, 40, 120)           // тёмно-синий цвет кнопок
+    private var cText = Color.rgb(27, 31, 42)
+    private var cHint = Color.rgb(90, 98, 117)
+    private var cHeading = Color.rgb(23, 71, 184)       // заголовки карточек
+    private var pBg = Color.rgb(255, 247, 209)          // фон экрана
+    private var pCard = Color.argb(235, 255, 255, 255)  // фон карточки
+    private var pLine = Color.rgb(224, 184, 0)          // рамки
+    private var pHead = Color.rgb(254, 212, 5)          // шапка
+    private var pHeadFg = Color.rgb(11, 42, 111)
+    private var pAccent = Color.rgb(23, 71, 184)
+    private var pTab = Color.rgb(255, 233, 138)
+    private var pTabFg = Color.rgb(42, 51, 80)
+    private var pSel = Color.rgb(23, 71, 184)
+    private var pSelFg = Color.WHITE
+    private var dark = false
+
+    /** Палитры стилей (как в версии для Windows): head - шапка, accent - заголовки, light - фон, tab - закладки, line - рамки. */
+    private class Pal(val key: String, val nameRes: Int, val head: Int, val accent: Int, val light: Int, val tab: Int, val line: Int)
+    private val pals = listOf(
+        Pal("banner", R.string.style_banner, 0xFFFED405.toInt(), 0xFF1747B8.toInt(), 0xFFFFF7D1.toInt(), 0xFFFFE98A.toInt(), 0xFFE0B800.toInt()),
+        Pal("ocean", R.string.style_ocean, 0xFF8FC7FF.toInt(), 0xFF1747B8.toInt(), 0xFFE6F2FD.toInt(), 0xFFC4DCF5.toInt(), 0xFF7AA7D6.toInt()),
+        Pal("forest", R.string.style_forest, 0xFF8FE0B0.toInt(), 0xFF0F7A47.toInt(), 0xFFE7F6EC.toInt(), 0xFFC3E8D1.toInt(), 0xFF6FB98A.toInt()),
+        Pal("violet", R.string.style_violet, 0xFFC9B0FF.toInt(), 0xFF5532A8.toInt(), 0xFFF0EAFC.toInt(), 0xFFDDD0F7.toInt(), 0xFFA58EE0.toInt()),
+        Pal("sunset", R.string.style_sunset, 0xFFFFB066.toInt(), 0xFFB34A00.toInt(), 0xFFFFF0E2.toInt(), 0xFFFFD9B5.toInt(), 0xFFE09A55.toInt()))
+
+    private fun applyTheme() {
+        val pal = pals.firstOrNull { it.key == prefs.getString("ui_style", "banner") } ?: pals[0]
+        dark = prefs.getBoolean("ui_dark", false)
+        if (!dark) {
+            pBg = pal.light; pCard = Color.argb(235, 255, 255, 255); pLine = pal.line; pHead = pal.head; pHeadFg = Color.rgb(11, 42, 111)
+            pAccent = pal.accent; pTab = pal.tab; pTabFg = Color.rgb(42, 51, 80); pSel = pal.accent; pSelFg = Color.WHITE
+            cText = Color.rgb(27, 31, 42); cHint = Color.rgb(90, 98, 117); cHeading = pal.accent
+        } else {
+            pBg = Color.rgb(27, 31, 46); pCard = Color.rgb(38, 44, 66); pLine = Color.rgb(68, 76, 112); pHead = Color.rgb(18, 22, 42)
+            pHeadFg = Color.rgb(255, 224, 102); pAccent = pal.head; pTab = Color.rgb(43, 49, 80); pTabFg = Color.rgb(223, 229, 247)
+            pSel = pal.head; pSelFg = Color.rgb(16, 16, 16); cText = Color.rgb(238, 241, 250); cHint = Color.rgb(180, 187, 210); cHeading = pal.head
+        }
+    }
+
+    /** Адаптер для выпадающих списков: цвет текста выбранного пункта по стилю (в тёмном режиме светлый). */
+    private fun themedAdapter(items: List<String>) = object : ArrayAdapter<String>(this, android.R.layout.simple_spinner_dropdown_item, items) {
+        override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
+            val v = super.getView(position, convertView, parent)
+            (v as? TextView)?.setTextColor(cText)
+            return v
+        }
+    }
     private val cOrange = Color.rgb(240, 120, 20)
     private val cGold = Color.rgb(255, 214, 0)
     private val cBanner = Color.rgb(222, 8, 20)
@@ -103,11 +148,11 @@ class MainActivity : ComponentActivity() {
         tabViews.forEachIndexed { k, t ->
             val on = k == i
             t.background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
-                if (on) intArrayOf(Color.rgb(255, 235, 90), cGold) else intArrayOf(Color.rgb(235, 242, 252), Color.rgb(196, 214, 238))).apply {
+                if (on) intArrayOf(mix(pSel, 255, 0.18f), pSel) else intArrayOf(mix(pTab, 255, 0.35f), pTab)).apply {
                 cornerRadii = floatArrayOf(dp(16).toFloat(), dp(16).toFloat(), dp(16).toFloat(), dp(16).toFloat(), 0f, 0f, 0f, 0f)
-                setStroke(dp(2), if (on) Color.rgb(235, 170, 0) else Color.rgb(150, 180, 215))
+                setStroke(dp(2), if (on) pSel else pLine)
             }
-            t.setTextColor(if (on) Color.BLACK else Color.rgb(40, 55, 90))
+            t.setTextColor(if (on) pSelFg else pTabFg)
         }
     }
 
@@ -121,11 +166,11 @@ class MainActivity : ComponentActivity() {
     private fun card(root: LinearLayout, title: String): LinearLayout {
         val c = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            background = rounded(Color.argb(235, 255, 255, 255), 20, Color.rgb(150, 195, 240))
+            background = rounded(pCard, 20, pLine)
             setPadding(dp(16), dp(14), dp(16), dp(16))
             elevation = dp(2).toFloat()
         }
-        c.addView(TextView(this).apply { text = title; textSize = 19f; setTypeface(null, Typeface.BOLD); setTextColor(cNavy); setPadding(0, 0, 0, dp(4)) })
+        c.addView(TextView(this).apply { text = title; textSize = 19f; setTypeface(null, Typeface.BOLD); setTextColor(cHeading); setPadding(0, 0, 0, dp(4)) })
         root.addView(c, lp(12))
         return c
     }
@@ -154,7 +199,7 @@ class MainActivity : ComponentActivity() {
 
     private fun langSpinner(selected: String): Spinner {
         val sp = Spinner(this)
-        sp.adapter = ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item, LANGS.map { it.name })
+        sp.adapter = themedAdapter(LANGS.map { it.name })
         sp.setSelection(LANGS.indexOfFirst { it.code == selected }.coerceAtLeast(0))
         return sp
     }
@@ -202,8 +247,7 @@ class MainActivity : ComponentActivity() {
         val list: List<Voice> = try { (t.voices ?: emptySet()).filter { it.locale.language == l }.sortedBy { it.name } } catch (e: Exception) { emptyList() }
         voiceNames = list.map { it.name }
         refreshing = true
-        voiceSp.adapter = ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item,
-            listOf(getString(R.string.voice_default)) + list.map { it.name + " (" + it.locale.displayName + ")" })
+        voiceSp.adapter = themedAdapter(listOf(getString(R.string.voice_default)) + list.map { it.name + " (" + it.locale.displayName + ")" })
         val saved = prefs.getString("voice", "") ?: ""
         voiceSp.setSelection(voiceNames.indexOf(saved) + 1)
         refreshing = false
@@ -222,13 +266,14 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        applyTheme()
         val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(14), dp(0), dp(14), dp(24)) }
 
         // шапка с названием и короткой инструкцией
         val banner = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, intArrayOf(Color.rgb(254, 220, 20), Color.rgb(254, 212, 5), Color.rgb(254, 200, 3))).apply {
-                setStroke(dp(3), Color.rgb(23, 71, 184))
+            background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, intArrayOf(mix(pHead, 255, 0.12f), pHead, mix(pHead, 0, 0.05f))).apply {
+                setStroke(dp(3), pAccent)
                 cornerRadii = floatArrayOf(0f, 0f, 0f, 0f, dp(22).toFloat(), dp(22).toFloat(), dp(22).toFloat(), dp(22).toFloat())
             }
             setPadding(dp(20), dp(40), dp(20), dp(22))
@@ -239,15 +284,15 @@ class MainActivity : ComponentActivity() {
             adjustViewBounds = true
             scaleType = ImageView.ScaleType.FIT_CENTER
             background = rounded(Color.WHITE, 12)
-            setPadding(dp(10), dp(6), dp(10), dp(6))
-        }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, dp(52)).apply { bottomMargin = dp(12); gravity = Gravity.START })
+            setPadding(dp(8), dp(4), dp(8), dp(4))
+        }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, dp(38)).apply { bottomMargin = dp(10); gravity = Gravity.START })
         banner.addView(ImageView(this).apply {
             setImageResource(R.drawable.banner)
             adjustViewBounds = true
             scaleType = ImageView.ScaleType.FIT_CENTER
             contentDescription = getString(R.string.app_title)
         }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT))
-        banner.addView(TextView(this).apply { text = getString(R.string.howto); textSize = 14f; setTextColor(Color.rgb(11, 42, 111)); setPadding(0, dp(8), 0, 0) })
+        banner.addView(TextView(this).apply { text = getString(R.string.howto); textSize = 14f; setTextColor(pHeadFg); setPadding(0, dp(8), 0, 0) })
         root.addView(banner, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { setMargins(-dp(14), 0, -dp(14), 0) })
 
         // закладки
@@ -264,7 +309,7 @@ class MainActivity : ComponentActivity() {
             tabRow.addView(t, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { rightMargin = dp(4) })
         }
         root.addView(HorizontalScrollView(this).apply { isHorizontalScrollBarEnabled = false; addView(tabRow) }, lp(14))
-        root.addView(View(this).apply { setBackgroundColor(Color.rgb(235, 170, 0)) }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(3)))
+        root.addView(View(this).apply { setBackgroundColor(pSel) }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(3)))
         for (i in labels.indices) {
             val pg = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
             pages.add(pg); root.addView(pg)
@@ -296,7 +341,7 @@ class MainActivity : ComponentActivity() {
         val lang = card(pages[1], getString(R.string.sec_lang))
         lang.addView(label(getString(R.string.ui_lang)))
         val uiSp = Spinner(this)
-        uiSp.adapter = ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item, LANGS.map { it.name })
+        uiSp.adapter = themedAdapter(LANGS.map { it.name })
         uiSp.setSelection(LANGS.indexOfFirst { it.code == uiCode(this) }.coerceAtLeast(0))
         onSelected(uiSp) { pos ->
             if (LANGS[pos].code != uiCode(this)) { prefs.edit().putString("ui", LANGS[pos].code).apply(); recreate() }
@@ -330,6 +375,8 @@ class MainActivity : ComponentActivity() {
         seek(opt, R.string.pitch_lbl, "pitch", 50, 200, 100, 5, null)
         seek(opt, R.string.vol_lbl, "vol", 10, 100, 100, 5, null)
         tts = TextToSpeech(this) { st -> if (st == TextToSpeech.SUCCESS) runOnUiThread { refreshVoices() } }
+
+        buildLookCard(pages[2])
 
         // область и распознавание
         val area = card(pages[4], getString(R.string.sec_area))
@@ -373,9 +420,30 @@ class MainActivity : ComponentActivity() {
         buildSubsPage(pages[3])
         selectTab(prefs.getInt("tab", 0).coerceIn(0, labels.size - 1))
         setContentView(ScrollView(this).apply {
-            background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, intArrayOf(Color.rgb(205, 232, 252), Color.rgb(236, 247, 255), Color.WHITE))
+            setBackgroundColor(pBg)
             addView(root)
         })
+    }
+
+    // ---- оформление: стиль, тёмный режим, сброс ----
+    private fun buildLookCard(page: LinearLayout) {
+        val c = card(page, getString(R.string.look_title))
+        c.addView(label(getString(R.string.look_style)))
+        val sp = Spinner(this)
+        sp.adapter = themedAdapter(pals.map { getString(it.nameRes) })
+        sp.setSelection(pals.indexOfFirst { it.key == (prefs.getString("ui_style", "banner") ?: "banner") }.coerceAtLeast(0))
+        c.addView(sp)
+        val darkCb = CheckBox(this).apply { text = getString(R.string.look_dark); textSize = 15f; setTextColor(cText); isChecked = prefs.getBoolean("ui_dark", false) }
+        c.addView(darkCb)
+        c.addView(smallButton("✔ " + getString(R.string.look_apply), cGreen) {
+            prefs.edit().putString("ui_style", pals[sp.selectedItemPosition].key).putBoolean("ui_dark", darkCb.isChecked).apply()
+            recreate()
+        }, lp(10))
+        c.addView(smallButton("↺ " + getString(R.string.look_default), cOrange) {
+            prefs.edit().putString("ui_style", "banner").putBoolean("ui_dark", false).apply()
+            recreate()
+        }, lp(8))
+        hint(c, getString(R.string.look_note))
     }
 
     // ---- закладка «Субтитры»: области, режимы озвучки, размер шрифта, отставание ----
@@ -390,7 +458,7 @@ class MainActivity : ComponentActivity() {
         areaRefreshing = true
         areaList = Areas.ensure(this, prefs)
         val idx = Areas.index(prefs, areaList.size)
-        areaSp.adapter = ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item, areaList.map { it.name })
+        areaSp.adapter = themedAdapter(areaList.map { it.name })
         areaSp.setSelection(idx)
         refreshModes()
         areaRefreshing = false
@@ -470,7 +538,7 @@ class MainActivity : ComponentActivity() {
         val keys = listOf("ask", "faster", "pause", "none")
         val names = listOf(R.string.lag_ask, R.string.lag_faster_auto, R.string.lag_pause_auto, R.string.lag_none).map { getString(it) }
         val lsp = Spinner(this)
-        lsp.adapter = ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item, names)
+        lsp.adapter = themedAdapter(names)
         lsp.setSelection(keys.indexOf(prefs.getString("lag", "ask")).coerceAtLeast(0))
         onSelected(lsp) { pos -> prefs.edit().putString("lag", keys[pos]).apply() }
         lg.addView(lsp)

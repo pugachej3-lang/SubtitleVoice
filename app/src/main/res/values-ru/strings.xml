@@ -140,4 +140,15 @@
     <string name="chip_tr_off">Перевод выключен</string>
     <string name="ok_btn">OK</string>
     <string name="cancel_btn">Отмена</string>
+    <string name="look_title">Оформление</string>
+    <string name="look_style">Стиль</string>
+    <string name="look_dark">Тёмный режим</string>
+    <string name="look_apply">Применить</string>
+    <string name="look_default">Оформление по умолчанию</string>
+    <string name="look_note">При применении экран перерисовывается. Тёмный режим удобнее для глаз ночью.</string>
+    <string name="style_banner">Баннер (жёлтый и синий)</string>
+    <string name="style_ocean">Океан (голубой)</string>
+    <string name="style_forest">Лес (зелёный)</string>
+    <string name="style_violet">Фиалка (фиолетовый)</string>
+    <string name="style_sunset">Закат (оранжевый)</string>
 </resources>

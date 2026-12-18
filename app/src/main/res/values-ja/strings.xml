@@ -140,4 +140,15 @@
     <string name="h_ovhl">今読み上げている語が、画面上の翻訳で黄色になります。</string>
     <string name="ov_font_lbl">翻訳のフォントサイズ：%1$d%%</string>
     <string name="h_ovfont">100 は元の字幕と同じ大きさです。読みやすくするには大きくしてください。</string>
+    <string name="look_title">外観</string>
+    <string name="look_style">スタイル</string>
+    <string name="look_dark">ダークモード</string>
+    <string name="look_apply">適用</string>
+    <string name="look_default">デフォルトの外観</string>
+    <string name="look_note">適用すると画面が再描画されます。ダークモードは夜間に目に優しいです。</string>
+    <string name="style_banner">バナー（黄色と青）</string>
+    <string name="style_ocean">オーシャン（水色）</string>
+    <string name="style_forest">フォレスト（緑）</string>
+    <string name="style_violet">バイオレット（紫）</string>
+    <string name="style_sunset">サンセット（オレンジ）</string>
 </resources>

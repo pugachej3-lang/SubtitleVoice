@@ -140,4 +140,15 @@
     <string name="h_ovhl">Слово, яке зараз вимовляється, стає жовтим у перекладі на екрані.</string>
     <string name="ov_font_lbl">Розмір шрифту перекладу: %1$d%%</string>
     <string name="h_ovfont">Значення 100 дорівнює розміру оригінальних субтитрів. Збільште його для зручнішого читання.</string>
+    <string name="look_title">Оформлення</string>
+    <string name="look_style">Стиль</string>
+    <string name="look_dark">Темний режим</string>
+    <string name="look_apply">Застосувати</string>
+    <string name="look_default">Оформлення за замовчуванням</string>
+    <string name="look_note">Під час застосування екран перемальовується. Темний режим зручніший для очей уночі.</string>
+    <string name="style_banner">Банер (жовтий і синій)</string>
+    <string name="style_ocean">Океан (блакитний)</string>
+    <string name="style_forest">Ліс (зелений)</string>
+    <string name="style_violet">Фіалка (фіолетовий)</string>
+    <string name="style_sunset">Захід сонця (помаранчевий)</string>
 </resources>
