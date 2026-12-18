@@ -227,8 +227,8 @@ class MainActivity : ComponentActivity() {
         // шапка с названием и короткой инструкцией
         val banner = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, intArrayOf(Color.rgb(240, 30, 40), cBanner, Color.rgb(170, 0, 12))).apply {
-                setStroke(dp(3), cGold)
+            background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, intArrayOf(Color.rgb(254, 220, 20), Color.rgb(254, 212, 5), Color.rgb(254, 200, 3))).apply {
+                setStroke(dp(3), Color.rgb(23, 71, 184))
                 cornerRadii = floatArrayOf(0f, 0f, 0f, 0f, dp(22).toFloat(), dp(22).toFloat(), dp(22).toFloat(), dp(22).toFloat())
             }
             setPadding(dp(20), dp(40), dp(20), dp(22))
@@ -241,9 +241,13 @@ class MainActivity : ComponentActivity() {
             background = rounded(Color.WHITE, 12)
             setPadding(dp(10), dp(6), dp(10), dp(6))
         }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, dp(52)).apply { bottomMargin = dp(12); gravity = Gravity.START })
-        banner.addView(TextView(this).apply { text = "🎧 " + getString(R.string.app_title); textSize = 28f; setTypeface(Typeface.create(Typeface.SERIF, Typeface.BOLD_ITALIC)); setTextColor(cGold)
-            setShadowLayer(dp(4).toFloat(), dp(1).toFloat(), dp(2).toFloat(), Color.rgb(110, 40, 0)) })
-        banner.addView(TextView(this).apply { text = getString(R.string.howto); textSize = 14f; setTextColor(Color.argb(235, 255, 255, 255)); setPadding(0, dp(8), 0, 0) })
+        banner.addView(ImageView(this).apply {
+            setImageResource(R.drawable.banner)
+            adjustViewBounds = true
+            scaleType = ImageView.ScaleType.FIT_CENTER
+            contentDescription = getString(R.string.app_title)
+        }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT))
+        banner.addView(TextView(this).apply { text = getString(R.string.howto); textSize = 14f; setTextColor(Color.rgb(11, 42, 111)); setPadding(0, dp(8), 0, 0) })
         root.addView(banner, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { setMargins(-dp(14), 0, -dp(14), 0) })
 
         // закладки
