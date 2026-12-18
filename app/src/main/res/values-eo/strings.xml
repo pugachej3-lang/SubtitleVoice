@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Subtitola Voĉo</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Legi dokumentojn (PDF, Word, Excel, PowerPoint, libroj)</string>
     <string name="section_sub">Voĉaj subtitoloj de la ekrano</string>
     <string name="lang_src">Lingvo de subtitoloj sur la ekrano:</string>

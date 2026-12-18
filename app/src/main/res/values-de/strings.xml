@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Untertitel-Stimme</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Dokumente lesen (PDF, Word, Excel, PowerPoint, Bücher)</string>
     <string name="section_sub">Gesprochene Untertitel vom Bildschirm</string>
     <string name="lang_src">Untertitelsprache auf dem Bildschirm:</string>

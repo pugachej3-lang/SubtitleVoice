@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">ಸಬ್‌ಟೈಟಲ್ ಧ್ವನಿ</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 ಡಾಕ್ಯುಮೆಂಟ್‌ಗಳನ್ನು ಓದಿ (PDF, Word, Excel, PowerPoint, ಪುಸ್ತಕಗಳು)</string>
     <string name="section_sub">ಪರದೆಯ ಸಬ್‌ಟೈಟಲ್‌ಗಳಿಗೆ ಧ್ವನಿ</string>
     <string name="lang_src">ಪರದೆಯಲ್ಲಿನ ಸಬ್‌ಟೈಟಲ್ ಭಾಷೆ:</string>

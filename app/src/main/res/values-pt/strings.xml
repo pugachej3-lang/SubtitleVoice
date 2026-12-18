@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Voz de Legendas</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Ler documentos (PDF, Word, Excel, PowerPoint, livros)</string>
     <string name="section_sub">Voz para as legendas do ecrã</string>
     <string name="lang_src">Idioma das legendas no ecrã:</string>

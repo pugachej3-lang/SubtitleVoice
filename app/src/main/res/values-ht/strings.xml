@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Vwa Soutit</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Li dokiman (PDF, Word, Excel, PowerPoint, liv)</string>
     <string name="section_sub">Soutit vokal ki soti sou ekran an</string>
     <string name="lang_src">Lang soutit sou ekran an:</string>

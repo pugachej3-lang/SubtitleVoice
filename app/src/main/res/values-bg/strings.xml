@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Гласови субтитри</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Четене на документи (PDF, Word, Excel, PowerPoint, книги)</string>
     <string name="section_sub">Гласови субтитри от екрана</string>
     <string name="lang_src">Език на субтитрите на екрана:</string>

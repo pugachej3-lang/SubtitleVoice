@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Voce pentru subtitrări</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Citește documente (PDF, Word, Excel, PowerPoint, cărți)</string>
     <string name="section_sub">Subtitrări vocale de pe ecran</string>
     <string name="lang_src">Limba subtitrărilor de pe ecran:</string>

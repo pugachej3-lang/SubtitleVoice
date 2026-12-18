@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Altyazı Sesi</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Belgeleri oku (PDF, Word, Excel, PowerPoint, kitaplar)</string>
     <string name="section_sub">Ekrandaki altyazıları sesli okuma</string>
     <string name="lang_src">Ekrandaki altyazı dili:</string>

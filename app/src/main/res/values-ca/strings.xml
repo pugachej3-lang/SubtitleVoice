@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Veu de subtítols</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Llegeix documents (PDF, Word, Excel, PowerPoint, llibres)</string>
     <string name="section_sub">Subtítols en veu des de la pantalla</string>
     <string name="lang_src">Idioma dels subtítols a la pantalla:</string>

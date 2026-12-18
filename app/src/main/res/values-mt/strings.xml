@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Vuċi tas-Sottotitli</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Aqra dokumenti (PDF, Word, Excel, PowerPoint, kotba)</string>
     <string name="section_sub">Vuċi tas-sottotitli mill-iskrin</string>
     <string name="lang_src">Lingwa tas-sottotitli fuq l-iskrin:</string>

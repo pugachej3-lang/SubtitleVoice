@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Глас за титлови</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Читај документи (PDF, Word, Excel, PowerPoint, книги)</string>
     <string name="section_sub">Гласовно читање на титлови од екранот</string>
     <string name="lang_src">Јазик на титловите на екранот:</string>

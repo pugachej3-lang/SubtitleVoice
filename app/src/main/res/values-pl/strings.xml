@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Głos napisów</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Czytaj dokumenty (PDF, Word, Excel, PowerPoint, książki)</string>
     <string name="section_sub">Głosowe czytanie napisów z ekranu</string>
     <string name="lang_src">Język napisów na ekranie:</string>

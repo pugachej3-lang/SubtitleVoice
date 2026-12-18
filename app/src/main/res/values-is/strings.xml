@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Texta-rödd</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Lesa skjöl (PDF, Word, Excel, PowerPoint, bækur)</string>
     <string name="section_sub">Raddaður texti af skjánum</string>
     <string name="lang_src">Tungumál texta á skjánum:</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Llais Isdeitlau</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Darllen dogfennau (PDF, Word, Excel, PowerPoint, llyfrau)</string>
     <string name="section_sub">Isdeitlau llafar o\'r sgrin</string>
     <string name="lang_src">Iaith yr isdeitlau ar y sgrin:</string>

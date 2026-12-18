@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">სუბტიტრების ხმა</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 დოკუმენტების კითხვა (PDF, Word, Excel, PowerPoint, წიგნები)</string>
     <string name="section_sub">ეკრანის სუბტიტრების გახმოვანება</string>
     <string name="lang_src">სუბტიტრების ენა ეკრანზე:</string>

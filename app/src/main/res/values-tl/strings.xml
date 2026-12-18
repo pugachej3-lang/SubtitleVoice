@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Boses ng Subtitle</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Magbasa ng dokumento (PDF, Word, Excel, PowerPoint, mga libro)</string>
     <string name="section_sub">Boses para sa subtitle mula sa screen</string>
     <string name="lang_src">Wika ng subtitle sa screen:</string>

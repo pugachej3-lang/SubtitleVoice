@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Tekstitysääni</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Lue asiakirjoja (PDF, Word, Excel, PowerPoint, kirjat)</string>
     <string name="section_sub">Ääneen luetut tekstitykset näytöltä</string>
     <string name="lang_src">Tekstityksen kieli näytöllä:</string>

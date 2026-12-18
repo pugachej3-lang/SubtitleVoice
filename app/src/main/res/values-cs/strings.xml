@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Hlasové titulky</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Číst dokumenty (PDF, Word, Excel, PowerPoint, knihy)</string>
     <string name="section_sub">Hlasové titulky z obrazovky</string>
     <string name="lang_src">Jazyk titulků na obrazovce:</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">자막 음성</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 문서 읽기 (PDF, Word, Excel, PowerPoint, 책)</string>
     <string name="section_sub">화면 자막 음성 읽기</string>
     <string name="lang_src">화면의 자막 언어:</string>

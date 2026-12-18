@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Undertekststemme</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Les dokumenter (PDF, Word, Excel, PowerPoint, bøker)</string>
     <string name="section_sub">Opplesing av undertekster fra skjermen</string>
     <string name="lang_src">Språk for undertekster på skjermen:</string>

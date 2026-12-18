@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">سب ٹائٹل آواز</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 دستاویزات پڑھیں (PDF، Word، Excel، PowerPoint، کتابیں)</string>
     <string name="section_sub">اسکرین سے سب ٹائٹل کی صوتی خوانی</string>
     <string name="lang_src">اسکرین پر سب ٹائٹل کی زبان:</string>

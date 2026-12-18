@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Sauti ya Manukuu</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Soma nyaraka (PDF, Word, Excel, PowerPoint, vitabu)</string>
     <string name="section_sub">Manukuu ya sauti kutoka skrini</string>
     <string name="lang_src">Lugha ya manukuu kwenye skrini:</string>

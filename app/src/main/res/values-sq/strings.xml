@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Titra me zë</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Lexo dokumente (PDF, Word, Excel, PowerPoint, libra)</string>
     <string name="section_sub">Titra me zë nga ekrani</string>
     <string name="lang_src">Gjuha e titrave në ekran:</string>

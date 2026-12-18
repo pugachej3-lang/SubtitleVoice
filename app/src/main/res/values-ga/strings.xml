@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Guth Fotheideal</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Léigh cáipéisí (PDF, Word, Excel, PowerPoint, leabhair)</string>
     <string name="section_sub">Fotheidil ghutha ón scáileán</string>
     <string name="lang_src">Teanga na bhfotheideal ar an scáileán:</string>

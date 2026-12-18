@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Giọng đọc phụ đề</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Đọc tài liệu (PDF, Word, Excel, PowerPoint, sách)</string>
     <string name="section_sub">Đọc phụ đề từ màn hình bằng giọng nói</string>
     <string name="lang_src">Ngôn ngữ phụ đề trên màn hình:</string>

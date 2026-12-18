@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">เสียงคำบรรยาย</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 อ่านเอกสาร (PDF, Word, Excel, PowerPoint, หนังสือ)</string>
     <string name="section_sub">อ่านคำบรรยายจากหน้าจอด้วยเสียง</string>
     <string name="lang_src">ภาษาของคำบรรยายบนหน้าจอ:</string>

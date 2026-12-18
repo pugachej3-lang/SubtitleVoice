@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">সাবটাইটেল ভয়েস</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 নথি পড়ুন (PDF, Word, Excel, PowerPoint, বই)</string>
     <string name="section_sub">পর্দা থেকে ভয়েস সাবটাইটেল</string>
     <string name="lang_src">পর্দায় সাবটাইটেলের ভাষা:</string>

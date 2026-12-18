@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Onderskrif Stem</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Lees dokumente (PDF, Word, Excel, PowerPoint, boeke)</string>
     <string name="section_sub">Stemonderskrifte vanaf die skerm</string>
     <string name="lang_src">Onderskriftaal op die skerm:</string>

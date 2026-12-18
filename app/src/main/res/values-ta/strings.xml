@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">வசன குரல்</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 ஆவணங்களைப் படி (PDF, Word, Excel, PowerPoint, புத்தகங்கள்)</string>
     <string name="section_sub">திரையிலிருந்து வசனங்களைக் குரலில் படித்தல்</string>
     <string name="lang_src">திரையில் உள்ள வசன மொழி:</string>

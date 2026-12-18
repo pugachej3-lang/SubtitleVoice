@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">字幕语音</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 朗读文档（PDF、Word、Excel、PowerPoint、书籍）</string>
     <string name="section_sub">朗读屏幕上的字幕</string>
     <string name="lang_src">屏幕上的字幕语言：</string>

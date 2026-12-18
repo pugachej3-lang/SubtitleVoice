@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Suara Subtitel</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Baca dokumen (PDF, Word, Excel, PowerPoint, buku)</string>
     <string name="section_sub">Subtitel suara dari layar</string>
     <string name="lang_src">Bahasa subtitel di layar:</string>

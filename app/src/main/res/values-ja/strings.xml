@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">字幕ボイス</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 ドキュメントを読む (PDF、Word、Excel、PowerPoint、書籍)</string>
     <string name="section_sub">画面の字幕を音声で読み上げ</string>
     <string name="lang_src">画面上の字幕の言語:</string>

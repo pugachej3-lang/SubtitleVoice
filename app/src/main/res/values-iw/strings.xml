@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">קול כתוביות</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 קריאת מסמכים (PDF, Word, Excel, PowerPoint, ספרים)</string>
     <string name="section_sub">כתוביות קוליות מהמסך</string>
     <string name="lang_src">שפת הכתוביות במסך:</string>

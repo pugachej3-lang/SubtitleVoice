@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Textremsa med röst</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Läs dokument (PDF, Word, Excel, PowerPoint, böcker)</string>
     <string name="section_sub">Uppläst undertext från skärmen</string>
     <string name="lang_src">Undertextens språk på skärmen:</string>

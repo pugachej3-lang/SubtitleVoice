@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">सबटाइटल आवाज़</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 दस्तावेज़ पढ़ें (PDF, Word, Excel, PowerPoint, किताबें)</string>
     <string name="section_sub">स्क्रीन से आवाज़ में सबटाइटल</string>
     <string name="lang_src">स्क्रीन पर सबटाइटल की भाषा:</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Felirathang</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Dokumentumok felolvasása (PDF, Word, Excel, PowerPoint, könyvek)</string>
     <string name="section_sub">Hangos feliratok a képernyőről</string>
     <string name="lang_src">Felirat nyelve a képernyőn:</string>

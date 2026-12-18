@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">صوت الترجمة</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 قراءة المستندات (PDF وWord وExcel وPowerPoint والكتب)</string>
     <string name="section_sub">ترجمات صوتية من الشاشة</string>
     <string name="lang_src">لغة الترجمة على الشاشة:</string>

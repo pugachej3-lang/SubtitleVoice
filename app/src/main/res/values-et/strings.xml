@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Subtiitrite hääl</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Loe dokumente (PDF, Word, Excel, PowerPoint, raamatud)</string>
     <string name="section_sub">Häälega subtiitrid ekraanilt</string>
     <string name="lang_src">Subtiitrite keel ekraanil:</string>

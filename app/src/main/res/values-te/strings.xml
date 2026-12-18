@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">సబ్‌టైటిల్ వాయిస్</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 పత్రాలను చదువు (PDF, Word, Excel, PowerPoint, పుస్తకాలు)</string>
     <string name="section_sub">స్క్రీన్ నుండి సబ్‌టైటిళ్లను వినిపించడం</string>
     <string name="lang_src">స్క్రీన్‌పై సబ్‌టైటిల్ భాష:</string>

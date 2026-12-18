@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Галасавыя субтытры</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Чытаць дакументы (PDF, Word, Excel, PowerPoint, кнігі)</string>
     <string name="section_sub">Агучванне субтытраў з экрана</string>
     <string name="lang_src">Мова субтытраў на экране:</string>

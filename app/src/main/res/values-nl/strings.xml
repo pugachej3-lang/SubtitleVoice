@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Ondertitelstem</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Documenten lezen (PDF, Word, Excel, PowerPoint, boeken)</string>
     <string name="section_sub">Ondertitels van het scherm voorlezen</string>
     <string name="lang_src">Taal van de ondertitels op het scherm:</string>

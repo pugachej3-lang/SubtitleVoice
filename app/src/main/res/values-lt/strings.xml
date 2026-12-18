@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Subtitrų balsas</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Skaityti dokumentus (PDF, Word, Excel, PowerPoint, knygos)</string>
     <string name="section_sub">Ekrano subtitrų įgarsinimas</string>
     <string name="lang_src">Subtitrų kalba ekrane:</string>

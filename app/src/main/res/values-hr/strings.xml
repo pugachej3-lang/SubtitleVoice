@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_title">Glas titlova</string>
+    <string name="app_title">Subtitle Voice</string>
     <string name="read_docs">📄 Čitaj dokumente (PDF, Word, Excel, PowerPoint, knjige)</string>
     <string name="section_sub">Glasovni titlovi sa zaslona</string>
     <string name="lang_src">Jezik titlova na zaslonu:</string>
